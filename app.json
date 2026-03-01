@@ -1,16 +1,16 @@
 {
   "expo": {
-    "name": "mushy-temp",
-    "slug": "mushy-temp",
+    "name": "Mushy",
+    "slug": "mushy",
     "version": "1.0.0",
     "orientation": "portrait",
     "icon": "./assets/images/icon.png",
-    "scheme": "mushytemp",
-    "userInterfaceStyle": "automatic",
+    "scheme": "mushy",
+    "userInterfaceStyle": "light",
     "splash": {
       "image": "./assets/images/splash-icon.png",
       "resizeMode": "contain",
-      "backgroundColor": "#ffffff"
+      "backgroundColor": "#FDFCF8"
     },
     "ios": {
       "supportsTablet": true
