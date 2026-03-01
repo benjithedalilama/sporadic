@@ -1,0 +1,77 @@
+{
+  "id": "death_cap",
+  "common_name": "Death Cap",
+  "scientific_name": "Amanita phalloides",
+  "key_features": [
+    "Free white gills that do not attach to the stalk",
+    "Prominent skirt-like ring (annulus) on upper stalk",
+    "Cup-shaped volva (sac) at the stalk base, often buried",
+    "Greenish-yellow to olive cap, sometimes pale",
+    "White spore print"
+  ],
+  "other_features": [
+    "Cap surface is smooth and slightly sticky when wet",
+    "Young specimens emerge from a white universal veil (egg stage)",
+    "Stalk is white with faint greenish-yellow fibers",
+    "Mature specimens may develop a sickly sweet or foul odor"
+  ],
+  "where": "Under oaks, especially coast live oak, in urban and wild settings",
+  "edibility": "deadly",
+  "season": "Late fall through early winter",
+  "region": ["northern_california", "redwood_coast"],
+  "notes": "The Death Cap is responsible for the majority of mushroom poisoning deaths worldwide. It was introduced to North America with imported cork oaks and has spread widely under native coast live oaks. It can be found in parks, yards, and urban streets as well as wild forests.",
+  "observable_traits": {
+    "habitat": {
+      "substrate": ["soil", "leaf_litter"]
+    },
+    "cap": {
+      "shape": ["convex", "flat"],
+      "color_hex": ["#A8B060", "#8B9A3C", "#C8C878", "#D4D48A"],
+      "size_range_cm": [5, 16]
+    },
+    "hymenium": {
+      "type": "gills",
+      "gill_attachment": "free",
+      "gill_spacing": "close",
+      "gill_color_hex": ["#FFFFFF", "#FAF8F2"]
+    },
+    "stalk": {
+      "present": true,
+      "ring": true,
+      "volva": true
+    },
+    "flesh": {
+      "color_hex": ["#FFFFFF", "#FAF8F5"],
+      "color_change": "none"
+    },
+    "spore_print": {
+      "color_hex": ["#FFFFFF"]
+    },
+    "smell": "foul",
+    "bruising": {
+      "bruises": false
+    }
+  },
+  "lookalikes": [
+    {
+      "species_id": "paddy_straw",
+      "common_name": "Paddy Straw Mushroom",
+      "danger_level": "safe",
+      "distinguishing_features": [
+        "In the button (egg) stage, both species look very similar",
+        "Paddy Straw has a darker brown to gray cap when mature",
+        "Paddy Straw is a tropical species rarely found in California",
+        "NEVER rely on button-stage identification; wait until fully mature"
+      ]
+    }
+  ],
+  "safety_warnings": [
+    "DEADLY: The Death Cap is the single most lethal mushroom in the world. A single cap can contain enough toxin (amatoxin) to kill an adult.",
+    "NEVER eat any mushroom with the combination of free white gills, a ring on the stalk, AND a volva (cup) at the base. This combination is the hallmark of deadly Amanita species.",
+    "Symptoms are delayed 6-24 hours after ingestion, often beginning with severe gastrointestinal distress. A deceptive period of apparent recovery may follow before fatal liver and kidney failure sets in.",
+    "Cooking, drying, freezing, or any preparation method does NOT destroy amatoxins. There is no safe way to consume this mushroom.",
+    "If you suspect Death Cap ingestion, seek emergency medical care immediately. Early treatment with IV fluids and potentially silibinin (milk thistle extract) may improve survival.",
+    "When in doubt, dig up the entire base of the stalk to check for a volva. The volva is often hidden below the soil surface.",
+    "Death Caps can appear in residential areas under imported oaks. Do not assume urban mushrooms are safe."
+  ]
+}

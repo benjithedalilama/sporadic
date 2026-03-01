@@ -1,0 +1,73 @@
+{
+  "id": "oyster",
+  "common_name": "Oyster Mushroom",
+  "scientific_name": "Pleurotus ostreatus",
+  "key_features": [
+    "Decurrent gills that run down the short stalk",
+    "Fan-shaped or shelf-shaped cap",
+    "Grows on dead hardwood logs and stumps",
+    "White spore print",
+    "Short or absent stalk, attached off-center"
+  ],
+  "other_features": [
+    "Grows in overlapping shelf-like clusters",
+    "Cap surface is smooth and slightly tacky when moist",
+    "Gills are white to cream and closely spaced",
+    "Flesh is white, thin, and firm"
+  ],
+  "where": "Dead hardwood logs and stumps",
+  "edibility": "choice",
+  "season": "Fall through spring",
+  "region": ["northern_california", "redwood_coast"],
+  "notes": "A beginner-friendly edible mushroom with few dangerous lookalikes. The combination of decurrent gills, growth on dead hardwood, and fan shape makes it relatively easy to identify.",
+  "observable_traits": {
+    "habitat": {
+      "substrate": ["dead_wood"]
+    },
+    "cap": {
+      "shape": ["irregular", "convex"],
+      "color_hex": ["#F5F5F0", "#C8C0B8", "#B8AFA5", "#D4CBC2"],
+      "size_range_cm": [5, 25]
+    },
+    "hymenium": {
+      "type": "gills",
+      "gill_attachment": "decurrent",
+      "gill_spacing": "close",
+      "gill_color_hex": ["#FFFEF5", "#F5F0E8"]
+    },
+    "stalk": {
+      "present": true,
+      "ring": false,
+      "volva": false
+    },
+    "flesh": {
+      "color_hex": ["#FFFFFF", "#FAF8F5"],
+      "color_change": "none"
+    },
+    "spore_print": {
+      "color_hex": ["#FFFFFF", "#F5F0EB"]
+    },
+    "smell": "mushroomy",
+    "bruising": {
+      "bruises": false
+    }
+  },
+  "lookalikes": [
+    {
+      "species_id": "angel_wings",
+      "common_name": "Angel Wings",
+      "danger_level": "caution",
+      "distinguishing_features": [
+        "Grows specifically on dead conifer wood, not hardwood",
+        "Cap is thinner, more delicate, and pure white",
+        "Lacks a stalk entirely (sessile)",
+        "Has been associated with fatalities in Japan when consumed with pre-existing kidney conditions"
+      ]
+    }
+  ],
+  "safety_warnings": [
+    "Confirm growth is on dead hardwood, not conifer wood, to rule out Angel Wings.",
+    "Ensure gills are decurrent (running down the stalk) and the spore print is white to lilac-white.",
+    "Avoid collecting from trees near roadsides or industrial areas, as mushrooms can accumulate pollutants."
+  ]
+}

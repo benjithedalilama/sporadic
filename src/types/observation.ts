@@ -1,0 +1,26 @@
+export interface ObservationAnswer {
+  question_id: string;
+  value: string | string[] | number | [number, number] | boolean;
+  skipped: boolean;
+  timestamp: number;
+}
+
+export interface SpeciesMatch {
+  species_id: string;
+  score: number; // 0-1
+  matched_traits: string[];
+  conflicting_traits: string[];
+  unobserved_critical_traits: string[];
+}
+
+export interface ObservationSession {
+  id: string;
+  started_at: number;
+  completed_at?: number;
+  photo_uri?: string;
+  answers: ObservationAnswer[];
+  matches: SpeciesMatch[];
+  selected_species_id?: string;
+  ai_feedback?: string;
+  notes?: string;
+}

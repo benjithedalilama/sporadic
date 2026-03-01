@@ -1,0 +1,81 @@
+{
+  "id": "chanterelle",
+  "common_name": "Golden Chanterelle",
+  "scientific_name": "Cantharellus cibarius",
+  "key_features": [
+    "False gills (forked ridges rather than true gills)",
+    "Golden-yellow to egg-yolk orange color throughout",
+    "Fruity, apricot-like smell",
+    "Solid, dense white flesh",
+    "No ring or volva"
+  ],
+  "other_features": [
+    "Wavy, irregular cap margin when mature",
+    "Ridges run down the stalk (decurrent)",
+    "Flesh does not change color when cut",
+    "Often found in clusters but not in dense clumps"
+  ],
+  "where": "Forest floor under conifers and oaks, especially in mossy areas",
+  "edibility": "choice",
+  "season": "Fall through early winter",
+  "region": ["northern_california", "redwood_coast"],
+  "notes": "One of the most prized wild edible mushrooms. Always confirm by checking for false gills (ridges) rather than true blade-like gills, and the distinctive apricot aroma.",
+  "observable_traits": {
+    "habitat": {
+      "substrate": ["soil", "leaf_litter"]
+    },
+    "cap": {
+      "shape": ["funnel", "convex"],
+      "color_hex": ["#FFB732", "#E8A317", "#D4922A"],
+      "size_range_cm": [3, 12]
+    },
+    "hymenium": {
+      "type": "ridges"
+    },
+    "stalk": {
+      "present": true,
+      "ring": false,
+      "volva": false
+    },
+    "flesh": {
+      "color_hex": ["#FFFCF0", "#FFF8E1"],
+      "color_change": "none"
+    },
+    "spore_print": {
+      "color_hex": ["#FFF5CC", "#FFEEA6"]
+    },
+    "smell": "fruity",
+    "bruising": {
+      "bruises": false
+    }
+  },
+  "lookalikes": [
+    {
+      "species_id": "jack_o_lantern",
+      "common_name": "Jack O'Lantern",
+      "danger_level": "toxic",
+      "distinguishing_features": [
+        "Has true, knife-sharp gills (not blunt ridges)",
+        "Grows in dense clusters on wood or buried wood",
+        "Gills may glow faintly in the dark (bioluminescent)",
+        "Flesh is orange throughout, not white"
+      ]
+    },
+    {
+      "species_id": "false_chanterelle",
+      "common_name": "False Chanterelle",
+      "danger_level": "caution",
+      "distinguishing_features": [
+        "Has true, thin, forked gills rather than blunt ridges",
+        "Cap is thinner and more flexible",
+        "Color tends toward deeper orange-brown, often with concentric zones",
+        "Lacks the distinctive fruity/apricot smell"
+      ]
+    }
+  ],
+  "safety_warnings": [
+    "Always confirm the presence of blunt, forked ridges rather than true blade-like gills to rule out the toxic Jack O'Lantern mushroom.",
+    "Jack O'Lantern mushrooms grow in clusters on wood and have true gills; chanterelles grow singly from soil and have ridges.",
+    "If you cannot clearly distinguish ridges from gills, do not eat the mushroom."
+  ]
+}
