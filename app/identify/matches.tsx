@@ -32,7 +32,7 @@ export default function MatchesScreen() {
     if (updatedSession) {
       await save(updatedSession);
     }
-    router.replace('/(tabs)/');
+    router.replace('/(tabs)');
   };
 
   const renderItem = ({ item }: { item: SpeciesMatch }) => {

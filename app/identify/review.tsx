@@ -133,12 +133,12 @@ export default function ReviewScreen() {
     if (updatedSession) {
       await save(updatedSession);
     }
-    router.replace('/(tabs)/');
+    router.replace('/(tabs)');
   };
 
   const handleNewIdentification = () => {
     reset();
-    router.replace('/(tabs)/');
+    router.replace('/(tabs)');
   };
 
   if (!species || !topMatch) {
