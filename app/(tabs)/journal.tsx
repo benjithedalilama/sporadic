@@ -6,6 +6,7 @@ import {
   StyleSheet,
   ActivityIndicator,
 } from 'react-native';
+import { useRouter } from 'expo-router';
 import { SafeAreaView } from 'react-native-safe-area-context';
 import { colors, spacing } from '@/src/constants/theme';
 import { typography } from '@/src/constants/typography';
@@ -24,15 +25,16 @@ function formatDate(timestamp: number): string {
   });
 }
 
-function JournalItem({ entry }: { entry: JournalEntry }) {
+function JournalItem({ entry, onPress }: { entry: JournalEntry; onPress: () => void }) {
   const species = entry.session.selected_species_id
     ? getSpeciesById(entry.session.selected_species_id)
     : undefined;
 
   const matchCount = entry.session.matches.length;
+  const hasLocation = !!entry.session.location;
 
   return (
-    <Card style={styles.entryCard}>
+    <Card style={styles.entryCard} onPress={onPress}>
       <Text style={styles.date}>{formatDate(entry.created_at)}</Text>
       {species ? (
         <>
@@ -45,6 +47,9 @@ function JournalItem({ entry }: { entry: JournalEntry }) {
             ? `${matchCount} possible match${matchCount > 1 ? 'es' : ''}`
             : 'No matches found'}
         </Text>
+      )}
+      {hasLocation && (
+        <Text style={styles.locationHint}>Location recorded</Text>
       )}
       {entry.notes && (
         <Text style={styles.notes} numberOfLines={2}>
@@ -67,6 +72,7 @@ function EmptyState() {
 }
 
 export default function JournalScreen() {
+  const router = useRouter();
   const { entries, loading, refresh } = useJournal();
 
   if (loading) {
@@ -82,7 +88,12 @@ export default function JournalScreen() {
       <FlatList
         data={entries}
         keyExtractor={(item) => item.id}
-        renderItem={({ item }) => <JournalItem entry={item} />}
+        renderItem={({ item }) => (
+          <JournalItem
+            entry={item}
+            onPress={() => router.push(`/journal/${item.id}`)}
+          />
+        )}
         ListEmptyComponent={EmptyState}
         contentContainerStyle={
           entries.length === 0 ? styles.emptyList : styles.list
@@ -136,6 +147,11 @@ const styles = StyleSheet.create({
     ...typography.caption,
     color: colors.gray[600],
     marginTop: spacing.sm,
+  },
+  locationHint: {
+    ...typography.caption,
+    color: colors.forest[600],
+    marginTop: spacing.xs,
   },
   emptyContainer: {
     alignItems: 'center',

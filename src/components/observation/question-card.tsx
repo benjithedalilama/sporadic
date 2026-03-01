@@ -20,8 +20,8 @@ export interface QuestionCardProps {
 }
 
 const SPRING_CONFIG = {
-  damping: 15,
-  stiffness: 150,
+  damping: 25,
+  stiffness: 400,
 };
 
 export function QuestionCard({ question, value, onChange, onSkip }: QuestionCardProps) {

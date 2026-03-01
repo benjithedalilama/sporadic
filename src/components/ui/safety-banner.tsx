@@ -14,8 +14,8 @@ export interface SafetyBannerProps {
 }
 
 const SPRING_CONFIG = {
-  damping: 18,
-  stiffness: 120,
+  damping: 25,
+  stiffness: 400,
 };
 
 export function SafetyBanner({ message, visible, onDismiss }: SafetyBannerProps) {

@@ -2,6 +2,26 @@ import { Species, ObservableTraits, HymeniumType, SmellType, FleshColorChange } 
 import { ObservationAnswer } from '@/src/types/observation';
 import { SpeciesMatch } from '@/src/types/observation';
 
+// Human-readable labels for trait paths
+const TRAIT_LABELS: Record<string, string> = {
+  'habitat.substrate': 'Growing substrate',
+  'cap.shape': 'Cap shape',
+  'cap.size_range_cm': 'Cap size',
+  'cap.color_hex': 'Cap color',
+  'hymenium.type': 'Underside type (gills/pores/ridges)',
+  'hymenium.gill_attachment': 'Gill attachment',
+  'hymenium.gill_spacing': 'Gill spacing',
+  'hymenium.gill_color_hex': 'Gill color',
+  'stalk.present': 'Stalk presence',
+  'stalk.ring': 'Ring (annulus)',
+  'stalk.volva': 'Volva (basal cup)',
+  'flesh.color_hex': 'Flesh color',
+  'flesh.color_change': 'Color change when cut',
+  'spore_print.color_hex': 'Spore print color',
+  'smell': 'Smell',
+  'bruising.bruises': 'Bruising',
+};
+
 // Trait weights for scoring (higher = more diagnostic)
 const TRAIT_WEIGHTS: Record<string, number> = {
   'hymenium.type': 10,
@@ -138,7 +158,7 @@ function compareTrait(
   if (speciesValue === undefined || speciesValue === null) return null;
 
   const weight = TRAIT_WEIGHTS[traitPath] || 1;
-  const label = traitPath.replace(/\./g, ' > ');
+  const label = TRAIT_LABELS[traitPath] || traitPath;
 
   // Boolean comparison (handles string 'true'/'false' from UI)
   if (typeof speciesValue === 'boolean') {
@@ -253,9 +273,9 @@ export function scoreSpecies(
       .filter(Boolean)
   );
 
-  const unobserved_critical_traits = CRITICAL_SAFETY_TRAITS.filter(
-    trait => !answeredTraitPaths.has(trait)
-  );
+  const unobserved_critical_traits = CRITICAL_SAFETY_TRAITS
+    .filter(trait => !answeredTraitPaths.has(trait))
+    .map(trait => TRAIT_LABELS[trait] || trait);
 
   return {
     species_id: species.id,

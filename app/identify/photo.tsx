@@ -2,6 +2,7 @@ import React, { useState, useEffect } from 'react';
 import { View, Text, Image, StyleSheet } from 'react-native';
 import { useRouter } from 'expo-router';
 import * as ImagePicker from 'expo-image-picker';
+import * as Location from 'expo-location';
 import { SafeAreaView } from 'react-native-safe-area-context';
 import { PressableScale } from '@/src/components/ui/pressable-scale';
 import { useObservation } from '@/src/hooks/use-observation';
@@ -11,12 +12,29 @@ import { typography } from '@/src/constants/typography';
 
 export default function PhotoScreen() {
   const router = useRouter();
-  const { startSession, setPhoto } = useObservation();
+  const { startSession, setPhoto, setLocation } = useObservation();
   const [photoUri, setPhotoUri] = useState<string | null>(null);
 
   useEffect(() => {
     startSession(questions);
+    captureLocation();
   }, []);
+
+  const captureLocation = async () => {
+    const { status } = await Location.requestForegroundPermissionsAsync();
+    if (status !== 'granted') return;
+    try {
+      const loc = await Location.getCurrentPositionAsync({
+        accuracy: Location.Accuracy.Balanced,
+      });
+      setLocation({
+        latitude: loc.coords.latitude,
+        longitude: loc.coords.longitude,
+        altitude: loc.coords.altitude,
+        accuracy: loc.coords.accuracy,
+      });
+    } catch {}
+  };
 
   const takePhoto = async () => {
     const permission = await ImagePicker.requestCameraPermissionsAsync();

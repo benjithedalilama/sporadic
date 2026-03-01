@@ -20,8 +20,8 @@ import { typography } from '@/src/constants/typography';
 import type { QuestionOption } from '@/src/types/question';
 
 const SPRING_CONFIG = {
-  damping: 20,
-  stiffness: 200,
+  damping: 25,
+  stiffness: 400,
 };
 
 const SWIPE_THRESHOLD = 80;
@@ -78,7 +78,7 @@ export default function ObserveScreen() {
       direction.current = dir;
       const exitTo = dir === 'forward' ? -screenWidth : screenWidth;
       translateX.value = withSpring(exitTo, SPRING_CONFIG);
-      cardOpacity.value = withSpring(0, { ...SPRING_CONFIG, stiffness: 300 });
+      cardOpacity.value = withSpring(0, { ...SPRING_CONFIG, stiffness: 500 });
 
       setTimeout(() => {
         if (dir === 'forward') {

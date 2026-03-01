@@ -13,11 +13,19 @@ export interface SpeciesMatch {
   unobserved_critical_traits: string[];
 }
 
+export interface LocationData {
+  latitude: number;
+  longitude: number;
+  altitude?: number | null;
+  accuracy?: number | null;
+}
+
 export interface ObservationSession {
   id: string;
   started_at: number;
   completed_at?: number;
   photo_uri?: string;
+  location?: LocationData;
   answers: ObservationAnswer[];
   matches: SpeciesMatch[];
   selected_species_id?: string;

@@ -29,18 +29,18 @@ function TypingIndicator() {
   useEffect(() => {
     dot1.value = withRepeat(
       withSequence(
-        withTiming(-8, { duration: 300 }),
-        withTiming(0, { duration: 300 })
+        withTiming(-4, { duration: 250 }),
+        withTiming(0, { duration: 250 })
       ),
       -1,
       false
     );
     dot2.value = withRepeat(
       withDelay(
-        150,
+        120,
         withSequence(
-          withTiming(-8, { duration: 300 }),
-          withTiming(0, { duration: 300 })
+          withTiming(-4, { duration: 250 }),
+          withTiming(0, { duration: 250 })
         )
       ),
       -1,
@@ -48,10 +48,10 @@ function TypingIndicator() {
     );
     dot3.value = withRepeat(
       withDelay(
-        300,
+        240,
         withSequence(
-          withTiming(-8, { duration: 300 }),
-          withTiming(0, { duration: 300 })
+          withTiming(-4, { duration: 250 }),
+          withTiming(0, { duration: 250 })
         )
       ),
       -1,
@@ -115,7 +115,7 @@ export default function ReviewScreen() {
 
   useEffect(() => {
     if (feedback) {
-      feedbackOpacity.value = withSpring(1, { damping: 20, stiffness: 100 });
+      feedbackOpacity.value = withSpring(1, { damping: 25, stiffness: 400 });
     }
   }, [feedback]);
 

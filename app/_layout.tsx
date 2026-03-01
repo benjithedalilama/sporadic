@@ -64,6 +64,15 @@ export default function RootLayout() {
               headerBackTitle: 'Back',
             }}
           />
+          <Stack.Screen
+            name="journal/[id]"
+            options={{
+              headerStyle: { backgroundColor: colors.cream[50] },
+              headerTintColor: colors.forest[900],
+              headerTitle: 'Observation',
+              headerBackTitle: 'Journal',
+            }}
+          />
         </Stack>
       </ThemeProvider>
     </GestureHandlerRootView>

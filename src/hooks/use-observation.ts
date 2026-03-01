@@ -1,5 +1,5 @@
 import { create } from 'zustand';
-import { ObservationAnswer, ObservationSession } from '@/src/types/observation';
+import { ObservationAnswer, ObservationSession, LocationData } from '@/src/types/observation';
 import { Question, SkipCondition } from '@/src/types/question';
 
 interface ObservationState {
@@ -11,6 +11,7 @@ interface ObservationState {
   // Actions
   startSession: (questions: Question[]) => void;
   setPhoto: (uri: string) => void;
+  setLocation: (location: LocationData) => void;
   answerQuestion: (questionId: string, value: any) => void;
   skipQuestion: (questionId: string) => void;
   goToQuestion: (index: number) => void;
@@ -98,6 +99,12 @@ export const useObservation = create<ObservationState>((set, get) => ({
     const { session } = get();
     if (!session) return;
     set({ session: { ...session, photo_uri: uri } });
+  },
+
+  setLocation: (location: LocationData) => {
+    const { session } = get();
+    if (!session) return;
+    set({ session: { ...session, location } });
   },
 
   answerQuestion: (questionId: string, value: any) => {

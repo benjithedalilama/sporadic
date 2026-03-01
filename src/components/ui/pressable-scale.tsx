@@ -10,8 +10,8 @@ import * as Haptics from 'expo-haptics';
 const AnimatedPressable = Animated.createAnimatedComponent(Pressable);
 
 const SPRING_CONFIG = {
-  damping: 15,
-  stiffness: 150,
+  damping: 20,
+  stiffness: 300,
 };
 
 export interface PressableScaleProps extends PressableProps {
