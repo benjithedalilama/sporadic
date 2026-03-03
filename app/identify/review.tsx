@@ -12,6 +12,7 @@ import Animated, {
   Easing,
 } from 'react-native-reanimated';
 import { PressableScale } from '@/src/components/ui/pressable-scale';
+import { LinkedText } from '@/src/components/ui/linked-text';
 import { EdibilityBadge } from '@/src/components/species/edibility-badge';
 import { useObservation } from '@/src/hooks/use-observation';
 import { useAiFeedback } from '@/src/hooks/use-ai-feedback';
@@ -213,7 +214,7 @@ export default function ReviewScreen() {
             </View>
           ) : feedback ? (
             <Animated.View style={[styles.feedbackBubble, feedbackAnimStyle]}>
-              <Text style={styles.feedbackText}>{feedback}</Text>
+              <LinkedText text={feedback} style={styles.feedbackText} />
             </Animated.View>
           ) : null}
         </View>

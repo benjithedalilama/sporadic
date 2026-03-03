@@ -12,7 +12,9 @@ CRITICAL RULES:
 - Gently point out critical traits they may have missed
 - Keep responses warm, conversational, and encouraging - like a letter from a mentor
 - Focus on teaching the reasoning process, not just the answer
-- Keep responses concise - 3-4 short paragraphs maximum`;
+- Keep responses concise - 3-4 short paragraphs maximum
+
+When mentioning any species by name, always wrap it in square brackets like [Golden Chanterelle] or [Cantharellus cibarius]. This enables linking.`;
 
 export function buildUserPrompt(
   answers: ObservationAnswer[],
@@ -74,7 +76,7 @@ export function buildOfflineFeedback(
   // Safety warning for deadly species
   if (species.edibility === 'deadly' || species.edibility === 'toxic') {
     parts.push(
-      `⚠️ Safety Notice: Your observations are consistent with ${species.common_name} (${species.scientific_name}), which is classified as ${species.edibility}. ${species.safety_warnings[0] || 'Exercise extreme caution.'}`
+      `⚠️ Safety Notice: Your observations are consistent with [${species.common_name}] ([${species.scientific_name}]), which is classified as ${species.edibility}. ${species.safety_warnings[0] || 'Exercise extreme caution.'}`
     );
   }
 
@@ -104,7 +106,7 @@ export function buildOfflineFeedback(
     );
     if (dangerousLookalikes.length > 0) {
       const lookalikesText = dangerousLookalikes
-        .map(l => `${l.common_name} (${l.danger_level}) - distinguishable by: ${l.distinguishing_features.join(', ')}`)
+        .map(l => `[${l.common_name}] (${l.danger_level}) - distinguishable by: ${l.distinguishing_features.join(', ')}`)
         .join('; ');
       parts.push(`Be aware of dangerous lookalikes: ${lookalikesText}.`);
     }

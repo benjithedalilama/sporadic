@@ -3,6 +3,7 @@ import { View, Text, ScrollView, Image, StyleSheet } from 'react-native';
 import { useLocalSearchParams } from 'expo-router';
 import { SafeAreaView } from 'react-native-safe-area-context';
 import { Card } from '@/src/components/ui/card';
+import { LinkedText } from '@/src/components/ui/linked-text';
 import { EdibilityBadge } from '@/src/components/species/edibility-badge';
 import { getSpeciesById } from '@/src/data/species';
 import { getJournalEntry } from '@/src/lib/storage';
@@ -228,7 +229,7 @@ export default function JournalDetailScreen() {
           <View style={styles.section}>
             <Text style={styles.sectionTitle}>Mentor Feedback</Text>
             <Card style={styles.feedbackCard}>
-              <Text style={styles.feedbackText}>{session.ai_feedback}</Text>
+              <LinkedText text={session.ai_feedback} style={styles.feedbackText} />
             </Card>
           </View>
         )}

@@ -1,6 +1,6 @@
 import React from 'react';
 import { View, Text, ScrollView, StyleSheet } from 'react-native';
-import { useLocalSearchParams } from 'expo-router';
+import { useLocalSearchParams, useRouter } from 'expo-router';
 import { colors, spacing, borderRadius } from '@/src/constants/theme';
 import { typography } from '@/src/constants/typography';
 import { Card } from '@/src/components/ui/card';
@@ -24,6 +24,7 @@ const DANGER_LABELS: Record<DangerLevel, string> = {
 
 export default function SpeciesDetailScreen() {
   const { id } = useLocalSearchParams<{ id: string }>();
+  const router = useRouter();
   const species = getSpeciesById(id);
 
   if (!species) {
@@ -81,34 +82,44 @@ export default function SpeciesDetailScreen() {
       {species.lookalikes.length > 0 && (
         <View style={styles.section}>
           <Text style={styles.sectionTitle}>Lookalikes</Text>
-          {species.lookalikes.map((lookalike) => (
-            <Card key={lookalike.species_id} style={styles.lookalikeCard}>
-              <View style={styles.lookalikeHeader}>
-                <Text style={styles.lookalikeName}>
-                  {lookalike.common_name}
-                </Text>
-                <View
-                  style={[
-                    styles.dangerBadge,
-                    {
-                      backgroundColor:
-                        DANGER_COLORS[lookalike.danger_level],
-                    },
-                  ]}
-                >
-                  <Text style={styles.dangerBadgeText}>
-                    {DANGER_LABELS[lookalike.danger_level]}
+          {species.lookalikes.map((lookalike) => {
+            const lookalikeSpecies = getSpeciesById(lookalike.species_id);
+            return (
+              <Card
+                key={lookalike.species_id}
+                style={styles.lookalikeCard}
+                onPress={lookalikeSpecies ? () => router.push(`/species/${lookalike.species_id}`) : undefined}
+              >
+                <View style={styles.lookalikeHeader}>
+                  <Text style={styles.lookalikeName}>
+                    {lookalike.common_name}
                   </Text>
+                  <View
+                    style={[
+                      styles.dangerBadge,
+                      {
+                        backgroundColor:
+                          DANGER_COLORS[lookalike.danger_level],
+                      },
+                    ]}
+                  >
+                    <Text style={styles.dangerBadgeText}>
+                      {DANGER_LABELS[lookalike.danger_level]}
+                    </Text>
+                  </View>
                 </View>
-              </View>
-              {lookalike.distinguishing_features.map((feature, i) => (
-                <View key={i} style={styles.bulletRow}>
-                  <Text style={styles.bullet}>{'\u2022'}</Text>
-                  <Text style={styles.bulletText}>{feature}</Text>
-                </View>
-              ))}
-            </Card>
-          ))}
+                {lookalike.distinguishing_features.map((feature, i) => (
+                  <View key={i} style={styles.bulletRow}>
+                    <Text style={styles.bullet}>{'\u2022'}</Text>
+                    <Text style={styles.bulletText}>{feature}</Text>
+                  </View>
+                ))}
+                {lookalikeSpecies && (
+                  <Text style={styles.viewDetailsText}>View details &gt;</Text>
+                )}
+              </Card>
+            );
+          })}
         </View>
       )}
 
@@ -230,6 +241,11 @@ const styles = StyleSheet.create({
     fontWeight: '600',
     letterSpacing: 0.5,
     textTransform: 'uppercase',
+  },
+  viewDetailsText: {
+    ...typography.caption,
+    color: colors.forest[600],
+    marginTop: spacing.sm,
   },
   warningCard: {
     backgroundColor: colors.amber[50],
