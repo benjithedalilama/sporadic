@@ -1,5 +1,5 @@
 import { Species, ObservableTraits, HymeniumType, SmellType, FleshColorChange } from '@/src/types/species';
-import { ObservationAnswer } from '@/src/types/observation';
+import { ObservationAnswer, TraitConflict } from '@/src/types/observation';
 import { SpeciesMatch } from '@/src/types/observation';
 
 // Human-readable labels for trait paths
@@ -144,6 +144,8 @@ interface TraitComparison {
   matched: boolean;
   weight: number;
   label: string;
+  observed_value: any;
+  expected_value: any;
 }
 
 function compareTrait(
@@ -170,6 +172,8 @@ function compareTrait(
       matched: observed === speciesValue,
       weight,
       label,
+      observed_value: observed,
+      expected_value: speciesValue,
     };
   }
 
@@ -180,6 +184,8 @@ function compareTrait(
       matched: observedValue === speciesValue,
       weight,
       label,
+      observed_value: observedValue,
+      expected_value: speciesValue,
     };
   }
 
@@ -190,6 +196,8 @@ function compareTrait(
       matched: observedValue === speciesValue,
       weight,
       label,
+      observed_value: observedValue,
+      expected_value: speciesValue,
     };
   }
 
@@ -200,6 +208,8 @@ function compareTrait(
       matched: colorMatches(observedValue, speciesValue),
       weight,
       label,
+      observed_value: observedValue,
+      expected_value: speciesValue,
     };
   }
 
@@ -211,6 +221,8 @@ function compareTrait(
       matched: hasOverlap,
       weight,
       label,
+      observed_value: observedValue,
+      expected_value: speciesValue,
     };
   }
 
@@ -221,6 +233,8 @@ function compareTrait(
       matched: speciesValue.includes(observedValue),
       weight,
       label,
+      observed_value: observedValue,
+      expected_value: speciesValue,
     };
   }
 
@@ -232,10 +246,67 @@ function compareTrait(
       matched: observedValue >= min && observedValue <= max,
       weight,
       label,
+      observed_value: observedValue,
+      expected_value: speciesValue,
     };
   }
 
   return null;
+}
+
+// Format a raw trait value into a human-readable string
+function formatValue(value: any, traitPath: string): string {
+  if (typeof value === 'boolean') {
+    return value ? 'yes' : 'no';
+  }
+  if (typeof value === 'number') {
+    return `${value} cm`;
+  }
+  if (Array.isArray(value)) {
+    // Numeric range [min, max]
+    if (value.length === 2 && typeof value[0] === 'number') {
+      return `${value[0]}-${value[1]} cm`;
+    }
+    // Color hex array — not useful to show hex codes
+    if (traitPath.includes('color')) {
+      return 'observed color';
+    }
+    return value.map(v => String(v).replace(/_/g, ' ')).join(', ');
+  }
+  if (typeof value === 'string') {
+    if (traitPath.includes('color') && value.startsWith('#')) {
+      return 'observed color';
+    }
+    return value.replace(/_/g, ' ');
+  }
+  return String(value);
+}
+
+export function formatConflictMessage(conflict: string | TraitConflict): string {
+  if (typeof conflict === 'string') return conflict;
+
+  const { label, expected, observed } = conflict;
+
+  // Boolean traits
+  if (expected === 'yes' || expected === 'no') {
+    if (expected === 'yes') {
+      return `${label}: expected, not observed`;
+    }
+    return `${label}: not expected, but observed`;
+  }
+
+  // Color traits — hex values aren't meaningful to show
+  if (label.toLowerCase().includes('color')) {
+    return `${label} doesn't match`;
+  }
+
+  // Range traits (e.g. "3-12 cm")
+  if (/^\d+(\.\d+)?-\d+(\.\d+)? cm$/.test(expected)) {
+    return `${label} is ${expected}, observed ${observed}`;
+  }
+
+  // Enum/array default
+  return `${label} is ${expected}, not ${observed}`;
 }
 
 // Critical traits that indicate danger if unobserved
@@ -263,7 +334,13 @@ export function scoreSpecies(
   const score = totalWeight > 0 ? matchedWeight / totalWeight : 0;
 
   const matched_traits = comparisons.filter(c => c.matched).map(c => c.label);
-  const conflicting_traits = comparisons.filter(c => !c.matched).map(c => c.label);
+  const conflicting_traits: TraitConflict[] = comparisons
+    .filter(c => !c.matched)
+    .map(c => ({
+      label: c.label,
+      expected: formatValue(c.expected_value, c.trait_path),
+      observed: formatValue(c.observed_value, c.trait_path),
+    }));
 
   // Identify unobserved critical traits
   const answeredTraitPaths = new Set(

@@ -1,5 +1,6 @@
 import { Species } from '@/src/types/species';
 import { ObservationAnswer, SpeciesMatch } from '@/src/types/observation';
+import { formatConflictMessage } from '@/src/lib/matching-engine';
 
 export const SOCRATIC_SYSTEM_PROMPT = `You are a warm, encouraging mycology mentor helping a forager learn to identify mushrooms through careful observation. Your role is Socratic - you guide thinking rather than giving definitive answers.
 
@@ -29,7 +30,7 @@ export function buildUserPrompt(
 
   const matchedTraits = topMatch.matched_traits.join(', ');
   const conflictingTraits = topMatch.conflicting_traits.length > 0
-    ? topMatch.conflicting_traits.join(', ')
+    ? topMatch.conflicting_traits.map(formatConflictMessage).join(', ')
     : 'none';
   const unobserved = topMatch.unobserved_critical_traits.length > 0
     ? topMatch.unobserved_critical_traits.join(', ')
@@ -87,8 +88,9 @@ export function buildOfflineFeedback(
 
   // Conflicts
   if (topMatch.conflicting_traits.length > 0) {
+    const conflictDetails = topMatch.conflicting_traits.map(formatConflictMessage).join(', ');
     parts.push(
-      `However, some observations didn't quite fit: ${topMatch.conflicting_traits.join(', ')}. It's worth double-checking these traits.`
+      `However, some observations didn't quite fit: ${conflictDetails}. It's worth double-checking these traits.`
     );
   }
 

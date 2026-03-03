@@ -19,6 +19,7 @@ import { useAiFeedback } from '@/src/hooks/use-ai-feedback';
 import { useSpeciesFilter } from '@/src/hooks/use-species-filter';
 import { useJournal } from '@/src/hooks/use-journal';
 import { getSpeciesById } from '@/src/data/species';
+import { formatConflictMessage } from '@/src/lib/matching-engine';
 import { colors, spacing, borderRadius, shadows } from '@/src/constants/theme';
 import { typography } from '@/src/constants/typography';
 
@@ -197,6 +198,20 @@ export default function ReviewScreen() {
               </View>
             ))}
           </View>
+
+          {topMatch.conflicting_traits.length > 0 && (
+            <View style={styles.conflictsSection}>
+              <Text style={styles.conflictsTitle}>Observations That Differ</Text>
+              {topMatch.conflicting_traits.map((conflict, i) => (
+                <View key={i} style={styles.featureRow}>
+                  <Text style={styles.conflictBullet}>{"--"}</Text>
+                  <Text style={styles.conflictText}>
+                    {formatConflictMessage(conflict)}
+                  </Text>
+                </View>
+              ))}
+            </View>
+          )}
         </View>
 
         {/* AI Feedback panel */}
@@ -325,6 +340,27 @@ const styles = StyleSheet.create({
   featuresTitle: {
     ...typography.heading3,
     color: colors.indigo[800],
+  },
+  conflictsSection: {
+    gap: spacing.sm,
+    backgroundColor: colors.amber[50],
+    borderRadius: borderRadius.md,
+    padding: spacing.md,
+    borderLeftWidth: 3,
+    borderLeftColor: colors.amber[400],
+  },
+  conflictsTitle: {
+    ...typography.heading3,
+    color: colors.amber[800],
+  },
+  conflictBullet: {
+    ...typography.body,
+    color: colors.amber[500],
+  },
+  conflictText: {
+    ...typography.body,
+    color: colors.amber[800],
+    flex: 1,
   },
   featureRow: {
     flexDirection: 'row',

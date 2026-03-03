@@ -5,11 +5,17 @@ export interface ObservationAnswer {
   timestamp: number;
 }
 
+export interface TraitConflict {
+  label: string;       // "Cap shape"
+  expected: string;    // "convex, flat"
+  observed: string;    // "funnel"
+}
+
 export interface SpeciesMatch {
   species_id: string;
   score: number; // 0-1
   matched_traits: string[];
-  conflicting_traits: string[];
+  conflicting_traits: (string | TraitConflict)[];
   unobserved_critical_traits: string[];
 }
 

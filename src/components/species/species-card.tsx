@@ -7,6 +7,7 @@ import { EdibilityBadge } from './edibility-badge';
 import { MatchIndicator } from './match-indicator';
 import type { Species } from '@/src/types/species';
 import type { SpeciesMatch } from '@/src/types/observation';
+import { formatConflictMessage } from '@/src/lib/matching-engine';
 
 export interface SpeciesCardProps {
   species: Species;
@@ -41,9 +42,13 @@ export function SpeciesCard({ species, match, onPress }: SpeciesCardProps) {
       </View>
 
       {match.conflicting_traits.length > 0 && (
-        <Text style={styles.conflicts}>
-          Conflicts: {match.conflicting_traits.join(', ')}
-        </Text>
+        <View style={styles.conflictsSection}>
+          {match.conflicting_traits.map((conflict, i) => (
+            <Text key={i} style={styles.conflictItem}>
+              {formatConflictMessage(conflict)}
+            </Text>
+          ))}
+        </View>
       )}
     </Card>
   );
@@ -84,9 +89,12 @@ const styles = StyleSheet.create({
     ...typography.caption,
     color: colors.gray[600],
   },
-  conflicts: {
+  conflictsSection: {
+    marginTop: spacing.sm,
+    gap: 2,
+  },
+  conflictItem: {
     ...typography.caption,
     color: colors.amber[700],
-    marginTop: spacing.sm,
   },
 });

@@ -25,7 +25,7 @@ export const config = {
     wikidata: {
       endpoint: 'https://query.wikidata.org/sparql',
       batchSize: 20,
-      userAgent: 'SporadicPipeline/1.0 (https://github.com/mushy-app; data pipeline)',
+      userAgent: 'SporadicPipeline/1.0 (https://github.com/benjithedalilama/sporadic; data pipeline)',
     },
     mushroomObserver: {
       namesUrl: 'https://mushroomobserver.org/names.csv',
@@ -33,7 +33,7 @@ export const config = {
     },
     wikipedia: {
       endpoint: 'https://en.wikipedia.org/w/api.php',
-      userAgent: 'SporadicPipeline/1.0 (https://github.com/mushy-app; data pipeline)',
+      userAgent: 'SporadicPipeline/1.0 (https://github.com/benjithedalilama/sporadic; data pipeline)',
     },
   },
 
