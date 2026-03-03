@@ -1,5 +1,5 @@
 import React, { useCallback, useEffect, useRef } from 'react';
-import { View, Text, StyleSheet, useWindowDimensions, Pressable } from 'react-native';
+import { View, Text, ScrollView, StyleSheet, useWindowDimensions, Pressable } from 'react-native';
 import { useRouter } from 'expo-router';
 import { SafeAreaView } from 'react-native-safe-area-context';
 import Animated, {
@@ -231,12 +231,18 @@ export default function ObserveScreen() {
 
       <GestureDetector gesture={panGesture}>
         <Animated.View style={[styles.cardWrapper, animatedCardStyle]}>
-          <QuestionCard
-            question={displayQuestion}
-            value={displayValue}
-            onChange={handleCardChange}
-            onSkip={handleSkip}
-          />
+          <ScrollView
+            contentContainerStyle={styles.cardScroll}
+            showsVerticalScrollIndicator={false}
+            keyboardShouldPersistTaps="handled"
+          >
+            <QuestionCard
+              question={displayQuestion}
+              value={displayValue}
+              onChange={handleCardChange}
+              onSkip={handleSkip}
+            />
+          </ScrollView>
         </Animated.View>
       </GestureDetector>
 
@@ -279,8 +285,11 @@ const styles = StyleSheet.create({
   },
   cardWrapper: {
     flex: 1,
-    justifyContent: 'center',
     paddingHorizontal: spacing['3xl'],
+  },
+  cardScroll: {
+    flexGrow: 1,
+    justifyContent: 'center',
   },
   emptyState: {
     flex: 1,

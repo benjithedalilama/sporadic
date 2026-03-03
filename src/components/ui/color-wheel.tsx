@@ -1,4 +1,4 @@
-import React, { useMemo, useEffect } from 'react';
+import React, { useMemo, useEffect, useState, useCallback } from 'react';
 import { View, Text, StyleSheet } from 'react-native';
 import { Gesture, GestureDetector } from 'react-native-gesture-handler';
 import Animated, {
@@ -54,81 +54,71 @@ function RingSegments() {
 }
 
 export function ColorWheel({ selectedHex, onSelect }: ColorWheelProps) {
-  const hue = useSharedValue(0);
-  const lightness = useSharedValue(0.5);
-  const previewHex = useSharedValue(selectedHex ?? hslToHex(0, FIXED_SATURATION, 0.5));
+  const [currentHue, setCurrentHue] = useState(0);
+  const [currentLightness, setCurrentLightness] = useState(0.5);
+  const [displayHex, setDisplayHex] = useState(
+    selectedHex ?? hslToHex(0, FIXED_SATURATION, 0.5),
+  );
   const sliderX = useSharedValue(SLIDER_WIDTH * 0.5);
 
   // Sync from external selectedHex prop
   useEffect(() => {
     if (!selectedHex) return;
     const hsl = hexToHsl(selectedHex);
-    hue.value = hsl.h;
-    lightness.value = Math.max(0.1, Math.min(0.9, hsl.l));
-    sliderX.value = Math.max(0.1, Math.min(0.9, hsl.l)) * SLIDER_WIDTH;
-    previewHex.value = selectedHex;
+    setCurrentHue(hsl.h);
+    const l = Math.max(0.1, Math.min(0.9, hsl.l));
+    setCurrentLightness(l);
+    sliderX.value = l * SLIDER_WIDTH;
+    setDisplayHex(selectedHex);
   }, [selectedHex]);
 
-  const emitColor = (h: number, l: number) => {
-    const hex = hslToHex(h, FIXED_SATURATION, l);
-    onSelect(hex);
-  };
+  const handleRingTouch = useCallback(
+    (x: number, y: number) => {
+      const angle = getAngleFromPosition(x, y, RING_RADIUS, RING_RADIUS);
+      const hex = hslToHex(angle, FIXED_SATURATION, currentLightness);
+      setCurrentHue(angle);
+      setDisplayHex(hex);
+      onSelect(hex);
+    },
+    [currentLightness, onSelect],
+  );
 
-  // Ring pan gesture
+  const handleSliderTouch = useCallback(
+    (x: number) => {
+      const clamped = Math.max(0, Math.min(SLIDER_WIDTH, x));
+      const l = Math.max(0.1, Math.min(0.9, clamped / SLIDER_WIDTH));
+      const hex = hslToHex(currentHue, FIXED_SATURATION, l);
+      setCurrentLightness(l);
+      sliderX.value = clamped;
+      setDisplayHex(hex);
+      onSelect(hex);
+    },
+    [currentHue, onSelect],
+  );
+
+  // Ring pan gesture — run all computation on JS thread
   const ringGesture = Gesture.Pan()
     .onBegin((e) => {
-      const angle = getAngleFromPosition(
-        e.x,
-        e.y,
-        RING_RADIUS,
-        RING_RADIUS,
-      );
-      hue.value = angle;
-      previewHex.value = hslToHex(angle, FIXED_SATURATION, lightness.value);
-      runOnJS(emitColor)(angle, lightness.value);
+      runOnJS(handleRingTouch)(e.x, e.y);
     })
     .onUpdate((e) => {
-      const angle = getAngleFromPosition(
-        e.x,
-        e.y,
-        RING_RADIUS,
-        RING_RADIUS,
-      );
-      hue.value = angle;
-      previewHex.value = hslToHex(angle, FIXED_SATURATION, lightness.value);
-      runOnJS(emitColor)(angle, lightness.value);
+      runOnJS(handleRingTouch)(e.x, e.y);
     })
     .hitSlop({ top: 10, bottom: 10, left: 10, right: 10 });
 
-  // Slider pan gesture
+  // Slider pan gesture — run all computation on JS thread
   const sliderGesture = Gesture.Pan()
     .onBegin((e) => {
-      const x = Math.max(0, Math.min(SLIDER_WIDTH, e.x));
-      const l = Math.max(0.1, Math.min(0.9, x / SLIDER_WIDTH));
-      sliderX.value = x;
-      lightness.value = l;
-      previewHex.value = hslToHex(hue.value, FIXED_SATURATION, l);
-      runOnJS(emitColor)(hue.value, l);
+      runOnJS(handleSliderTouch)(e.x);
     })
     .onUpdate((e) => {
-      const x = Math.max(0, Math.min(SLIDER_WIDTH, e.x));
-      const l = Math.max(0.1, Math.min(0.9, x / SLIDER_WIDTH));
-      sliderX.value = x;
-      lightness.value = l;
-      previewHex.value = hslToHex(hue.value, FIXED_SATURATION, l);
-      runOnJS(emitColor)(hue.value, l);
+      runOnJS(handleSliderTouch)(e.x);
     })
     .hitSlop({ top: 10, bottom: 10, left: 10, right: 10 });
 
   const thumbAnimatedStyle = useAnimatedStyle(() => ({
     transform: [{ translateX: sliderX.value - THUMB_SIZE / 2 }],
   }));
-
-  const previewAnimatedStyle = useAnimatedStyle(() => ({
-    backgroundColor: previewHex.value,
-  }));
-
-  const currentHex = selectedHex ?? hslToHex(0, FIXED_SATURATION, 0.5);
 
   return (
     <View style={styles.container}>
@@ -137,9 +127,11 @@ export function ColorWheel({ selectedHex, onSelect }: ColorWheelProps) {
         <Animated.View style={styles.ringContainer}>
           <RingSegments />
           {/* Center preview */}
-          <Animated.View style={[styles.preview, previewAnimatedStyle]}>
-            <Text style={styles.previewText}>{currentHex.toUpperCase()}</Text>
-          </Animated.View>
+          <View style={[styles.preview, { backgroundColor: displayHex }]}>
+            <Text style={styles.previewText}>
+              {displayHex.toUpperCase()}
+            </Text>
+          </View>
         </Animated.View>
       </GestureDetector>
 
@@ -157,11 +149,7 @@ export function ColorWheel({ selectedHex, onSelect }: ColorWheelProps) {
                     key={i}
                     style={{
                       flex: 1,
-                      backgroundColor: hslToHex(
-                        hexToHsl(currentHex).h,
-                        FIXED_SATURATION,
-                        l,
-                      ),
+                      backgroundColor: hslToHex(currentHue, FIXED_SATURATION, l),
                     }}
                   />
                 );
