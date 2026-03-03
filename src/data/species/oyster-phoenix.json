@@ -1,0 +1,60 @@
+{
+  "id": "oyster_phoenix",
+  "common_name": "Phoenix Oyster",
+  "scientific_name": "Pleurotus pulmonarius",
+  "key_features": [
+    "According to Hilber they may be distinguished by an anise odor in P."
+  ],
+  "other_features": [
+    "Pileus 27-30 x 15-17 mm, flabelliform (figs.",
+    "9A, 11K, L), whitish to grayish (Munsell, HUE 7/1-7/2 5Y), very pale brown (Munsell, HUE 8/4 10YR) when dry, surface smooth, glabrous, shiny, gelatinous.",
+    "Lamellae decurrent, crowded, 2-3 mm broad, cream, yellow (Munsell, 10YR 8/6) when dry, margin entire.",
+    "Stipe eccentric to lateral, smooth, 2-10 mm long x 2-6 mm diam."
+  ],
+  "where": "Unknown",
+  "edibility": "caution",
+  "season": "Unknown",
+  "region": [
+    "northern_california",
+    "pacific_northwest"
+  ],
+  "notes": "* Pileus: 5 — 20+ cm, convex, becoming broadly convex to flat\n * Gills: Whitish; decurrent if stipe is present; small beetles may be present\n * Spore print: White, greyish, or lilac\n * Stipe: If present, short and offset from the center of the cap; bald\n * Microscopic features: Spores white to lavender-gray when dense, more or less cylindrical, 7.5–11 × 3–4 μm.\n * Odour: Pleasant, like anise",
+  "lookalikes": [],
+  "observable_traits": {
+    "habitat": {
+      "substrate": [
+        "soil"
+      ]
+    },
+    "cap": {
+      "shape": [
+        "convex"
+      ],
+      "color_hex": [],
+      "size_range_cm": [
+        0,
+        0
+      ]
+    },
+    "hymenium": {
+      "type": "gills"
+    },
+    "stalk": {
+      "present": true,
+      "ring": false,
+      "volva": false
+    },
+    "flesh": {
+      "color_hex": [],
+      "color_change": "none"
+    },
+    "spore_print": {
+      "color_hex": []
+    },
+    "smell": "anise",
+    "bruising": {
+      "bruises": false
+    }
+  },
+  "safety_warnings": []
+}

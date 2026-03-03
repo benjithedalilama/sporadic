@@ -1,0 +1,59 @@
+{
+  "id": "split_gill",
+  "common_name": "Split Gill",
+  "scientific_name": "Schizophyllum commune",
+  "key_features": [
+    "Schizophyllum commune is usually described as a morphological species of global distribution, but some research has suggested that it may be a species complex encompassing several cryptic species of more narrow distribution, as typical of many mushroom-forming Basidiomycota.",
+    "The caps are 1–4 cm wide with white or grayish hairs.",
+    "They grow in shelf-like arrangements, without stalks.",
+    "The gills, which produce basidiospores on their surface, split when the mushroom dries out, earning this mushroom the common name split gill.",
+    "The mushrooms can remain dry for decades and then be revived with moisture."
+  ],
+  "other_features": [],
+  "where": "It is common in rotting wood. It can be found throughout the world, year-round in places such as North America.",
+  "edibility": "caution",
+  "season": "Unknown",
+  "region": [
+    "northern_california",
+    "pacific_northwest"
+  ],
+  "notes": "Schizophyllum commune is usually described as a morphological species of global distribution, but some research has suggested that it may be a species complex encompassing several cryptic species of more narrow distribution, as typical of many mushroom-forming Basidiomycota.\n\nThe caps are 1–4 cm wide with white or grayish hairs. They grow in shelf-like arrangements, without stalks. The gills, which produce basidiospores on their surface, split when the mushroom dries out, earning this mushroom the common name split gill. The mushrooms can remain dry for decades and then be revived with moisture. The spore print is white.",
+  "lookalikes": [],
+  "observable_traits": {
+    "habitat": {
+      "substrate": [
+        "dead_wood"
+      ]
+    },
+    "cap": {
+      "shape": [
+        "convex"
+      ],
+      "color_hex": [],
+      "size_range_cm": [
+        0,
+        0
+      ]
+    },
+    "hymenium": {
+      "type": "gills"
+    },
+    "stalk": {
+      "present": true,
+      "ring": false,
+      "volva": false
+    },
+    "flesh": {
+      "color_hex": [],
+      "color_change": "none"
+    },
+    "spore_print": {
+      "color_hex": []
+    },
+    "smell": "none",
+    "bruising": {
+      "bruises": false
+    }
+  },
+  "safety_warnings": []
+}

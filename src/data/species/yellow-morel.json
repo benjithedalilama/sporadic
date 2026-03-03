@@ -1,0 +1,71 @@
+{
+  "id": "yellow_morel",
+  "common_name": "Yellow Morel",
+  "scientific_name": "Morchella esculenta",
+  "key_features": [
+    "!image 43681!",
+    "!image 43682!",
+    "!image 43678!",
+    "!image 38007!",
+    "!image 41966!"
+  ],
+  "other_features": [
+    "!image 43681!",
+    "!image 43682!",
+    "!image 43678!",
+    "!image 38007!"
+  ],
+  "where": "In woods, under elm, cotton wood. ash, apple, wild cherry and other trees Railroad right of ways, burned areas",
+  "edibility": "choice",
+  "season": "Europe, Asia, North America.",
+  "region": [
+    "northern_california",
+    "pacific_northwest"
+  ],
+  "notes": "Also called yellow morel..... Sponge mushroom, Gray Morel, Land Fish, Merkel, Molly Moocher Current Name: Morchella esculenta (L.) Pers., Syn. meth. fung. (Göttingen) 2: 618 Synonymy: Helvella esculenta (L.) Sowerby, Col. fig. Engl. Fung. Mushr. 1: pl. 51 Morchella conica Pers., Traité sur les Champignons Comestibles (Paris): 257 Morchella conica var. angusticeps Peck, Morchella esculenta (L.) Pers.,: 618 subsp. esculenta Morchella esculenta var. rotunda (Fr.) I.R. Hall, P.K. Buchanan, Wang{?} & Cole, Morchella esculenta var. umbrina (Boud.) S. Imai, Science Rep. Yokohama Nat. Univ., Section 2 3: 7 Morchella esculenta var. vulgaris (Pers.) A. Gennari, Morchella esculenta a rotunda Fr., Syst. mycol. (Lundae) 2: 7 Morchella esculenta ß vulgaris Pers., Syn. meth. fung. (Göttingen) 2: 619 Morchella rotunda (Fr.) Boud., Morchella rotunda var. cinerea Boud., Bull. Soc. mycol. Fr. 13: 136 Morchella rotunda var. esculenta (L.) Jacquet., in Jacquetant & Bon, Docums Mycol. 14(no. 56): 1 Morchella umbrina Boud., Bull. Soc. mycol. Fr. 13: 138 Morchella vulgaris (Pers.) Boud., Morellus esculentus (L.) Eaton, Man. Bot., Edn 2: 324 Phallus esculentus L., Sp. pl. 2: 1178 Phallus esculentus L., Sp. pl. 2: 1178 var. esculentus",
+  "lookalikes": [
+    {
+      "species_id": "morchella_species",
+      "common_name": "",
+      "danger_level": "safe",
+      "distinguishing_features": []
+    }
+  ],
+  "observable_traits": {
+    "habitat": {
+      "substrate": [
+        "soil"
+      ]
+    },
+    "cap": {
+      "shape": [
+        "convex"
+      ],
+      "color_hex": [],
+      "size_range_cm": [
+        0,
+        0
+      ]
+    },
+    "hymenium": {
+      "type": "smooth"
+    },
+    "stalk": {
+      "present": true,
+      "ring": false,
+      "volva": false
+    },
+    "flesh": {
+      "color_hex": [],
+      "color_change": "none"
+    },
+    "spore_print": {
+      "color_hex": []
+    },
+    "smell": "none",
+    "bruising": {
+      "bruises": false
+    }
+  },
+  "safety_warnings": []
+}

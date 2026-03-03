@@ -1,0 +1,61 @@
+{
+  "id": "witchs_hat",
+  "common_name": "Witch's Hat",
+  "scientific_name": "Hygrocybe conica",
+  "key_features": [
+    "Odor and Taste: Not distinctive."
+  ],
+  "other_features": [
+    "Ecology: Saprobic under hardwoods or conifers;",
+    "growing alone or gregariously;",
+    "spring through fall, winter in warmer climates;",
+    "widely distributed in North America."
+  ],
+  "where": "Saprobic under hardwoods or conifers; growing alone or gregariously; spring through fall, winter in warmer climates",
+  "edibility": "toxic",
+  "season": "widely distributed",
+  "region": [
+    "northern_california",
+    "pacific_northwest"
+  ],
+  "notes": "Current Name: Hygrocybe conica (Schaeff.) P. Kumm., Führ. Pilzk. (Zwickau): 111 Synonymy: Agaricus conicus Schaeff., Fung. Bavar. Palat. 4: 2 Agaricus tristis Pers., Observ. mycol. (Lipsiae) 2: 42 Godfrinia conica (Schaeff.) Maire, Bull. Soc. mycol. Fr. 18(suppl.): 116 Hygrocybe chloroides (Malençon) Kovalenko, Opredelitel' Gribov SSSR (Leningrad): 73 Hygrocybe cinereifolia Courtec. & Priou, in Courtecuisse, Docums Mycol. 22(no. 86): 69 Hygrocybe conica f. pseudoconica (J.E. Lange) Arnolds, Persoonia 12: 476 Hygrocybe conica var. chloroides (Malençon) Bon, Docums Mycol. 15(no. 59): 52 Hygrocybe conica var. olivaceonigra (P.D. Orton) Arnolds, Taxon: 122 Hygrocybe conica var. tristis (Pers.) Heinem., Bull. Jard. bot. État Brux. 33: 432 Hygrocybe olivaceonigra (P.D. Orton) M.M. Moser, in Gams, Kl. Krypt.-Fl., Edn 3 (Stuttgart) 2b/2: 66 Hygrocybe pseudoconica J.E. Lange, Dansk bot. Ark. 4(no. 4): 24 Hygrocybe tristis (Pers.) F.H. Møller [as 'trista'], Fungi Faeroes 1: 140 Hygrophorus conicus (Schaeff.) Fr., Epicr. syst. mycol. (Upsaliae): 331 [1836-1838] Hygrophorus conicus var. chloroides Malençon, Champignon Supérieurs du Maroc 2: 496 Hygrophorus conicus var. olivaceoniger (P.D. Orton) Arnolds, Persoonia 8: 103 Hygrophorus olivaceoniger P.D. Orton, Trans. Br. mycol. Soc. 43: 263 Hygrophorus tristis (Pers.) Bres., Iconogr. Mycol. 7: 349 \"witch's hat\"",
+  "lookalikes": [],
+  "observable_traits": {
+    "habitat": {
+      "substrate": [
+        "dead_wood",
+        "grass"
+      ]
+    },
+    "cap": {
+      "shape": [
+        "convex"
+      ],
+      "color_hex": [],
+      "size_range_cm": [
+        2,
+        7
+      ]
+    },
+    "hymenium": {
+      "type": "gills"
+    },
+    "stalk": {
+      "present": true,
+      "ring": false,
+      "volva": false
+    },
+    "flesh": {
+      "color_hex": [],
+      "color_change": "none"
+    },
+    "spore_print": {
+      "color_hex": []
+    },
+    "smell": "none",
+    "bruising": {
+      "bruises": false
+    }
+  },
+  "safety_warnings": []
+}

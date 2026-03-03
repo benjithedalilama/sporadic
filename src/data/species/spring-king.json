@@ -1,0 +1,55 @@
+{
+  "id": "spring_king",
+  "common_name": "Spring King Bolete",
+  "scientific_name": "Boletus rex-veris",
+  "key_features": [
+    "Spring King Bolete (Boletus rex-veris)"
+  ],
+  "other_features": [],
+  "where": "Boletus rex-veris is found under pines (Pinus ponderosa, P. contorta subsp. murrayana) and firs (Abies concolor and Abies species) at elevations of 3000 to 7000 ft. It is often buried under needle duff and fruits from May to June in California. In Oregon it fruits at lower elevations, and its range continues into Washington, Idaho, and British Columbia.",
+  "edibility": "caution",
+  "season": "Unknown",
+  "region": [
+    "northern_california",
+    "pacific_northwest"
+  ],
+  "notes": "",
+  "lookalikes": [],
+  "observable_traits": {
+    "habitat": {
+      "substrate": [
+        "soil"
+      ]
+    },
+    "cap": {
+      "shape": [
+        "convex"
+      ],
+      "color_hex": [],
+      "size_range_cm": [
+        0,
+        0
+      ]
+    },
+    "hymenium": {
+      "type": "pores"
+    },
+    "stalk": {
+      "present": true,
+      "ring": false,
+      "volva": false
+    },
+    "flesh": {
+      "color_hex": [],
+      "color_change": "none"
+    },
+    "spore_print": {
+      "color_hex": []
+    },
+    "smell": "none",
+    "bruising": {
+      "bruises": false
+    }
+  },
+  "safety_warnings": []
+}

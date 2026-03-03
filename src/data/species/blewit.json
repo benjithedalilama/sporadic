@@ -1,0 +1,68 @@
+{
+  "id": "blewit",
+  "common_name": "Wood Blewit",
+  "scientific_name": "Lepista nuda",
+  "key_features": [
+    "Cortinarius ssp.",
+    "have cortinas and red-brown spores."
+  ],
+  "other_features": [
+    "Medium to large, purplish to brownish, sapophytic mushroom, with strongly in-rolled cap margin and attached or notched gills, pinkish-light brown spores."
+  ],
+  "where": "leaf litter, pine plantations, lawns, wood mulch, decayed stumps",
+  "edibility": "caution",
+  "season": "widely distributed; usually summer to late fall.",
+  "region": [
+    "northern_california",
+    "pacific_northwest"
+  ],
+  "notes": "English-language common Name: Blewit Clitocybe nuda is very similar to Clitocybe glaucocana According to Denise Gregory's key to Clitocybe in California (), they can be distinguished based on the cap color when young. In the case of C. nuda they should be deep violet or purple. C. glaucocana, on the other hand, is light violaceous, light blue or faintly purple when young. It would be nice to know if there are other reliable ways to distinguish between the two species. As a side note the type species for Lepista is L. panaeolus which from photos looks pretty similar to C. nuda. Singer separates Lepista from Clitocybe on the basis of the smoothness of the spores(!). I have heard that others separate them based on the spore color (pink for Lepista, white for Clitocybe). It's worth noting that when used as the sole differentiation between genera, spore color and smoothness of spores have not been getting much support at the molecular level.",
+  "lookalikes": [
+    {
+      "species_id": "cortinarius_species",
+      "common_name": "",
+      "danger_level": "safe",
+      "distinguishing_features": []
+    }
+  ],
+  "observable_traits": {
+    "habitat": {
+      "substrate": [
+        "leaf_litter",
+        "grass",
+        "dead_wood",
+        "soil"
+      ]
+    },
+    "cap": {
+      "shape": [
+        "convex"
+      ],
+      "color_hex": [],
+      "size_range_cm": [
+        0,
+        0
+      ]
+    },
+    "hymenium": {
+      "type": "gills"
+    },
+    "stalk": {
+      "present": true,
+      "ring": false,
+      "volva": false
+    },
+    "flesh": {
+      "color_hex": [],
+      "color_change": "none"
+    },
+    "spore_print": {
+      "color_hex": []
+    },
+    "smell": "none",
+    "bruising": {
+      "bruises": false
+    }
+  },
+  "safety_warnings": []
+}

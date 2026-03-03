@@ -1,0 +1,57 @@
+{
+  "id": "prince_mushroom",
+  "common_name": "The Prince",
+  "scientific_name": "Agaricus augustus",
+  "key_features": [
+    "Agaricus augustus forms large and distinctive agarics.",
+    "Its taste has been described as not distinctive."
+  ],
+  "other_features": [],
+  "where": "Agaricus augustus has a widespread distribution, occurring throughout Europe, North Africa, Asia, and North America. The mushroom is found in deciduous and coniferous woods and in gardens and by roadside verges. The fungus is saprotrophic and terrestrial; it acquires nutrients from decaying dead organic matter and its fruiting bodies occur on humus-rich soil. The species seems adapted to thriving near human activity, as it also emerges from disturbed ground. In Europe, the species fruits in late summer and autumn. In North America, it is found from April to December.",
+  "edibility": "edible",
+  "season": "Unknown",
+  "region": [
+    "northern_california",
+    "pacific_northwest"
+  ],
+  "notes": "Common Name: The Prince",
+  "lookalikes": [],
+  "observable_traits": {
+    "habitat": {
+      "substrate": [
+        "soil"
+      ]
+    },
+    "cap": {
+      "shape": [
+        "convex"
+      ],
+      "color_hex": [],
+      "size_range_cm": [
+        0,
+        0
+      ]
+    },
+    "hymenium": {
+      "type": "gills",
+      "gill_attachment": "free"
+    },
+    "stalk": {
+      "present": true,
+      "ring": true,
+      "volva": false
+    },
+    "flesh": {
+      "color_hex": [],
+      "color_change": "none"
+    },
+    "spore_print": {
+      "color_hex": []
+    },
+    "smell": "almond",
+    "bruising": {
+      "bruises": false
+    }
+  },
+  "safety_warnings": []
+}

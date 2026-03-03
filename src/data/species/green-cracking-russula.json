@@ -1,0 +1,56 @@
+{
+  "id": "green_cracking_russula",
+  "common_name": "Green Cracking Russula",
+  "scientific_name": "Russula virescens",
+  "key_features": [
+    "Cap: 5-12 cm across, surface greenish with ocher centre or very dark green-grayish, cap cuticle cracking into patches, Gills: cream, Spore: print white (A-B), Stalk: white may discolor brown, Taste: mild, good,"
+  ],
+  "other_features": [
+    "Cap: 5-12 cm across, surface greenish with ocher centre or very dark green-grayish, cap cuticle cracking into patches, Gills: cream, Spore: print white (A-B), Stalk: white may discolor brown, Taste: mild, good,"
+  ],
+  "where": "Mixed woods",
+  "edibility": "caution",
+  "season": "Unknown",
+  "region": [
+    "northern_california"
+  ],
+  "notes": "References: RogersMushrooms.com MushroomExpert.com",
+  "lookalikes": [],
+  "observable_traits": {
+    "habitat": {
+      "substrate": [
+        "soil"
+      ]
+    },
+    "cap": {
+      "shape": [
+        "convex"
+      ],
+      "color_hex": [],
+      "size_range_cm": [
+        5,
+        12
+      ]
+    },
+    "hymenium": {
+      "type": "gills"
+    },
+    "stalk": {
+      "present": true,
+      "ring": false,
+      "volva": false
+    },
+    "flesh": {
+      "color_hex": [],
+      "color_change": "none"
+    },
+    "spore_print": {
+      "color_hex": []
+    },
+    "smell": "none",
+    "bruising": {
+      "bruises": false
+    }
+  },
+  "safety_warnings": []
+}

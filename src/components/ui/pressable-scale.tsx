@@ -3,15 +3,16 @@ import { Pressable, PressableProps } from 'react-native';
 import Animated, {
   useSharedValue,
   useAnimatedStyle,
-  withSpring,
+  withTiming,
+  Easing,
 } from 'react-native-reanimated';
 import * as Haptics from 'expo-haptics';
 
 const AnimatedPressable = Animated.createAnimatedComponent(Pressable);
 
-const SPRING_CONFIG = {
-  damping: 20,
-  stiffness: 300,
+const TIMING_CONFIG = {
+  duration: 100,
+  easing: Easing.out(Easing.quad),
 };
 
 export interface PressableScaleProps extends PressableProps {
@@ -30,12 +31,12 @@ export function PressableScale({ children, onPressIn, onPressOut, ...props }: Pr
       {...props}
       style={[animatedStyle, props.style]}
       onPressIn={(e) => {
-        scale.value = withSpring(0.96, SPRING_CONFIG);
+        scale.value = withTiming(0.97, TIMING_CONFIG);
         Haptics.impactAsync(Haptics.ImpactFeedbackStyle.Light);
         onPressIn?.(e);
       }}
       onPressOut={(e) => {
-        scale.value = withSpring(1, SPRING_CONFIG);
+        scale.value = withTiming(1, TIMING_CONFIG);
         onPressOut?.(e);
       }}
     >

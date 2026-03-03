@@ -1,0 +1,56 @@
+{
+  "id": "white_saddle",
+  "common_name": "White Saddle",
+  "scientific_name": "Helvella crispa",
+  "key_features": [
+    "It can be distinguished from occasional white forms of Helvella lacunosa by its furry cap undersurface and inrolled margins when young."
+  ],
+  "other_features": [],
+  "where": "H. crispa is found in China, Japan, Europe and eastern and western North America, though is sometimes replaced by the related Helvella lacunosa in western parts.\n\nIt grows in grass as well as in humid hardwoods, such as beech (not so well in resinous ones), along the side of pathways, in hedges and on the talus of meadows. They can be spotted from the end of summer until the end of autumn.",
+  "edibility": "caution",
+  "season": "Unknown",
+  "region": [
+    "northern_california",
+    "pacific_northwest"
+  ],
+  "notes": "Helvella crispa is creamy white in colour, 6–13 cm in length, with a cap 2–6 cm (1–2 in) in diameter. It is striking due to its irregularly shaped lobes on the cap, but with a robust creamy-white base (2–8×1–2.5 cm in size). Its flesh is thin and brittle. The stem is 3–10 cm (1¼–4 in) long, white or pinkish in colour and ornately ribbed. It gives off a pleasant aroma, but is not edible raw.\n\nThe spore print is white and the oval spores average 19 x 11.5 μm. Occasionally white-capped forms are found. It can be distinguished from occasional white forms of Helvella lacunosa by its furry cap undersurface and inrolled margins when young.",
+  "lookalikes": [],
+  "observable_traits": {
+    "habitat": {
+      "substrate": [
+        "dead_wood",
+        "grass"
+      ]
+    },
+    "cap": {
+      "shape": [
+        "convex"
+      ],
+      "color_hex": [],
+      "size_range_cm": [
+        0,
+        0
+      ]
+    },
+    "hymenium": {
+      "type": "smooth"
+    },
+    "stalk": {
+      "present": true,
+      "ring": false,
+      "volva": false
+    },
+    "flesh": {
+      "color_hex": [],
+      "color_change": "none"
+    },
+    "spore_print": {
+      "color_hex": []
+    },
+    "smell": "none",
+    "bruising": {
+      "bruises": false
+    }
+  },
+  "safety_warnings": []
+}

@@ -1,0 +1,59 @@
+{
+  "id": "painted_bolete",
+  "common_name": "Painted Bolete",
+  "scientific_name": "Suillus spraguei",
+  "key_features": [
+    "The cap of the fruit body is 3 to 12 cm in diameter, and depending on its age, is either conic to convex, to somewhat flattened at maturity.",
+    "The cap margin is initially rolled downward before straightening out, often with hanging remnants of partial veil (appendiculate).",
+    "The cap surface is covered with densely matted filaments that are rough and scale-like.",
+    "The scales are pink to brownish red, fading to a pale brown-gray or dull yellow in maturity.",
+    "Under the scales, the cap surface is yellow to pale yellow-orange."
+  ],
+  "other_features": [],
+  "where": "Under white pine.",
+  "edibility": "caution",
+  "season": "Taiwan, China, Japan, North America.",
+  "region": [
+    "northern_california",
+    "pacific_northwest"
+  ],
+  "notes": "Suillus pictus (Peck) A.H. Sm. & Thiers, Monogr. North Amer. Species Suillus: 31 Synonymy: Boletinus pictus (Peck) Peck, Bull. N.Y. St. Mus. 8: 77 Boletus pictus Peck, Ann. Rep. Reg. St. N.Y. 23: 128 Painted Bolete Synonym: Suillus pictus",
+  "lookalikes": [],
+  "observable_traits": {
+    "habitat": {
+      "substrate": [
+        "soil"
+      ]
+    },
+    "cap": {
+      "shape": [
+        "convex"
+      ],
+      "color_hex": [],
+      "size_range_cm": [
+        0,
+        0
+      ]
+    },
+    "hymenium": {
+      "type": "pores"
+    },
+    "stalk": {
+      "present": true,
+      "ring": false,
+      "volva": false
+    },
+    "flesh": {
+      "color_hex": [],
+      "color_change": "none"
+    },
+    "spore_print": {
+      "color_hex": []
+    },
+    "smell": "none",
+    "bruising": {
+      "bruises": false
+    }
+  },
+  "safety_warnings": []
+}

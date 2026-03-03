@@ -1,0 +1,59 @@
+{
+  "id": "common_laccaria",
+  "common_name": "Common Laccaria",
+  "scientific_name": "Laccaria laccata",
+  "key_features": [
+    "The deceiver is a small mushroom with a cap measuring 2-6 cm in diameter, convex when young and later flattening or even depressed in the center.",
+    "It can be various shades of salmon pink, brick-red, or shades of orange or brown when moist or young, and duller and paler when dry.",
+    "The fibrous stipe is 2–10 cm high and 3–10 mm wide.",
+    "The irregular gills are widely spaced and decurrent or adnexed, and of similar color to the cap, though whiten with spores as the mushroom matures.",
+    "The spore print is white, and the round spiny spores are 7–10 μm in diameter."
+  ],
+  "other_features": [],
+  "where": "Laccaria laccata is found in scattered troops in wooded areas, and on heathland often in poor soil. It is very common in all of the northern temperate zones, but tends to favor cool weather. It is mycorrhizal with several types of trees, including members of the Pinaceae (Pines), Fagaceae (Beech), and Betulaceae (Birch). It is found across Europe and North America, south into Mexico and Costa Rica. Laccaria species are mycorrhizal, and thought by some to be pioneer species. The roots of Corylus avellana (Hazel) are also used as a host for the fungus in Great Britain.",
+  "edibility": "caution",
+  "season": "cosmopolitan",
+  "region": [
+    "northern_california",
+    "pacific_northwest"
+  ],
+  "notes": "Current Name: Laccaria laccata (Scop.) Cooke, Grevillea 12(no. 63): 70 Synonymy: Agaricus amethysteus Bull., Herb. Fr. 5: tab. 198 Agaricus farinaceus Huds., Fl. Angl., Edn 2 2: 616 Agaricus farinaceus var. rosellus Pers., Syn. meth. fung. (Göttingen) 2: 453 Agaricus incanus Bull. Agaricus janthinus Batsch, Elench. fung. (Halle): 79, tab. 5:20 Agaricus laccatus Scop., Fl. carniol., Edn 2 (Wien) 2: 448 Agaricus laccatus var. amethysteus (Bull.) Berk. & Broome, J. Linn. Soc., Bot. 11(no. 56): 518 Agaricus laccatus Scop., Fl. carniol., Edn 2 (Wien) 2: 448 var. laccatus Agaricus rosellus Batsch, Elench. fung., cont. prim. (Halle): 121 Agaricus roseus var. janthinus (Batsch) Pers., Syn. meth. fung. (Göttingen) 2: 339 Camarophyllus laccatus (Scop.) P. Karst., Hattsvampar: 231 Clitocybe laccata (Scop.) P. Kumm., Führ. Pilzk. (Zwickau): 122 Clitocybe laccata var. pallidifolia Peck, Ann. Rep. N.Y. St. Mus. 43: 38 Collybia laccata (Scop.) Quél., Flore mycologique de la France et des pays limitrophes: 237 Laccaria affinis (Singer) Bon, Docums Mycol. 13(no. 51): 49 Laccaria affinis (Singer) Bon, Docums Mycol. 13(no. 51): 49 var. affinis Laccaria affinis var. anglica (Singer) Bon, Docums Mycol. 13(no. 51): 50 Laccaria affinis var. scotica (Singer) Contu, Boll. Gruppo Micol. 'G. Bresadola' (Trento) 46: 42 Laccaria affinis var. subalpina (Singer) Bon, Bull. trimest. Féd. Mycol. Dauphiné-Savoie 29(no. 116): 29 Laccaria amethystea (Bull.) Murrill, N. Amer. Fl. (New York) 10: 1 Laccaria anglica (Singer) Bon & Haluwyn, Docums Mycol. 11(no. 44): 22 Laccaria bicolor var. subalpina (Singer) Pázmány, Notulae Botanicae, Horti Agrobotanici Cluj-Napoca 20-21: 14 [1990-1991] Laccaria farinacea (Huds.) Singer, in Singer & Moser, Beih. Sydowia 7: 8 Laccaria laccata var. affinis Singer, Bull. trimest. Soc. mycol. Fr. 83: 111 Laccaria laccata var. anglica Singer, Bull. trimest. Soc. mycol. Fr. 83: 110 Laccaria laccata var. moelleri Singer, Beih. Sydowia 7: 9 Laccaria laccata var. pallidifolia (Peck) Peck, Bull. N.Y. St. Mus. 157: 92 Laccaria laccata var. rosella (Batsch) Singer, Annls mycol. 41(1/3): 17 Laccaria laccata var. subalpina Singer, Pl. Syst. Evol. 126: 365 Laccaria scotica (Singer) Bon & Haluwyn, Docums Mycol. 11(no. 44): 23 Laccaria scotica (Singer) Contu, Mycotheca veneti 1: 7 Laccaria tetraspora var. scotica Singer, Bull. trimest. Soc. mycol. Fr. 83: 114 Omphalia amethystea (Bull.) Gray, Nat. Arr. Brit. Pl. (London) 1: 614 Omphalia amethystea ß incana (Bull.) Gray, Nat. Arr. Brit. Pl. (London) 1: 615 Omphalia farinacea (Huds.) Gray, Nat. Arr. Brit. Pl. (London) 1: 616 Omphalia laccata (Scop.) Quél., Enchir. fung. (Paris): 26 Omphalia rosella (Batsch) Gray, Nat. Arr. Brit. Pl. (London) 1: 613 Russuliopsis laccata (Scop.) J. Schröt., in Cohn, Krypt.-Fl. Schlesien (Breslau) 3.1(33–40): 622 Russuliopsis laccata var. rosella (Batsch) P. Larsen, in Kolderup-Rosenvinge & Warming, Botany of Iceland 2: 525",
+  "lookalikes": [],
+  "observable_traits": {
+    "habitat": {
+      "substrate": [
+        "soil"
+      ]
+    },
+    "cap": {
+      "shape": [
+        "convex"
+      ],
+      "color_hex": [],
+      "size_range_cm": [
+        0,
+        0
+      ]
+    },
+    "hymenium": {
+      "type": "gills"
+    },
+    "stalk": {
+      "present": true,
+      "ring": false,
+      "volva": false
+    },
+    "flesh": {
+      "color_hex": [],
+      "color_change": "none"
+    },
+    "spore_print": {
+      "color_hex": []
+    },
+    "smell": "none",
+    "bruising": {
+      "bruises": false
+    }
+  },
+  "safety_warnings": []
+}

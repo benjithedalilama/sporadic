@@ -1,0 +1,56 @@
+{
+  "id": "lions_mane",
+  "common_name": "Lion's Mane",
+  "scientific_name": "Hericium erinaceus",
+  "key_features": [
+    "7:1-9 Page number :\\t6\\t Description type :\\tCulture description\\t Description :\\tCULTURAL CHARACTERS Key Pattern (using Davidson et al."
+  ],
+  "other_features": [],
+  "where": "In Europe, the fruit bodies of H. erinaceus are mainly produced annually from August to November. In North America, they appear from October to February in the west, from July to October in the Mountain states, and from September to February in the east.\n\nIn the wild, lion's mane is usually associated with a tree wound and causes a white pocket rot. Decayed tissue becomes spongy and eventually disintegrates to form a cavity. The distinctive fruiting bodies (basidiocarps) generally appear near the edges of old wounds in autumn. It may be a tree parasite, possibly indicating an endophytic habitat.\n\nH. erinaceus hosts in North America include maple, ash, oaks, and eucalyptus. In California, lion's mane has been found on coast live oak, canyon live oak, interior live oak, California black oak, blue oak, and valley oak.\n\nLion's mane is able to withstand cold temperatures and frost conditions.",
+  "edibility": "choice",
+  "season": "Unknown",
+  "region": [
+    "northern_california",
+    "pacific_northwest"
+  ],
+  "notes": "The fruit bodies of H. erinaceus are large, irregular bulbous tubercules. They are 5-40 cm in diameter and dominated by crowded, hanging, spore-producing spines, which are 1–5 cm long or longer.\n\nThe hyphal system is monomitic, amyloid, and composed of thin- to thick-walled hyphae that are approximately 3–15 μm (microns) wide. The hyphae also contain clamped septa and gloeoplerous elements (filled with oily, resinous substances), which can come into the hymenium as gloeocystidia.\n\nThe basidia are 25–40 μm long and 5–7 μm wide, contain four spores each and possess a basal clamp. The white amyloid spores measure approximately 5–7 μm in length and 4–5 μm in width. The spore shape is described as subglobose to short ellipsoid and the spore surface is smooth to finely roughened.",
+  "lookalikes": [],
+  "observable_traits": {
+    "habitat": {
+      "substrate": [
+        "dead_wood",
+        "living_wood"
+      ]
+    },
+    "cap": {
+      "shape": [
+        "convex"
+      ],
+      "color_hex": [],
+      "size_range_cm": [
+        0,
+        0
+      ]
+    },
+    "hymenium": {
+      "type": "teeth"
+    },
+    "stalk": {
+      "present": true,
+      "ring": false,
+      "volva": false
+    },
+    "flesh": {
+      "color_hex": [],
+      "color_change": "none"
+    },
+    "spore_print": {
+      "color_hex": []
+    },
+    "smell": "none",
+    "bruising": {
+      "bruises": false
+    }
+  },
+  "safety_warnings": []
+}

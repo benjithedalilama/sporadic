@@ -1,0 +1,61 @@
+{
+  "id": "purple_coral",
+  "common_name": "Purple Coral",
+  "scientific_name": "Clavaria zollingeri",
+  "key_features": [
+    "The coloring of the fruit bodies is quite variable, ranging from violet to amethyst, or violet shaded with brown or red.",
+    "The colors may be variable over the fruit body;",
+    "in one instance the outside branches were brown while the inner branches in the center of the bundle were light violet.",
+    "Dried specimens may lose their coloring almost entirely, as the pigments may be sensitive to light or dryness.",
+    "The fruit body is typically 5 to 10 cm tall and 4 to 7 cm wide."
+  ],
+  "other_features": [],
+  "where": "The fruit bodies of C. zollingeri grow either solitarily, in groups, or in clusters on the ground in grassy spots, usually near hardwood trees, or with mosses. It is a saprobic species, deriving nutrients by breaking down organic matter. It has a widespread distribution, and has been found in Australia, New Zealand, North America, South America, and Asia (including Brunei, India, and Korea). In North America, the distribution is restricted to the northeastern regions of the continent but have been found in some isolated areas as far south as Northern Arkansas. Rare in Europe, it is listed in the Red Lists of threatened species in Denmark and Great Britain. In Ireland, it is used as an indicator species to help assess the fungal diversity of nutrient-poor grasslands, a habitat under threat. It was recorded from the Netherlands for the first time in 2006.",
+  "edibility": "caution",
+  "season": "Unknown",
+  "region": [
+    "northern_california"
+  ],
+  "notes": "The coloring of the fruit bodies is quite variable, ranging from violet to amethyst, or violet shaded with brown or red. The colors may be variable over the fruit body; in one instance the outside branches were brown while the inner branches in the center of the bundle were light violet. Dried specimens may lose their coloring almost entirely, as the pigments may be sensitive to light or dryness. The fruit body is typically 5 to 10 cm tall and 4 to 7 cm wide. The stem, or base, is short, and the branching starts a short distance above the ground. The surfaces of the fragile branches are smooth and dry; the branches are 2–6 thick, typically with rounded tips. It has no distinguishable odor, and a taste somewhat like radishes or cucumber.\n\nIn mass, the spores (produced on the surface of the branches) are white. Light microscopy reveals additional details: the spores are roughly spherical to broadly elliptical, with dimensions of 4–7 by 3–5 μm. They have a clear apiculus about 1 μm long, and a single large oil droplet. The basidia (spore-bearing cells) are four-spored, do not have clamps, and measure 50–60 by 7–9 μm, gradually widening at the apex.",
+  "lookalikes": [],
+  "observable_traits": {
+    "habitat": {
+      "substrate": [
+        "soil",
+        "dead_wood",
+        "moss",
+        "grass"
+      ]
+    },
+    "cap": {
+      "shape": [
+        "convex"
+      ],
+      "color_hex": [],
+      "size_range_cm": [
+        0,
+        0
+      ]
+    },
+    "hymenium": {
+      "type": "none"
+    },
+    "stalk": {
+      "present": true,
+      "ring": false,
+      "volva": false
+    },
+    "flesh": {
+      "color_hex": [],
+      "color_change": "none"
+    },
+    "spore_print": {
+      "color_hex": []
+    },
+    "smell": "none",
+    "bruising": {
+      "bruises": false
+    }
+  },
+  "safety_warnings": []
+}

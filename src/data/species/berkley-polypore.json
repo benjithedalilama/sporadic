@@ -1,0 +1,71 @@
+{
+  "id": "berkley_polypore",
+  "common_name": "Berkeley's Polypore",
+  "scientific_name": "Bondarzewia berkeleyi",
+  "key_features": [
+    "Cap: Pileus color ranges from whitish, to yellowish to brown.",
+    "Individually, caps are convex to flat and can reach 25 cm.",
+    "Their outline is kidney to fan shaped, and feels leathery to the touch (Kuo 2004).",
+    "Margin may be wrinkled.",
+    "Concentric zonation exists to varying degrees."
+  ],
+  "other_features": [
+    "Bondarzewia berkeleyi is a large, centrally stalked poroid mushroom.",
+    "Commonly known as Berkeley's polypore, this species usually has multiple fleshy caps that form overlapping clusters and attach to a single stalk.",
+    "Individual caps are generally convex and bear a decurrent poroid surface.",
+    "At maturity, the fruiting body can reach 80 cm across (Kuo 2004)."
+  ],
+  "where": "This species is known to be parasitic on hardwoods, causing severe butt rot and infecting heartwood. It has also been known to be saprophytic on dead hardwoods. Oak is a preferred host (Bessette 1997) along with chestnuts ( Kuo 2004). The fungus causes white rot.",
+  "edibility": "caution",
+  "season": "Widely distributed throughout the northeastern United States, east of the Rocky mountains.",
+  "region": [
+    "northern_california"
+  ],
+  "notes": "page by: Karl Richters 11/17/2008 UW-L Mycology Correct citation: Bondarzewia berkeleyi (Fr.) Bondartsev & Singer",
+  "lookalikes": [
+    {
+      "species_id": "it_is",
+      "common_name": "",
+      "danger_level": "safe",
+      "distinguishing_features": []
+    }
+  ],
+  "observable_traits": {
+    "habitat": {
+      "substrate": [
+        "dead_wood",
+        "living_wood"
+      ]
+    },
+    "cap": {
+      "shape": [
+        "convex"
+      ],
+      "color_hex": [],
+      "size_range_cm": [
+        3,
+        5
+      ]
+    },
+    "hymenium": {
+      "type": "pores"
+    },
+    "stalk": {
+      "present": true,
+      "ring": false,
+      "volva": false
+    },
+    "flesh": {
+      "color_hex": [],
+      "color_change": "none"
+    },
+    "spore_print": {
+      "color_hex": []
+    },
+    "smell": "none",
+    "bruising": {
+      "bruises": false
+    }
+  },
+  "safety_warnings": []
+}

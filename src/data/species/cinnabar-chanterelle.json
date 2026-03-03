@@ -1,0 +1,55 @@
+{
+  "id": "cinnabar_chanterelle",
+  "common_name": "Cinnabar Chanterelle",
+  "scientific_name": "Cantharellus cinnabarinus",
+  "key_features": [
+    "Cantharellus cinnabarinus is recognized by its distinctive flamingo-pink to bright orange and red colors (imparted by the carotenoid canthaxanthin) and the presence of false gills underneath the cap."
+  ],
+  "other_features": [],
+  "where": "Widely distributed in eastern Northern America, it fruits in association with hardwood trees. It can be found from June to October, mostly on the ground in broadleaf and mixed broadleaf/conifer forests. It usually occurs scattered or in small groups. It forms mycorrhizal associations with forest trees and shows preference for acidic soils.",
+  "edibility": "edible",
+  "season": "Unknown",
+  "region": [
+    "northern_california"
+  ],
+  "notes": "Cantharellus cinnabarinus is recognized by its distinctive flamingo-pink to bright orange and red colors (imparted by the carotenoid canthaxanthin) and the presence of false gills underneath the cap. The fruitbodies can grow up to 7 cm across.\n\nIt resembles some other species of Cantharellus, but tends to be more small and slender. Its forked gills distinguish it from Hygrocybe.",
+  "lookalikes": [],
+  "observable_traits": {
+    "habitat": {
+      "substrate": [
+        "dead_wood",
+        "soil"
+      ]
+    },
+    "cap": {
+      "shape": [
+        "convex"
+      ],
+      "color_hex": [],
+      "size_range_cm": [
+        0,
+        0
+      ]
+    },
+    "hymenium": {
+      "type": "ridges"
+    },
+    "stalk": {
+      "present": true,
+      "ring": false,
+      "volva": false
+    },
+    "flesh": {
+      "color_hex": [],
+      "color_change": "none"
+    },
+    "spore_print": {
+      "color_hex": []
+    },
+    "smell": "none",
+    "bruising": {
+      "bruises": false
+    }
+  },
+  "safety_warnings": []
+}

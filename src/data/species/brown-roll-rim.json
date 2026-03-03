@@ -1,0 +1,64 @@
+{
+  "id": "brown_roll_rim",
+  "common_name": "Brown Roll-rim",
+  "scientific_name": "Paxillus involutus",
+  "key_features": [
+    "Resembling a brown wooden top, the epigeous (aboveground) fruit body may be up to 6 cm tall.",
+    "The cap, initially convex then more funnel-shaped (infundibuliform) with a depressed centre and rolled rim (hence the common name), may be reddish-, yellowish- or olive-brown in colour and typically 4–12 cm wide;",
+    "the cap diameter does not get larger than 15 cm.",
+    "The cap surface is initially downy and later smooth, becoming sticky when wet.",
+    "The cap and cap margin initially serve to protect the gills of young fruit bodies: this is termed pilangiocarpic development."
+  ],
+  "other_features": [],
+  "where": "Unknown",
+  "edibility": "toxic",
+  "season": "Unknown",
+  "region": [
+    "northern_california",
+    "pacific_northwest"
+  ],
+  "notes": "Resembling a brown wooden top, the epigeous (aboveground) fruit body may be up to 6 cm tall. The cap, initially convex then more funnel-shaped (infundibuliform) with a depressed centre and rolled rim (hence the common name), may be reddish-, yellowish- or olive-brown in colour and typically 4–12 cm wide; the cap diameter does not get larger than 15 cm. The cap surface is initially downy and later smooth, becoming sticky when wet. The cap and cap margin initially serve to protect the gills of young fruit bodies: this is termed pilangiocarpic development. The narrow brownish yellow gills are decurrent and forked, and can be peeled easily from the flesh (as is the case with the pores of boletes). Gills further down toward the stipe become more irregular and anastomose, and can even resemble the pores of bolete-type fungi. The fungus darkens when bruised and older specimens may have darkish patches. The juicy yellowish flesh has a mild to faintly sour or sharp odor and taste, and has been described as well-flavored upon cooking. Of similar colour to the cap, the short stipe measures some 3–6 cm tall and 1–3 wide, can be crooked, and tapers toward the base.\n\n\n\nThe spore print is brown, and the dimensions of the ellipsoid (oval-shaped) spores are 7.5–9 by 5–6 μm. The hymenium has cystidia both on the gill edge and face (cheilo- and pleurocystidia respectively), which are slender and filament-like, typically measuring 40–65 by 8–10.5 μm.",
+  "lookalikes": [],
+  "observable_traits": {
+    "habitat": {
+      "substrate": [
+        "soil"
+      ]
+    },
+    "cap": {
+      "shape": [
+        "convex"
+      ],
+      "color_hex": [],
+      "size_range_cm": [
+        0,
+        0
+      ]
+    },
+    "hymenium": {
+      "type": "gills"
+    },
+    "stalk": {
+      "present": true,
+      "ring": false,
+      "volva": false
+    },
+    "flesh": {
+      "color_hex": [],
+      "color_change": "none"
+    },
+    "spore_print": {
+      "color_hex": []
+    },
+    "smell": "none",
+    "bruising": {
+      "bruises": false
+    }
+  },
+  "safety_warnings": [
+    "TOXIC: Causes potentially fatal autoimmune hemolytic anemia with repeated consumption",
+    "Toxicity is cumulative — may seem safe after first consumption",
+    "Inrolled cap margin is distinctive",
+    "Previously eaten in Eastern Europe but now known to be dangerous"
+  ]
+}

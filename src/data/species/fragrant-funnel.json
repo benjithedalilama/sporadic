@@ -1,0 +1,59 @@
+{
+  "id": "fragrant_funnel",
+  "common_name": "Fragrant Funnel",
+  "scientific_name": "Clitocybe fragrans",
+  "key_features": [
+    "It is a white mushroom.",
+    "The cap ranges from 1-5 cm in diameter.",
+    "The gills are somewhat close.",
+    "The stem is 2-6 cm long and 2–5 mm wide.",
+    "It has a fragrant odour resembling aniseed."
+  ],
+  "other_features": [],
+  "where": "It can be found throughout Europe growing in broadleaf woodland, from August to December. It can also be found in North America's West Coast and Pacific Northwest regions under conifers, from October to February.",
+  "edibility": "caution",
+  "season": "Unknown",
+  "region": [
+    "northern_california",
+    "pacific_northwest"
+  ],
+  "notes": "It is a white mushroom. The cap ranges from 1-5 cm in diameter. The gills are somewhat close. The stem is 2-6 cm long and 2–5 mm wide. It has a fragrant odour resembling aniseed. The spore print is whitish.",
+  "lookalikes": [],
+  "observable_traits": {
+    "habitat": {
+      "substrate": [
+        "soil"
+      ]
+    },
+    "cap": {
+      "shape": [
+        "convex"
+      ],
+      "color_hex": [],
+      "size_range_cm": [
+        0,
+        0
+      ]
+    },
+    "hymenium": {
+      "type": "gills"
+    },
+    "stalk": {
+      "present": true,
+      "ring": false,
+      "volva": false
+    },
+    "flesh": {
+      "color_hex": [],
+      "color_change": "none"
+    },
+    "spore_print": {
+      "color_hex": []
+    },
+    "smell": "none",
+    "bruising": {
+      "bruises": false
+    }
+  },
+  "safety_warnings": []
+}

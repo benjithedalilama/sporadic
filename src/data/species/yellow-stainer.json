@@ -1,0 +1,64 @@
+{
+  "id": "yellow_stainer",
+  "common_name": "Yellow-staining Mushroom",
+  "scientific_name": "Agaricus xanthodermus",
+  "key_features": [
+    "The cap ranges from 5–15 cm in diameter.",
+    "It is initially convex, with some young specimens having a squarish shape, though flattening with age.",
+    "It is whitish, with light brown tints towards the centre.",
+    "The cap is dry and smooth, but can be scaly when old.",
+    "The gills of this mushroom progress from pale-pink to a chocolate color."
+  ],
+  "other_features": [],
+  "where": "This mushroom is very common and widely distributed in North America, Europe, West Asia including eastern Anatolia and Iran, North Africa, and southern Africa. It has been introduced into Australia. It occurs in woods, lawns, gardens and hedgerows in autumn. This is a saprobic species.",
+  "edibility": "toxic",
+  "season": "Unknown",
+  "region": [
+    "northern_california"
+  ],
+  "notes": "Common Name: Yellow-staining Agaricus",
+  "lookalikes": [],
+  "observable_traits": {
+    "habitat": {
+      "substrate": [
+        "grass"
+      ]
+    },
+    "cap": {
+      "shape": [
+        "convex"
+      ],
+      "color_hex": [],
+      "size_range_cm": [
+        0,
+        0
+      ]
+    },
+    "hymenium": {
+      "type": "gills",
+      "gill_attachment": "free"
+    },
+    "stalk": {
+      "present": true,
+      "ring": true,
+      "volva": false
+    },
+    "flesh": {
+      "color_hex": [],
+      "color_change": "none"
+    },
+    "spore_print": {
+      "color_hex": []
+    },
+    "smell": "chemical",
+    "bruising": {
+      "bruises": false
+    }
+  },
+  "safety_warnings": [
+    "TOXIC: Causes gastrointestinal distress in most people",
+    "Chrome yellow staining at the cap margin and stipe base when cut or bruised",
+    "Unpleasant chemical/ink-like smell, especially when cooking",
+    "Commonly confused with Meadow Mushroom and Horse Mushroom"
+  ]
+}

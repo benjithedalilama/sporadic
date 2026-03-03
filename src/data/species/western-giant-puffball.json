@@ -1,0 +1,64 @@
+{
+  "id": "western_giant_puffball",
+  "common_name": "Western Giant Puffball",
+  "scientific_name": "Calvatia booniana",
+  "key_features": [
+    "GASTEROCARP 135-300 mm tall x 270-600 mm broad, depressed globose to ovate or cushion-shaped with a broad flat base;",
+    "RHIZOMORPH composed of mycelium threads forming a tuft or mat that anchors the fruitbody;",
+    "OSTIOLE lacking, cracks forming a wide opening from the sloughing off of peridial walls;",
+    "EXOPERIDIUM white when young (5A1-2), turning yellowish cream to pink buff (4A2-3, 5A3), pyramidal scales large, up to 50-60 mm tall x 80-155 mm broad, polygonal to hexagonal-shaped base, with areolate rings circling each scale in very large specimens, striations along the areolate ring pattern, striations forming ridges of scurfy hair-like projections, scales covering the entire exoperidium surface with the largest on the upper most surface, tips of the scales appressed and turning brownish gray (6C3) to brownish orange (5C4) with sun exposure and age, scales eventually sloughing off with desiccation and maturation to reveal the gleba, subfloccose or somewhat delicately cottony when young, adhering to soil and vegetal debris at the base with glass-like hairs protruding from the exoperidium, entangled with crystallized web-like formations, the base cracking into a semi-random circle pattern, exoperidium remaining adherent to the endoperidium;",
+    "ENDOPERIDIUM cream-white (4A1-3) when young, becoming dull brownish gray with age (6C3), parchment-like and thin, 1-2 mm thick, persistent and remaining attached to the exoperidium, sloughing off with the scales throughout maturation;"
+  ],
+  "other_features": [
+    "Calvatia booniana A.H.",
+    "Smith, in Zeller and Smith, Lloydia 27: 164.",
+    "FIGURE 10, 39, 50 TYPE—The holotype is located in the University of Michigan herbarium (MICH 65191), from Prineville, Oregon, collected by AH Smith, July 1962."
+  ],
+  "where": "HABITAT—Terrestrial. Often found growing solitary or in small groups of 2-3 individual fruitbodies. A rare species, coming up in late spring in wet years after heavy winter snowfall. Collected along mountain dirt roads in compact soil, along cow trails, in grassy meadows, at lower coastal elevations in wet fall years, and at higher Sierra Nevada elevations in spring. Collected among Bromus tectorum (cheat grass ), Salix spp (under willows), with Juniperus spp. (Juniper), under Populus tremuloides (poplar trees), with conifers, found in Pinus longaeva (bristle pinecone) habitat, and recorded to be growing with Swietenia mahagoni (West Indies Mahogany). Among the Geographic Subdivisions of California, this species is found in the Great Central Valley, in Central Western California, and in the high elevations of the Desert Province.",
+  "edibility": "edible",
+  "season": "DISTRIBUTION—Known from many parts of the United States, and previously reported from Arizona, California, Colorado, Idaho, Kansas, Michigan, Montana, New Mexico, Oregon, and Utah. Also reported from Northern regions of Mexico. MATERIAL EXAMINED—CALIFORNIA, Alameda Co., Oakland, Castle Wood Country Club, under live oak, 14 April 1905, Det. By E.E. Morse in 1933 (UCB506612)(UC): Glenn Co., Mendocino National Forest, 29 October 1993, D. LeFer (HDT 043): Inyo Co., Crooked Creak Research Station, 10,000 ft. elev., Pinus longaeva (Bristlecone Pine) habitat, 19 April 2012, T. Bruns (TDB 3185)(UC): Marin Co., Bolinas, scatted on ground in pasture, October 1981, D.E. Desjardin (DED 512); Audubon Canyon Ranch, Volunteer Canyon, solitary in grass open area, March 1980, C. Calhoun (Calhoun 80-1606): Santa Clara Co., Henry Coe State Park, scattered in open grassy meadow, April 1986, H.D. Thiers (HDT 49529): Stanislaus Co., Turlock, Junction of Sante Fe Road and Keyes Road, gregarious in soil in pasture, 29 May 1976, R. Halling (Halling 1382).",
+  "region": [
+    "northern_california",
+    "pacific_northwest"
+  ],
+  "notes": "COMMENTS—Calvatia booniana is the largest species recorded from California. In some wet years, Calbovista subsculpta may grow to enormous size and could be confused with Calvatia booniana due to similar exoperidium characteristics. However, checking the eucapillitium under a microscope will quickly resolve any questions associated with confusing these two species. Calbovista has ramified branching appendages on the capillitium threads, and C. booniana does not. Calvatia sculpta is another large puffball with exaggerated scales. This species is easily ruled out of a possible misidentification, since it has a prominent subgleba where C. booniana does not. Checking the spores of these species can also aid in correct identification. Calvatia booniana has asperulate spores, Calvatia sculpta has echinulate spores, and Calbovista subsculpta has verrucose spores. The ITS data here strongly supports this species within the Calvatia clade with both 100% bootstrap and 100% PP support. NOTES ON GEUNS: Calvatia Fr., Summa veg. Scand., Section Post. (Stockholm): 442. 1849. TYPE—Calvatia craniiformis (Schwein.) Fr., Summa veg. Scand., Section Post. (Stockholm): 442. 1849.\\t Elias Magnus Fries contributed extensive taxonomic work to the Gasteromycetes. In 1849 he published the genus Calvatia in Summa vegatabilium Scandinaviae, Section Post. (Stockholm): 442. Andrew Price Morgan amended the genus to accommodate species whose peridium breaks apart in patches from the top downward. The original concept of Calvatia remains relatively unchanged in works published by Zeller and Smith and Kreisel (1989, 1992, 1994), however various workers have transferred some species to other genera. For example, Kreisel transferred some species of Calvatia into Handkea. These species have since been re-evaluated with molecular phylogenetic data and are being moved into Lycoperdon based on evolutionary relationships. \\t Most species of Calvatia can be found in xerophytic, or mesophilic grasslands, in arctic-alpine regions or with semi-desert vegetation, in gardens with cultivated soils, or in temperate forests with shade (Kreisel 1992). Calvatia has a worldwide distribution, recorded by Lange (1977, 1990, 1993) in the Antarctic zone, and studied in the moist and arid tropics by many mycologists. The genus Calvatia currently has eighty-eight species recorded in Index Fungorum, 136 including all varieties. The type species is Calvatia craniiformis (Schw.) Fries. There are six species recorded in California: C. booniana, C. fragilis, C. fumosa, C. lloydii, C. pachyderma, and C. sculpta.",
+  "lookalikes": [],
+  "observable_traits": {
+    "habitat": {
+      "substrate": [
+        "soil",
+        "grass"
+      ]
+    },
+    "cap": {
+      "shape": [
+        "convex"
+      ],
+      "color_hex": [],
+      "size_range_cm": [
+        0,
+        0
+      ]
+    },
+    "hymenium": {
+      "type": "none"
+    },
+    "stalk": {
+      "present": true,
+      "ring": false,
+      "volva": false
+    },
+    "flesh": {
+      "color_hex": [],
+      "color_change": "none"
+    },
+    "spore_print": {
+      "color_hex": []
+    },
+    "smell": "none",
+    "bruising": {
+      "bruises": false
+    }
+  },
+  "safety_warnings": []
+}

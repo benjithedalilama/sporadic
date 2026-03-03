@@ -2,7 +2,8 @@ import React from 'react';
 import { View, Text, Pressable, StyleSheet } from 'react-native';
 import Animated, {
   useAnimatedStyle,
-  withSpring,
+  withTiming,
+  Easing,
 } from 'react-native-reanimated';
 import { colors, spacing, borderRadius } from '@/src/constants/theme';
 import { typography } from '@/src/constants/typography';
@@ -13,17 +14,17 @@ export interface SafetyBannerProps {
   onDismiss: () => void;
 }
 
-const SPRING_CONFIG = {
-  damping: 25,
-  stiffness: 400,
+const TIMING_CONFIG = {
+  duration: 200,
+  easing: Easing.out(Easing.cubic),
 };
 
 export function SafetyBanner({ message, visible, onDismiss }: SafetyBannerProps) {
   const animatedStyle = useAnimatedStyle(() => ({
     transform: [
-      { translateY: withSpring(visible ? 0 : 100, SPRING_CONFIG) },
+      { translateY: withTiming(visible ? 0 : 40, TIMING_CONFIG) },
     ],
-    opacity: withSpring(visible ? 1 : 0, SPRING_CONFIG),
+    opacity: withTiming(visible ? 1 : 0, TIMING_CONFIG),
   }));
 
   if (!visible) return null;

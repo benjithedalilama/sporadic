@@ -1,0 +1,58 @@
+{
+  "id": "brain_mushroom",
+  "common_name": "Hooded False Morel",
+  "scientific_name": "Gyromitra infula",
+  "key_features": [
+    "It lacks a notable odor or taste."
+  ],
+  "other_features": [],
+  "where": "P. infula is widely distributed throughout boreal, montane and coastal forests in North America. The North American range extends north to Canada and south to Mexico. It has also been reported from South America, Europe, and Asia.\n\nThe fungus can be found growing singly to scattered in or near coniferous woodland in autumn, often on rotten wood. It is also commonly found on packed ground, such as beside country roads, or in campgrounds. Associated conifers include Picea glauca, P. mariana, P. sitchensis, Pinus contorta, P. banksiana, P. monticola, Abies balsamea, A. grandis, Pseudotsuga menziesii, Tsuga heterophylla, Larix occidentalis, Thuja plicata, as well as the deciduous tree species Populus balsamifera, P. tremuloides, Acer macrophyllum, Alnus species, and Betula papyrifera.",
+  "edibility": "caution",
+  "season": "Unknown",
+  "region": [
+    "northern_california",
+    "pacific_northwest"
+  ],
+  "notes": "The cap of the fruit body (technically an apothecium) is about 2.5-9 cm wide and tall, reddish to orangish brown, and saddle-shaped with 2–4 lobes. It is chambered or hollow within and frequently develops blackish-brown spots on the surface. During the mushroom's development, the cap's periphery grows into the stipe below to form a hollow, roughly bell-shaped structure with the fertile spore-bearing surface (the hymenium) on the outside; as the surface growth of the hymenium continues to expand even after joining to the stipe, the hymenium can no longer follow and it arches up into folds and pads.\n\nThe mostly hollow stipe is between 2–8 cm high and 1–2.5 cm thick, varying in color from reddish brown to whitish or even bluish, but is typically lighter than the cap. The stipe is minutely tomentose – covered with a layer of very fine hairs. The context (flesh) is 1–2 millimetres thick, brittle, and whitish to brownish. It lacks a notable odor or taste.\n\n\n\nAscospores are ellipsoidal in shape, hyaline, smooth, thin-walled, with dimensions of 17–22 by 7–9 μm. They are also biguttulate, containing two large oil droplets at either end. The spore-producing cells, the asci, are roughly cylindrical, eight-spored, operculate (opening by an apical lid to discharge the spores) and have dimensions of 200–350 by 12–17 |μm. The diameter of the club-shaped paraphyses is 7–10 μm at the apex.",
+  "lookalikes": [],
+  "observable_traits": {
+    "habitat": {
+      "substrate": [
+        "soil"
+      ]
+    },
+    "cap": {
+      "shape": [
+        "convex"
+      ],
+      "color_hex": [],
+      "size_range_cm": [
+        0,
+        0
+      ]
+    },
+    "hymenium": {
+      "type": "smooth"
+    },
+    "stalk": {
+      "present": true,
+      "ring": false,
+      "volva": false
+    },
+    "flesh": {
+      "color_hex": [],
+      "color_change": "none"
+    },
+    "spore_print": {
+      "color_hex": []
+    },
+    "smell": "none",
+    "bruising": {
+      "bruises": false
+    }
+  },
+  "safety_warnings": [
+    "This fungus has been widely regarded as poisonous, as it was long believed to contain the toxic compound gyromitrin, present in some species of Gyromitra, which when digested is metabolized into monomethylhydrazine, a major component of rocket fuel.",
+    "However, a 2023 study found no traces of gyromitrin in G."
+  ]
+}

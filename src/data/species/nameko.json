@@ -1,0 +1,54 @@
+{
+  "id": "nameko",
+  "common_name": "Nameko",
+  "scientific_name": "Pholiota nameko",
+  "key_features": [
+    "Nameko (Pholiota nameko)"
+  ],
+  "other_features": [],
+  "where": "Unknown",
+  "edibility": "edible",
+  "season": "Unknown",
+  "region": [
+    "pacific_northwest"
+  ],
+  "notes": "",
+  "lookalikes": [],
+  "observable_traits": {
+    "habitat": {
+      "substrate": [
+        "soil"
+      ]
+    },
+    "cap": {
+      "shape": [
+        "convex"
+      ],
+      "color_hex": [],
+      "size_range_cm": [
+        0,
+        0
+      ]
+    },
+    "hymenium": {
+      "type": "gills"
+    },
+    "stalk": {
+      "present": true,
+      "ring": false,
+      "volva": false
+    },
+    "flesh": {
+      "color_hex": [],
+      "color_change": "none"
+    },
+    "spore_print": {
+      "color_hex": []
+    },
+    "smell": "none",
+    "bruising": {
+      "bruises": false
+    }
+  },
+  "safety_warnings": []
+}

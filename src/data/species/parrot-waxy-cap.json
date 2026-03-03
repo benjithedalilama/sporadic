@@ -1,0 +1,59 @@
+{
+  "id": "parrot_waxy_cap",
+  "common_name": "Parrot Waxy Cap",
+  "scientific_name": "Gliophorus psittacinus",
+  "key_features": [
+    "The parrot toadstool is a small mushroom, with a convex to umbonate cap up to 4 cm in diameter, which is green when young and later yellowish or even pinkish tinged.",
+    "The stipe, measuring 2-8 cm in length and 3–5 mm in width, is green to greenish yellow.",
+    "The broad adnate gills are greenish with yellow edges and spore print white.",
+    "The green colouring persists at the stem apex even in old specimens.",
+    "The spores are white, elliptical, smooth and inamyloid."
+  ],
+  "other_features": [],
+  "where": "Gliophorus psittacinus is widely distributed in grasslands in western Europe, United Kingdom, Iceland, Greenland, North America, Americas, South Africa, Japan, being found in late summer and autumn.\n\nEarly Australian records of this form have been found to be the similar green toadstools Gliophorus graminicolor or G. viridis on reexamination. Gliophorus psittacinus is known to occur at one site in the Lane Cove River valley near Sydney.",
+  "edibility": "caution",
+  "season": "Unknown",
+  "region": [
+    "northern_california",
+    "pacific_northwest"
+  ],
+  "notes": "The parrot toadstool is a small mushroom, with a convex to umbonate cap up to 4 cm in diameter, which is green when young and later yellowish or even pinkish tinged. The stipe, measuring 2-8 cm in length and 3–5 mm in width, is green to greenish yellow. The broad adnate gills are greenish with yellow edges and spore print white. The green colouring persists at the stem apex even in old specimens. The spores are white, elliptical, smooth and inamyloid. The spore print is white.\n\nIts odour and taste are mild. There are no known chemical tests.\n\nIt fruits late summer to autumn (September to November).",
+  "lookalikes": [],
+  "observable_traits": {
+    "habitat": {
+      "substrate": [
+        "grass"
+      ]
+    },
+    "cap": {
+      "shape": [
+        "convex"
+      ],
+      "color_hex": [],
+      "size_range_cm": [
+        0,
+        0
+      ]
+    },
+    "hymenium": {
+      "type": "gills"
+    },
+    "stalk": {
+      "present": true,
+      "ring": false,
+      "volva": false
+    },
+    "flesh": {
+      "color_hex": [],
+      "color_change": "none"
+    },
+    "spore_print": {
+      "color_hex": []
+    },
+    "smell": "none",
+    "bruising": {
+      "bruises": false
+    }
+  },
+  "safety_warnings": []
+}

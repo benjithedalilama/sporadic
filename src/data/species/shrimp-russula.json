@@ -1,0 +1,72 @@
+{
+  "id": "shrimp_russula",
+  "common_name": "Shrimp Russula",
+  "scientific_name": "Russula xerampelina",
+  "key_features": [
+    "Cap color varies greatly from olive greens to dark violet or purple red.",
+    "Gills white at first yellowing as spores mature then darkening to gray or brownish in age.",
+    "Stalk and flesh white at first and often with a light pink blush.",
+    "Staining brown when handled or scratched.",
+    "Taste excellent when cooked, Odor at first pleasant, developing a fish or shrimp like odor in age."
+  ],
+  "other_features": [
+    "Cap color varies greatly from olive greens to dark violet or purple red.",
+    "Gills white at first yellowing as spores mature then darkening to gray or brownish in age.",
+    "Stalk and flesh white at first and often with a light pink blush.",
+    "Staining brown when handled or scratched."
+  ],
+  "where": "Mixed woods, conifers, aspen, etc.",
+  "edibility": "edible",
+  "season": "Unknown",
+  "region": [
+    "northern_california",
+    "pacific_northwest"
+  ],
+  "notes": "Current Name: Russula xerampelina (Schaeff.) Fr., Epicr. syst. mycol. (Upsaliae): 356 [1836-1838] Synonymy: Agaricus esculentus var. xerampelinus (Schaeff.) Pers., Syn. meth. fung. (Göttingen) 2: 441 Agaricus rubellus Batsch, Elench. fung. (Halle): 39 Agaricus xerampelinus Schaeff., Fung. Bavar. Palat. 3: tab. 214 Russula alutacea var. erythropus Fr., Hymenomyc. eur. (Upsaliae): 453 Russula erythropus Fr. ex Pelt., Bull. Soc. mycol. Fr. 24: 118 Russula erythropus var. ochracea J. Blum, Bull. trimest. Soc. mycol. Fr. 77: 162 Russula xerampelina var. erythropus (Fr. ex Pelt.) Konrad & J. Favre [as 'erythropoda']",
+  "lookalikes": [
+    {
+      "species_id": "there_is",
+      "common_name": "",
+      "danger_level": "safe",
+      "distinguishing_features": []
+    }
+  ],
+  "observable_traits": {
+    "habitat": {
+      "substrate": [
+        "soil"
+      ]
+    },
+    "cap": {
+      "shape": [
+        "convex"
+      ],
+      "color_hex": [],
+      "size_range_cm": [
+        0,
+        0
+      ]
+    },
+    "hymenium": {
+      "type": "gills",
+      "gill_attachment": "attached"
+    },
+    "stalk": {
+      "present": true,
+      "ring": false,
+      "volva": false
+    },
+    "flesh": {
+      "color_hex": [],
+      "color_change": "none"
+    },
+    "spore_print": {
+      "color_hex": []
+    },
+    "smell": "none",
+    "bruising": {
+      "bruises": false
+    }
+  },
+  "safety_warnings": []
+}

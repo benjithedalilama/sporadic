@@ -1,0 +1,64 @@
+{
+  "id": "liberty_cap",
+  "common_name": "Liberty Cap",
+  "scientific_name": "Psilocybe semilanceata",
+  "key_features": [
+    "The cap of P.",
+    "semilanceata is 5-25 mm in diameter and 6 - 22 mm tall.",
+    "It varies in shape from sharply conical to bell-shaped, often with a prominent papilla (a nipple-shaped structure), and does not change shape considerably as it ages.",
+    "The cap margin is initially rolled inward but unrolls to become straight or even curled upwards in maturity.",
+    "The cap is hygrophanous, meaning it assumes different colors depending on its state of hydration."
+  ],
+  "other_features": [],
+  "where": "Psilocybe semilanceata fruits solitarily or in groups on rich and acidic soil, typically in grasslands, such as meadows, pastures, or lawns. It is often found in pastures that have been fertilized with sheep or cow dung, although it does not typically grow directly on the dung.\n\nP. semilanceata, like all others species of the genus Psilocybe, is a saprobic fungus, meaning it obtains nutrients by breaking down organic matter. The mushroom is also associated with sedges in moist areas of fields, and it is thought to live on the decaying root remains. At least one study has demonstrated an association of P. semilanceata with the roots of the grasses Agrosiis tenuis, Poa annua, and the dicot Lolium perenne.\n\nLike some other grassland psilocybin mushroom species such as P. mexicana, P. tampanensis and Conocybe cyanopus, P. semilanceata may form sclerotia, a dormant form of the fungus, which affords it some protection from wildfires and other natural disasters.\n\nLaboratory tests have shown P. semilanceata to suppress the growth of the soil-borne water mold Phytophthora cinnamomi, a virulent plant pathogen that causes the disease root rot. When grown in dual culture with other saprobic fungi isolated from the rhizosphere of grasses from its habitat, P. semilanceata significantly suppresses their growth. This antifungal activity, which can be traced at least partly to two phenolic compounds it secretes, helps it compete successfully with other fungal species in the intense competition for nutrients provided by decaying plant matter. Using standard antimicrobial susceptibility tests, Psilocybe semilanceata was shown to strongly inhibit the growth of the human pathogen methicillin-resistant Staphylococcus aureus (MRSA). The source of the antimicrobial activity is unknown.\n\nPsilocybe authority Gastón Guzmán, in his 1983 monograph on psilocybin mushrooms, considered Psilocybe semilanceata the world's most widespread psilocybin mushroom species, as it has been reported on 18 countries. In Europe, P. semilanceata has a widespread distribution, and is found in Austria, Belarus, Belgium, Bulgaria, the Channel Islands, Czech republic, Denmark, Estonia, the Faroe Islands, Finland, France, Georgia, Germany, Greece, Hungary, Iceland, India, Ireland, Italy, Latvia, Lithuania, the Netherlands, Norway, Poland, Romania, Russia, Slovakia, Slovenia, Spain, Sweden, Switzerland, Turkey, the United Kingdom and Ukraine. It is generally agreed that the species is native to Europe; Watling has demonstrated that there exists little difference between specimens collected from Spain and Scotland, at both the morphological and genetic level.\n\nThe mushroom also has a widespread distribution in North America. In Canada it has been collected from British Columbia, New Brunswick, Newfoundland, Nova Scotia, Prince Edward Island, Ontario and Quebec. In the United States, it is most common in the Pacific Northwest, west of the Cascade Mountains, where it fruits abundantly in autumn and early winter; fruiting has also been reported to occur infrequently during spring months. Charles Horton Peck reported the mushroom to occur in New York in the early 20th century, and consequently, much literature published since then has reported the species to be present in the eastern United States. Guzmán later examined Peck's herbarium specimen, and in his comprehensive 1983 monograph on Psilocybe, concluded that Peck had misidentified it with the species now known as Panaeolina foenisecii. P. semilanceata is much less common in South America, where it has been recorded in Chile. It is also known in Australia (where it may be an introduced species) and New Zealand, where it grows in high-altitude grasslands. In 2000, it was reported from Golaghat, in the Indian state of Assam. In 2017, it was reported from Charsadda, in the Pakistani province of Khyber Pakhtunkhwa.",
+  "edibility": "psychoactive",
+  "season": "Unknown",
+  "region": [
+    "pacific_northwest"
+  ],
+  "notes": "Common Name: Liberty Cap",
+  "lookalikes": [],
+  "observable_traits": {
+    "habitat": {
+      "substrate": [
+        "soil",
+        "grass",
+        "dung"
+      ]
+    },
+    "cap": {
+      "shape": [
+        "convex"
+      ],
+      "color_hex": [],
+      "size_range_cm": [
+        0,
+        0
+      ]
+    },
+    "hymenium": {
+      "type": "gills"
+    },
+    "stalk": {
+      "present": true,
+      "ring": false,
+      "volva": false
+    },
+    "flesh": {
+      "color_hex": [],
+      "color_change": "none"
+    },
+    "spore_print": {
+      "color_hex": []
+    },
+    "smell": "none",
+    "bruising": {
+      "bruises": false
+    }
+  },
+  "safety_warnings": [
+    "PSYCHOACTIVE: Contains psilocybin and psilocin — possession is illegal in most jurisdictions",
+    "Distinctive pointed cap with a small nipple-like umbo",
+    "Can be confused with several toxic small brown mushrooms (LBMs)"
+  ]
+}

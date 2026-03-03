@@ -1,0 +1,60 @@
+{
+  "id": "western_painted_suillus",
+  "common_name": "Lake's Bolete",
+  "scientific_name": "Suillus lakei",
+  "key_features": [
+    "Odor and Taste: Not distinctive."
+  ],
+  "other_features": [
+    "Cap: 5-15 cm;",
+    "convex, becoming flat or with a shallow central depression;",
+    "covered with dull reddish brown scruffies;",
+    "base color yellowish to tan;"
+  ],
+  "where": "Mycorrhizal with Douglas-fir, more or less wherever it occurs; growing alone or gregariously; late summer and fall in the Rocky Mountains, fall and winter on the west coast.",
+  "edibility": "caution",
+  "season": "Under Douglas Fir in Western North America. Also under planted Douglas fir in Ohio.",
+  "region": [
+    "northern_california",
+    "pacific_northwest"
+  ],
+  "notes": "Current Name: Suillus lakei (Murrill) A.H. Sm. & Thiers, Monogr. North Amer. Species Suillus: 34 Synonymy: Boletinus lakei (Murrill) Singer, Farlowia 2: 257 Boletinus lakei subsp. landkammeri (Pilát & Svrček) Pilát & Dermek, Hriboviti Huby [Boletaceous Fungi] (Bratislava): 49 Boletinus landkammeri (Pilát & Svrček) Bon, Docums Mycol. 16(no. 62): 66 Boletus lakei Murrill, Mycologia 4: 97 Boletus tridentinus subsp. landkammeri Pilát & Svrček, Sb. nár. Muz. Praze, B 5(7, Bot. 2): 7 Ixocomus lakei (Murrill) Singer, Revue Mycol., Paris 5: 6",
+  "lookalikes": [],
+  "observable_traits": {
+    "habitat": {
+      "substrate": [
+        "soil"
+      ]
+    },
+    "cap": {
+      "shape": [
+        "convex"
+      ],
+      "color_hex": [],
+      "size_range_cm": [
+        5,
+        15
+      ]
+    },
+    "hymenium": {
+      "type": "pores"
+    },
+    "stalk": {
+      "present": true,
+      "ring": false,
+      "volva": false
+    },
+    "flesh": {
+      "color_hex": [],
+      "color_change": "none"
+    },
+    "spore_print": {
+      "color_hex": []
+    },
+    "smell": "none",
+    "bruising": {
+      "bruises": false
+    }
+  },
+  "safety_warnings": []
+}

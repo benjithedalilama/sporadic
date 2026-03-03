@@ -1,0 +1,63 @@
+{
+  "id": "giant_puffball",
+  "common_name": "Giant Puffball",
+  "scientific_name": "Calvatia gigantea",
+  "key_features": [
+    "Fruiting Body: Shaped like a ball, or nearly so;",
+    "up to 60 cm or more across;",
+    "white when fresh, becoming yellowish or olive brown;",
+    "finely velvety when young, but soon smooth;"
+  ],
+  "other_features": [
+    "Fruiting Body: Shaped like a ball, or nearly so;",
+    "up to 60 cm or more across;",
+    "white when fresh, becoming yellowish or olive brown;",
+    "finely velvety when young, but soon smooth;"
+  ],
+  "where": "lawns and woods",
+  "edibility": "edible",
+  "season": "widespread",
+  "region": [
+    "northern_california",
+    "pacific_northwest"
+  ],
+  "notes": "Giant Puffball Current Name: Calvatia gigantea (Batsch) Lloyd, Mycol. Writ. 1 (Lycoperd. Australia) 1: 166 Synonymy: Bovista gigantea (Batsch) Gray, Nat. Arr. Brit. Pl. (London) 1: 583 Calvatia gigantea (Batsch) G. Cunn., Trans. Proc. N.Z. Inst. 57: 192 Globaria gigantea (Batsch) Quél., Mém. Soc. Émul. Montbéliard, Sér. 2 5: 370 Langermannia gigantea (Batsch) Rostk., in Sturm, Deutschl. Fl., 3 Abt. (Pilze Deutschl.) 3: 23 Lasiosphaera gigantea (Batsch) F. Šmarda, Fl. ČSR, Gasteromycet.: 308 Lycoperdon giganteum Batsch, Elench. fung., cont. prim. (Halle): 237",
+  "lookalikes": [],
+  "observable_traits": {
+    "habitat": {
+      "substrate": [
+        "grass"
+      ]
+    },
+    "cap": {
+      "shape": [
+        "convex"
+      ],
+      "color_hex": [],
+      "size_range_cm": [
+        0,
+        0
+      ]
+    },
+    "hymenium": {
+      "type": "none"
+    },
+    "stalk": {
+      "present": true,
+      "ring": false,
+      "volva": false
+    },
+    "flesh": {
+      "color_hex": [],
+      "color_change": "none"
+    },
+    "spore_print": {
+      "color_hex": []
+    },
+    "smell": "none",
+    "bruising": {
+      "bruises": false
+    }
+  },
+  "safety_warnings": []
+}

@@ -1,0 +1,68 @@
+{
+  "id": "horse_mushroom",
+  "common_name": "Horse Mushroom",
+  "scientific_name": "Agaricus arvensis",
+  "key_features": [
+    "The cap is 7-20 cm across, whitish, smooth, and dry;",
+    "it stains yellow, particularly when young.",
+    "The gills are pale pink to white at first, later passing through grey and brown to become dull chocolate.",
+    "A large, spreading ring has white above, but sometimes with yellowish scales underneath.",
+    "Viewed from below, on a closed-cap specimen, the twin-layered ring has a well-developed \"cogwheel\" pattern around the stipe."
+  ],
+  "other_features": [],
+  "where": "Growing in grass",
+  "edibility": "edible",
+  "season": "wide;y distributed",
+  "region": [
+    "northern_california",
+    "pacific_northwest"
+  ],
+  "notes": "Common Name: Horse Mushroom",
+  "lookalikes": [
+    {
+      "species_id": "agaricus_especially",
+      "common_name": "",
+      "danger_level": "safe",
+      "distinguishing_features": []
+    }
+  ],
+  "observable_traits": {
+    "habitat": {
+      "substrate": [
+        "grass",
+        "soil"
+      ]
+    },
+    "cap": {
+      "shape": [
+        "convex"
+      ],
+      "color_hex": [],
+      "size_range_cm": [
+        0,
+        0
+      ]
+    },
+    "hymenium": {
+      "type": "gills",
+      "gill_attachment": "free"
+    },
+    "stalk": {
+      "present": true,
+      "ring": true,
+      "volva": false
+    },
+    "flesh": {
+      "color_hex": [],
+      "color_change": "none"
+    },
+    "spore_print": {
+      "color_hex": []
+    },
+    "smell": "anise",
+    "bruising": {
+      "bruises": false
+    }
+  },
+  "safety_warnings": []
+}

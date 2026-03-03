@@ -1,0 +1,55 @@
+{
+  "id": "dyers_polypore",
+  "common_name": "Dyer's Polypore",
+  "scientific_name": "Phaeolus schweinitzii",
+  "key_features": [
+    "schweinitzii is a polypore, although unlike bracket fungi the fruiting body may appear terrestrial when growing from the roots or base of the host tree."
+  ],
+  "other_features": [],
+  "where": "P. schweinitzii causes butt rot on conifers such as Douglas-fir, spruce, fir, hemlock, pine, and larch. It is native to North America and Eurasia, and has been identified as an exotic species in New Zealand, Australia, and South Africa.",
+  "edibility": "caution",
+  "season": "Unknown",
+  "region": [
+    "northern_california",
+    "pacific_northwest"
+  ],
+  "notes": "P. schweinitzii is a polypore, although unlike bracket fungi the fruiting body may appear terrestrial when growing from the roots or base of the host tree.\n\nThe fruiting bodies, appearing in late summer or fall, commonly incorporate blades of grass, twigs, or fallen pine needles as they grow. They are tannish with darker brown centres, with orange to pale margins on young specimens. They may grow beyond 25 cm in diameter. As the fruiting bodies age, the pore surface turns from yellow to greenish yellow, the top becomes darker, and the yellow-brown flesh becomes harder and more wood-like. The pores bruise brown. The spores are white, elliptical, smooth, and inamyloid.\n\nThe effect, impact and significance of infection by this fungus is rooted in the fact that it causes brown rot, which degrades the cellulose. Thus there is a loss of tensile strength which often leads to brittle fracture near the stem base, even at a fairly early stage of decay. Decay initiated above ground can lead to branch snap or breakout.",
+  "lookalikes": [],
+  "observable_traits": {
+    "habitat": {
+      "substrate": [
+        "dead_wood"
+      ]
+    },
+    "cap": {
+      "shape": [
+        "convex"
+      ],
+      "color_hex": [],
+      "size_range_cm": [
+        0,
+        0
+      ]
+    },
+    "hymenium": {
+      "type": "pores"
+    },
+    "stalk": {
+      "present": true,
+      "ring": false,
+      "volva": false
+    },
+    "flesh": {
+      "color_hex": [],
+      "color_change": "none"
+    },
+    "spore_print": {
+      "color_hex": []
+    },
+    "smell": "none",
+    "bruising": {
+      "bruises": false
+    }
+  },
+  "safety_warnings": []
+}

@@ -1,0 +1,55 @@
+{
+  "id": "woolly_pine_spike",
+  "common_name": "Woolly Pine Spike",
+  "scientific_name": "Chroogomphus tomentosus",
+  "key_features": [
+    "Unlike other mushrooms in its group, which typically have viscid caps, Chroogomphus tomentosus does not."
+  ],
+  "other_features": [],
+  "where": "Chroogomphus tomentosus is found in forests with western hemlock, and is commonly found near rotting logs. It forms an association with the admirable bolete (Aureoboletus mirabilis), a mycorrhizal fungus that forms a symbiotic relationship with hemlock trees. It is likely that C. tomentosus is parasitic to A. mirabilis. It starts fruiting during summer, and continues into winter.",
+  "edibility": "caution",
+  "season": "Unknown",
+  "region": [
+    "northern_california",
+    "pacific_northwest"
+  ],
+  "notes": "The cap of Chroogomphus tomentosus starts out peglike in shape. Later, it becomes conical, umbonate, convex, or flat. It is fibrillose. Unlike other mushrooms in its group, which typically have viscid caps, Chroogomphus tomentosus does not. It is orangish in color, and about 3-10 centimeters in diameter. The stipe is about 5-15 centimeters long and 0.5-1.5 centimeters wide. The gills most often decurrent, and start out a similar color to the cap. As the mushroom ages, the gills turn tan or brownish. The spore print is gray or blackish.",
+  "lookalikes": [],
+  "observable_traits": {
+    "habitat": {
+      "substrate": [
+        "soil"
+      ]
+    },
+    "cap": {
+      "shape": [
+        "convex"
+      ],
+      "color_hex": [],
+      "size_range_cm": [
+        0,
+        0
+      ]
+    },
+    "hymenium": {
+      "type": "gills"
+    },
+    "stalk": {
+      "present": true,
+      "ring": false,
+      "volva": false
+    },
+    "flesh": {
+      "color_hex": [],
+      "color_change": "none"
+    },
+    "spore_print": {
+      "color_hex": []
+    },
+    "smell": "none",
+    "bruising": {
+      "bruises": false
+    }
+  },
+  "safety_warnings": []
+}

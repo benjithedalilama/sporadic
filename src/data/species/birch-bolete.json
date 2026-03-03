@@ -1,0 +1,58 @@
+{
+  "id": "birch_bolete",
+  "common_name": "Birch Bolete",
+  "scientific_name": "Leccinum scabrum",
+  "key_features": [
+    "The cap is 4–10 cm wide and convex before flattening.",
+    "The skin of the cap is tan or brownish, usually with a lighter edge;",
+    "it is smooth, bald, and dry to viscid.",
+    "The pores are whitish at a young age, later gray.",
+    "In older specimens, the pores on the pileus can bulge out, while around the stipe they dent in strongly."
+  ],
+  "other_features": [],
+  "where": "Under Betula spp.",
+  "edibility": "edible",
+  "season": "widespread in Europe, as well as elsewhere, in the Northern Hemisphere",
+  "region": [
+    "pacific_northwest"
+  ],
+  "notes": "Current Name: Leccinum scabrum (Bull.) Gray, Nat. Arr. Brit. Pl. (London) 1: 646 Synonymy: Boletus avellaneus J. Blum, Bull. trimest. Soc. mycol. Fr. 85: 560 Boletus roseofractus (Watling) Hlaváček, Mykologický Sborník 66: 83 Boletus roseofractus (Watling) Hlaváček, Mykologický Sborník 65: 83 Boletus scaber Bull., Herb. Fr. 3: tab. 132 [1782-83] Ceriomyces scaber (Bull.) Murrill, Mycologia 1: 146 Gyroporus scaber (Bull.) Quél., Enchir. fung. (Paris): 162 Krombholzia scabra (Bull.) P. Karst., 3: 17 Krombholziella avellanea (J. Blum) Alessio, Boletus Dill. ex L. (Saronno): 458 Krombholziella avellanea (J. Blum) Bon, Docums Mycol. 16(no. 62): 66 Krombholziella avellanea (J. Blum) Courtec., Clé de determination macroscopique des champignons superieurs des regions du Nord de la France (Roubaix): 119 Krombholziella roseofracta (Watling) Šutara, Česká Mykol. 36: 82 Krombholziella scabra (Bull.) Maire, Fungi Cat., Series Altera 1937 3: 46 Krombholziella subcinnamomea (Pilát & Dermek) Alessio, Boletus Dill. ex L. (Saronno): 458 Leccinum avellaneum (J. Blum) Bon, Docums Mycol. 9(no. 35): 41 Leccinum rigidipes P.D. Orton, Trans. Br. mycol. Soc. 91: 560 Leccinum roseofractum Watling, Notes R. bot. Gdn Edinb. 28: 313 Leccinum scabrum var. avellaneum (J. Blum) J.A. Muñoz, Fungi europ. (Alassio) 2: 485 Leccinum subcinnamomeum Pilát & Dermek, Hribovité Huby: 144 Trachypus scaber (Bull.) Romagn., Revue Mycol., Paris 4: 141",
+  "lookalikes": [],
+  "observable_traits": {
+    "habitat": {
+      "substrate": [
+        "soil"
+      ]
+    },
+    "cap": {
+      "shape": [
+        "convex"
+      ],
+      "color_hex": [],
+      "size_range_cm": [
+        0,
+        0
+      ]
+    },
+    "hymenium": {
+      "type": "pores"
+    },
+    "stalk": {
+      "present": true,
+      "ring": false,
+      "volva": false
+    },
+    "flesh": {
+      "color_hex": [],
+      "color_change": "none"
+    },
+    "spore_print": {
+      "color_hex": []
+    },
+    "smell": "none",
+    "bruising": {
+      "bruises": false
+    }
+  },
+  "safety_warnings": []
+}

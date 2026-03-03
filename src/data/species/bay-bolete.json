@@ -1,0 +1,59 @@
+{
+  "id": "bay_bolete",
+  "common_name": "Bay Bolete",
+  "scientific_name": "Imleria badia",
+  "key_features": [
+    "Unlike the bulbous stipe of many other boletes, the stipe of B.",
+    "macrostipitatus differs from the main form by its grey-orange cap, shorter stipe measuring 5–7 cm, longer spores (15–18 by 4–5 μm), and longer pleurocystidia (30–55 by 10–14 μm)."
+  ],
+  "other_features": [],
+  "where": "The bay bolete is common in coniferous and less commonly mixed woodlands in Europe, from the British Isles, where it is abundant throughout from August to November, east to the Black Sea Region in Turkey. In Asia, the species has been recorded from Jordan mainland China, and Taiwan. The North American distribution extends from eastern Canada west to Minnesota and south to North Carolina, where the mushroom fruits from July to November. It also grows in central Mexico. The variety B. b. macrostipitatus is found from eastern Canada south to Maine and New York state, while variety B. b. glaber is known from the Atlantic Maritime Ecozone of eastern Canada.\n\nFruit bodies appear singly or scattered on the ground, or on decaying tree stumps, and can be well hidden by pine needles and ferns. Fruiting tends to peak three or four days after rain during warm weather. They can be prolific, especially in highland areas that are humid and shady. The species is commonly found under white pine, spruce, and hemlock, and also occurs under deciduous trees, especially beech. It can also occur in grassy or mossy areas at or near forest margins; Italian restaurateur and cook Antonio Carluccio recalled picking them in the grounds of Blenheim Palace. It does not occur on calcareous (chalky) soils.\n\nAlthough the bay bolete is predominantly a mycorrhizal species, it has some saprophytic tendencies it may be able to use in certain circumstances. The ectomycorrhizae formed between I. badia and spruce (Picea abies) have active hyphal sheaths and a higher potential to store nitrogen, phosphorus, potassium, magnesium, iron, and zinc than other mycorrhizal types, indicating the fungus is well adapted to acidic stands and its mycorrhizae are very efficient in uptake and storage of macronutrients. Mycorrhizae with Monterey pine (Pinus radiata) have also been described.\n\nI. badia fruit bodies are less affected by insects than other boletes. Orbatid mites such as Carabodes femoralis, Nothrus silvestris and Oribatula tibialis eat them, as do squirrels. Several microbial pathogens can damage the fruit bodies, and have had an effect on populations in China, including soft rot caused by Pseudomonas aeruginosa, and black mould caused by Mucor, Sepedonium, Paecilomyces, and Diasporangium species.",
+  "edibility": "edible",
+  "season": "Unknown",
+  "region": [
+    "northern_california",
+    "pacific_northwest"
+  ],
+  "notes": "Imleria badia fruit bodies have a chestnut to dark brown cap, which is almost spherical in young specimens before broadening and flattening out to a diameter of up to 10 cm. The cap has an acute margin and a velvety surface when young, being slightly sticky when wet or old. The cap cuticle is difficult to separate from the flesh underneath. On the cap undersurface, the pores are initially cream to pale yellow, but become greenish yellow or olive with age. They stain dull blue to bluish-grey when bruised or cut, and are easily removed from the flesh. The pores are initially circular, becoming more angular with age, and number about one or two per millimetre. The tubes are 0.8–1.5 cm long, and are adnate to depressed around the area of attachment to the stipe.\n\nThe flesh is mostly whitish or yellowish in some places; underneath the cap cuticle, it is brownish-pink or reddish brown. Initially firm, it begins to soften under the cap in older mushrooms. In some parts of the cap, such as the junction of the cap and the stipe, the flesh stains pale blue when injured or exposed to air, particularly in damp weather. This change is sometimes faint, and not persistent, as it eventually reverts to its original colour. The stipe is 4–9 cm long by 1–2 cm thick, and is similar in colour to the cap but paler, and sometimes with a rose-coloured tinge. Its surface has faint longitudinal ridges, a fine powdering, and fine reticulations (a net-like pattern of ridges) at the apex. It often has a whitish region at the base and the top, and white mycelium at the base. Unlike the bulbous stipe of many other boletes, the stipe of B. badius remains relatively slim and cylindrical. The flesh of the stipe gets tougher with age. Its smell has been described as fruity.\n\nThe spore print is olive to olive-brown. The smooth spores are somewhat oblong to slightly ventricose (fattened in the middle), and measure 10–14 by 4–5 μm. The basidia (spore-bearing cells) are four-spored and measure 25–35 by 8–10 μm. Pleurocystidia (cystidia found on the faces of the tubes) are fuse-shaped and ventricose, with dimensions of 50–60 by 10–14 μm.\n\nVariety B. b. macrostipitatus differs from the main form by its grey-orange cap, shorter stipe measuring 5–7 cm, longer spores (15–18 by 4–5 μm), and longer pleurocystidia (30–55 by 10–14 μm). The variety B. b. glaber has a smooth (glabrous) stipe, and smaller pleurocystidia (35–40 by 10–15 μm) and cheilocystidia (25–30 by 9–12 μm).\n\nSeveral chemical tests can be used to help identify the mushroom. A drop of ammonium hydroxide solution turns the cap cuticle a greenish to bluish colour. Application of iron(II) sulphate solution causes the flesh to stain a dull bluish-green, while the pores turn golden brown with a drop of dilute potassium hydroxide.",
+  "lookalikes": [],
+  "observable_traits": {
+    "habitat": {
+      "substrate": [
+        "soil",
+        "dead_wood",
+        "leaf_litter",
+        "grass"
+      ]
+    },
+    "cap": {
+      "shape": [
+        "convex"
+      ],
+      "color_hex": [],
+      "size_range_cm": [
+        0,
+        0
+      ]
+    },
+    "hymenium": {
+      "type": "pores"
+    },
+    "stalk": {
+      "present": true,
+      "ring": false,
+      "volva": false
+    },
+    "flesh": {
+      "color_hex": [],
+      "color_change": "none"
+    },
+    "spore_print": {
+      "color_hex": []
+    },
+    "smell": "none",
+    "bruising": {
+      "bruises": false
+    }
+  },
+  "safety_warnings": []
+}

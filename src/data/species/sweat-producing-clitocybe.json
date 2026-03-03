@@ -1,0 +1,60 @@
+{
+  "id": "sweat_producing_clitocybe",
+  "common_name": "False Champignon",
+  "scientific_name": "Clitocybe rivulosa",
+  "key_features": [
+    "There is no distinctive taste or smell.",
+    "phyllophila, the cap has a distinctive brownish translucent aspect with a \"frosting\" of white (which however is not superficial, but part of the flesh).",
+    "Thus it is hygrophanous in a way, but not to be confused with the smaller thin-fleshed Clitocybe species which are commonly characterized as hygrophanous."
+  ],
+  "other_features": [],
+  "where": "The false champignon is found in grassy habitats in summer and autumn in Europe and North America, where it can often form fairy rings; individual mushrooms nestled in the grass which often grows richer and greener where they occur. They often occur in grassy areas where they may be encountered by children or toddlers. This may increase risk of accidental consumption.",
+  "edibility": "caution",
+  "season": "Unknown",
+  "region": [
+    "northern_california",
+    "pacific_northwest"
+  ],
+  "notes": "A small whitish mushroom, the 3–4 cm diameter cap is funnel-shaped with decurrent crowded white gills, with specks of pink. The fibrous stipe is up to 4 cm tall and bears no ring. The spore print is white. There is no distinctive taste or smell. It is one of a number of similar poisonous species, which can be confused with the edible fairy ring champignon (Marasmius oreades) or miller (Clitopilus prunulus), such as the ivory funnel (Clitocybe dealbata).\n\nWhen young and imbued with moisture, as with a small group of related Clitocybes such as C. phyllophila, the cap has a distinctive brownish translucent aspect with a \"frosting\" of white (which however is not superficial, but part of the flesh). When it dries out it becomes uniform pure white, and it is more difficult to identify. Thus it is hygrophanous in a way, but not to be confused with the smaller thin-fleshed Clitocybe species which are commonly characterized as hygrophanous.",
+  "lookalikes": [],
+  "observable_traits": {
+    "habitat": {
+      "substrate": [
+        "grass"
+      ]
+    },
+    "cap": {
+      "shape": [
+        "convex"
+      ],
+      "color_hex": [],
+      "size_range_cm": [
+        0,
+        0
+      ]
+    },
+    "hymenium": {
+      "type": "gills"
+    },
+    "stalk": {
+      "present": true,
+      "ring": false,
+      "volva": false
+    },
+    "flesh": {
+      "color_hex": [],
+      "color_change": "none"
+    },
+    "spore_print": {
+      "color_hex": []
+    },
+    "smell": "none",
+    "bruising": {
+      "bruises": false
+    }
+  },
+  "safety_warnings": [
+    "The main toxin in Clitocybe rivulosa is muscarine, and thus the symptoms are somewhat like that of nerve agent exposure, namely, greatly increased salivation, perspiration (sweating), and lacrimation (tear production) within 15–30 minutes of ingestion.",
+    "Intoxication generally subsides within two hours."
+  ]
+}

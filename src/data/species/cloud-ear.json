@@ -1,0 +1,57 @@
+{
+  "id": "cloud_ear",
+  "common_name": "Cloud Ear",
+  "scientific_name": "Auricularia polytricha",
+  "key_features": [
+    "Auricularia nigricans forms thin, rubbery-gelatinous fruit bodies that are ear-shaped and up to 60 mm across and 4 mm thick.",
+    "The fruitbodies occur singly or in clusters.",
+    "The upper surface is densely tomentose and ash-grey to yellowish brown.",
+    "The spore-bearing underside is smooth and pinkish to brown."
+  ],
+  "other_features": [],
+  "where": "Auricularia nigricans is a wood-rotting species, typically found on dead attached or fallen wood of broadleaf trees. It is widely distributed in the Americas, from Louisiana and the Caribbean south to Argentina, but is not currently known elsewhere.",
+  "edibility": "edible",
+  "season": "Unknown",
+  "region": [
+    "northern_california"
+  ],
+  "notes": "Auricularia nigricans forms thin, rubbery-gelatinous fruit bodies that are ear-shaped and up to 60 mm across and 4 mm thick. The fruitbodies occur singly or in clusters. The upper surface is densely tomentose and ash-grey to yellowish brown. The spore-bearing underside is smooth and pinkish to brown.",
+  "lookalikes": [],
+  "observable_traits": {
+    "habitat": {
+      "substrate": [
+        "dead_wood"
+      ]
+    },
+    "cap": {
+      "shape": [
+        "convex"
+      ],
+      "color_hex": [],
+      "size_range_cm": [
+        0,
+        0
+      ]
+    },
+    "hymenium": {
+      "type": "none"
+    },
+    "stalk": {
+      "present": true,
+      "ring": false,
+      "volva": false
+    },
+    "flesh": {
+      "color_hex": [],
+      "color_change": "none"
+    },
+    "spore_print": {
+      "color_hex": []
+    },
+    "smell": "none",
+    "bruising": {
+      "bruises": false
+    }
+  },
+  "safety_warnings": []
+}

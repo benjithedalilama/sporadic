@@ -1,0 +1,59 @@
+{
+  "id": "umbrella_polypore",
+  "common_name": "Umbrella Polypore",
+  "scientific_name": "Polyporus umbellatus",
+  "key_features": [
+    "The fruit body is composed of numerous (sometimes several hundred) caps.",
+    "They are 1–4 cm across, deeply umbilicate, light brown, and form the extremities of a strong, many branched stalk.",
+    "The compound fungus can be up to 40 cm in diameter.",
+    "The pores are decurrent, narrow and whitish.",
+    "The stalk is whitish grey, 2.5-7 cm, and originates from a strong, underground, tuber-like nodule."
+  ],
+  "other_features": [],
+  "where": "The species grows on roots of old beeches or oak. It can be found in eastern North America from May to September.",
+  "edibility": "caution",
+  "season": "Unknown",
+  "region": [
+    "northern_california",
+    "pacific_northwest"
+  ],
+  "notes": "The fruit body is composed of numerous (sometimes several hundred) caps. They are 1–4 cm across, deeply umbilicate, light brown, and form the extremities of a strong, many branched stalk. The compound fungus can be up to 40 cm in diameter. The pores are decurrent, narrow and whitish. The stalk is whitish grey, 2.5-7 cm, and originates from a strong, underground, tuber-like nodule. The flesh is white and soft, hardening with age. The spore print is white.",
+  "lookalikes": [],
+  "observable_traits": {
+    "habitat": {
+      "substrate": [
+        "soil"
+      ]
+    },
+    "cap": {
+      "shape": [
+        "convex"
+      ],
+      "color_hex": [],
+      "size_range_cm": [
+        0,
+        0
+      ]
+    },
+    "hymenium": {
+      "type": "gills"
+    },
+    "stalk": {
+      "present": true,
+      "ring": false,
+      "volva": false
+    },
+    "flesh": {
+      "color_hex": [],
+      "color_change": "none"
+    },
+    "spore_print": {
+      "color_hex": []
+    },
+    "smell": "none",
+    "bruising": {
+      "bruises": false
+    }
+  },
+  "safety_warnings": []
+}

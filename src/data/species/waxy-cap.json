@@ -1,0 +1,70 @@
+{
+  "id": "waxy_cap",
+  "common_name": "Crimson Waxy Cap",
+  "scientific_name": "Hygrocybe punicea",
+  "key_features": [
+    "Hygrocybe coccinea is very similar but typically has a smaller cap that is moist to lubricous but not viscid and tends to be bright red when young, red to reddish orange flesh, broadly adnate gills, and a smooth stalk.",
+    "Hygrocybe marchii may be a European species."
+  ],
+  "other_features": [
+    "Cap: 3-14 cm wide, conic, becoming broadly conic to nearly plane, often with a conspicuous umbo;",
+    "margin incurved at first, becoming decurved to uplifted, sometimes splitting;",
+    "surface glabrous, viscid to lubricous, deep blood red to dark red overall at first, fading to dull orange and finally yellowish to buff, flesh thin, fragile, waxy, pale reddish orange to pale yellow, often white near the center, odor and taste mild.",
+    "Gills: Narrowly attached to the stem;"
+  ],
+  "where": "In deciduous and conifer woodlands, grasslands.",
+  "edibility": "caution",
+  "season": "Widely distributed",
+  "region": [
+    "northern_california",
+    "pacific_northwest"
+  ],
+  "notes": "Hygrocybe punicea (Fr.) P. Kumm., Führ. Pilzk. (Zwickau): 112 Synonymy: Agaricus puniceus Fr., Syst. mycol. (Lundae) 1: 104 Godfrinia acutopunicea (R. Haller Aar. & F.H. Møller) Herink, Sb. severočeského Musea, Historia Naturalis 1: 65 Godfrinia punicea (Fr.) Herink, Sb. severočeského Musea, Historia Naturalis 1: 68 Hygrocybe acutopunicea R. Haller Aar. & F.H. Møller, Schweiz. Z. Pilzk. 34: 66 Hygrophorus puniceus (Fr.) Fr., Epicr. syst. mycol. (Upsaliae): 331 [1836-1838] Pseudohygrocybe punicea (Fr.) Kovalenko, Mikol. Fitopatol. 22: 208 \"Common Name: Scarlet Waxy Cap\"",
+  "lookalikes": [
+    {
+      "species_id": "scarlet_waxy_cap",
+      "common_name": "",
+      "danger_level": "safe",
+      "distinguishing_features": []
+    }
+  ],
+  "observable_traits": {
+    "habitat": {
+      "substrate": [
+        "dead_wood",
+        "grass",
+        "moss"
+      ]
+    },
+    "cap": {
+      "shape": [
+        "convex"
+      ],
+      "color_hex": [],
+      "size_range_cm": [
+        3,
+        14
+      ]
+    },
+    "hymenium": {
+      "type": "gills"
+    },
+    "stalk": {
+      "present": true,
+      "ring": false,
+      "volva": false
+    },
+    "flesh": {
+      "color_hex": [],
+      "color_change": "none"
+    },
+    "spore_print": {
+      "color_hex": []
+    },
+    "smell": "none",
+    "bruising": {
+      "bruises": false
+    }
+  },
+  "safety_warnings": []
+}

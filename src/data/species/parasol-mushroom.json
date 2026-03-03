@@ -1,0 +1,60 @@
+{
+  "id": "parasol_mushroom",
+  "common_name": "Parasol Mushroom",
+  "scientific_name": "Macrolepiota procera",
+  "key_features": [
+    "The immature cap is compact and egg-shaped, with the cap margin around the stipe, sealing a chamber inside the cap.",
+    "As it matures, the margin breaks off, leaving a fleshy, movable ring around the stipe.",
+    "The cap can reach 25 cm wide.",
+    "At full maturity, the cap is more or less flat, with a smooth, dark umbo in the centre.",
+    "Dark and cap-coloured flakes remain on the upper surface of the cap and can be removed easily."
+  ],
+  "other_features": [],
+  "where": "Macrolepiota procera is a fairly common species on well-drained soils. It is found solitary or in groups and fairy rings in pastures and occasionally in woodland. It is widespread in temperate regions of Eurasia and possibly North America. Further research is needed to confirm whether specimens found in North America are the same species.",
+  "edibility": "edible",
+  "season": "Unknown",
+  "region": [
+    "northern_california",
+    "pacific_northwest"
+  ],
+  "notes": "The immature cap is compact and egg-shaped, with the cap margin around the stipe, sealing a chamber inside the cap. As it matures, the margin breaks off, leaving a fleshy, movable ring around the stipe. The cap can reach 25 cm wide. At full maturity, the cap is more or less flat, with a smooth, dark umbo in the centre. Dark and cap-coloured flakes remain on the upper surface of the cap and can be removed easily.\n\nThe stipe is relatively thin, growing up to 12–40 cm long and 1.5 cm thick, reaching its full height before the cap expands. Below the ring, the stem has scaly growths, creating the appearance of snakeskin. The gills are crowded, free, and white or pale pink in age. The spore print is white. The whitish flesh may have a pale pink hue but does not stain when cut. It has a pleasant nutty smell.",
+  "lookalikes": [],
+  "observable_traits": {
+    "habitat": {
+      "substrate": [
+        "grass"
+      ]
+    },
+    "cap": {
+      "shape": [
+        "convex"
+      ],
+      "color_hex": [],
+      "size_range_cm": [
+        0,
+        0
+      ]
+    },
+    "hymenium": {
+      "type": "gills",
+      "gill_attachment": "free"
+    },
+    "stalk": {
+      "present": true,
+      "ring": true,
+      "volva": false
+    },
+    "flesh": {
+      "color_hex": [],
+      "color_change": "none"
+    },
+    "spore_print": {
+      "color_hex": []
+    },
+    "smell": "none",
+    "bruising": {
+      "bruises": false
+    }
+  },
+  "safety_warnings": []
+}

@@ -1,0 +1,60 @@
+{
+  "id": "pig_ear",
+  "common_name": "Pig's Ear",
+  "scientific_name": "Gomphus clavatus",
+  "key_features": [
+    "The basidiocarps, or fruit bodies, of immature Gomphus clavatus are club-shaped and have one cap, but later spread out and have a so-called merismatoid appearance—several vase-shaped caps rising from a common stem.",
+    "The fruit body is up to 20 cm tall and 15 cm wide;",
+    "it is fan-shaped with wavy edges.",
+    "The upper surfaces of the fruit bodies are covered with brown hyphae (microscopic filaments) that form small, distinct patches towards the margin, but combine to form a continuous felt-like fine-haired area, or tomentum, over the center of the cap.",
+    "The color of the upper cap surface is orange-brown to violet, but fades to a lighter brown with age."
+  ],
+  "other_features": [],
+  "where": "under conifers",
+  "edibility": "edible",
+  "season": "Northern and in Mountainous regions in North America; summer and fall (winter and spring on the West Coast).",
+  "region": [
+    "northern_california",
+    "pacific_northwest"
+  ],
+  "notes": "Recent DNA research (Giachini, 2004;) has more or less upheld the traditional concept of Gomphus clavatus--which is now apparently the only North American species of Gomphus, since other former Gomphus species on our continent have been transferred to other genera. Current Name: Gomphus clavatus (Pers.) Gray, Nat. Arr. Brit. Pl. (London) 1: 638 Synonymy: Cantharellus brevipes Peck, Ann. Rep. N.Y. St. Mus. nat. Hist. 33: 21 Cantharellus clavatus (Pers.) Fr., Syst. mycol. (Lundae) 1: 322 Clavaria elveloides Wulfen, in Jacquin, Miscell. austriac. 2: 99 Clavaria truncata Schmidel, Anal. Pl. 3: 237 Craterellus clavatus (Pers.) Fr., Epicr. syst. mycol. (Upsaliae): 533 [1836-1838] Gomphora clavata (Pers.) Fr., Syst. orb. veg. (Lundae) 1: 88 Gomphus truncatus (Schmidel) Pers., Mycol. eur. (Erlanga) 2: 9 Merulius brevipes (Peck) Kuntze, Revis. gen. pl. (Leipzig) 2: 862 Merulius clavatus Pers., Observ. mycol. (Lipsiae) 1: 21 Merulius clavatus Pers., Observ. mycol. (Lipsiae) 1: 21 var. clavatus Merulius clavatus var. spadiceus Pers., Syn. meth. fung. (Göttingen) 2: 498 Nevrophyllum clavatum (Pers.) Pat., Revue mycol., Toulouse 8(no. 29): 26 (adnot.), 27 Thelephora clavata (Pers.) P. Kumm., Führ. Pilzk. (Zwickau): 46 Trombetta clavata (Pers.) Kuntze, Revis. gen. pl. (Leipzig) 2: 873",
+  "lookalikes": [],
+  "observable_traits": {
+    "habitat": {
+      "substrate": [
+        "soil",
+        "leaf_litter"
+      ]
+    },
+    "cap": {
+      "shape": [
+        "convex"
+      ],
+      "color_hex": [],
+      "size_range_cm": [
+        0,
+        0
+      ]
+    },
+    "hymenium": {
+      "type": "ridges"
+    },
+    "stalk": {
+      "present": true,
+      "ring": false,
+      "volva": false
+    },
+    "flesh": {
+      "color_hex": [],
+      "color_change": "none"
+    },
+    "spore_print": {
+      "color_hex": []
+    },
+    "smell": "none",
+    "bruising": {
+      "bruises": false
+    }
+  },
+  "safety_warnings": []
+}

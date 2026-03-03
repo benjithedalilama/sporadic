@@ -1,0 +1,59 @@
+{
+  "id": "king_bolete",
+  "common_name": "King Bolete",
+  "scientific_name": "Boletus edulis",
+  "key_features": [
+    "The cap of this mushroom grows up to 8–30 cm wide, sometimes more.",
+    "Viscid when moist, the cap is convex when young and flattens with age.",
+    "The colour is generally reddish-brown, sometimes with a paler margin.",
+    "The stipe grows up to 8–25 cm tall and 2-7 cm thick —rather large in comparison to the cap.",
+    "The stem is usually enlarged at the base when young, becoming more cylindrical in age."
+  ],
+  "other_features": [],
+  "where": "The fruit bodies of Boletus edulis can grow singly or in small clusters of two or three specimens. The mushroom's habitat consists of areas dominated by pine (Pinus spp.), spruce (Picea spp.), hemlock (Tsuga spp.) and fir (Abies spp.) trees, although other hosts include chestnut, chinquapin, beech, Keteleeria spp., Lithocarpus spp., and oak. In California, porcini have been collected in a variety of forests, such as coastal forests, dry interior oak forests and savannas and interior high-elevation montane mixed forests, to an altitude of 3,500 m. In northwestern Spain, they are common in scrublands dominated by the rock rose species Cistus ladanifer and Halimium lasianthum. In the Midi region of south-west France, they are especially favoured and locally called cèpe de Bordeaux after the town from which they are traded to the north and abroad.\n\nBoletus edulis has a cosmopolitan distribution, concentrated in cool-temperate to subtropical regions. It is common in Europe—from northern Scandinavia, south to the extremities of Greece and Italy—and North America, where its southern range extends as far south as Mexico. It is well known from the Borgotaro area of Parma, Italy, and has PGI status there. The European distribution extends north to Scandinavia and south to southern Italy and Morocco. In North America, it can be found from May to October inland and August to January on the West Coast. In China, the mushroom can be found from the northeastern Heilongjiang to the Yunnan–Guizhou Plateau and Tibet. It has been recorded growing under Pinus and Tsuga in Sagarmatha National Park in Nepal, as well as in the Indian forests of Arunachal Pradesh. In West Asia, the species has been reported from the northwest forests of Iran.",
+  "edibility": "choice",
+  "season": "Unknown",
+  "region": [
+    "northern_california",
+    "pacific_northwest"
+  ],
+  "notes": "The cap of this mushroom grows up to 8–30 cm wide, sometimes more. Viscid when moist, the cap is convex when young and flattens with age. The colour is generally reddish-brown, sometimes with a paler margin. The stipe grows up to 8–25 cm tall and 2-7 cm thick —rather large in comparison to the cap. The stem is usually enlarged at the base when young, becoming more cylindrical in age. It is finely reticulate on the upper portion or sometimes the whole. The flesh of the stem is sometimes dark yellow near the base.\n\nThe undersurface of the cap consists of thin tubes, the site of spore production; they are 1 to 2 cm deep, and whitish in colour when young, but mature to a greenish-yellow. The angular pores, which do not stain when bruised, are small—roughly 2 to 3 pores per millimetre. In youth, the pores are white and appear as if stuffed with cotton (which are actually mycelia); as they age, they change colour to yellow and later to brown. The spore print is olive brown. The flesh of the fruit body is white, thick and firm when young, but becomes somewhat spongy with age. When bruised or cut, it either does not change colour, or turns a very light brown or light red. Mature specimens can weigh about 1 kg. A huge specimen collected on the Isle of Skye, Scotland, in 1995 weighed 3.2 kg; its cap was 42 cm wide and the stipe was 18 cm tall and 14 cm wide. A similarly sized specimen found in Poland in 2013 made international news.\n\nThe spores are elliptical to spindle-shaped, with dimensions of 12–17 by 5–7 μm. The basidia, the spore-bearing cells, are produced in a layer lining the tubes, and arrange themselves so their ends are facing the center of the tube; this layer of cells is known technically as a hymenium. The basidia are thin-walled, mostly attached to four spores, and measure 25–30 by 8–10 μm. Another cell type present in the hymenium is the cystidia, larger sterile cells that protrude beyond the basidia into the lumen of the hymenium and act as air traps, regulating humidity. B. edulis has pleurocystidia (cystidia located on the face of a pore) that are thin-walled, roughly spindle-shaped to ventricose, and 30–45 by 7–10 μm; the \"stuffed\" feature of the hymenium is caused by cheilocystidia—cells found on the edges of the pores. The hyphae of B. edulis do not have clamp connections.",
+  "lookalikes": [],
+  "observable_traits": {
+    "habitat": {
+      "substrate": [
+        "soil"
+      ]
+    },
+    "cap": {
+      "shape": [
+        "convex"
+      ],
+      "color_hex": [],
+      "size_range_cm": [
+        0,
+        0
+      ]
+    },
+    "hymenium": {
+      "type": "pores"
+    },
+    "stalk": {
+      "present": true,
+      "ring": false,
+      "volva": false
+    },
+    "flesh": {
+      "color_hex": [],
+      "color_change": "none"
+    },
+    "spore_print": {
+      "color_hex": []
+    },
+    "smell": "none",
+    "bruising": {
+      "bruises": false
+    }
+  },
+  "safety_warnings": []
+}

@@ -1,0 +1,56 @@
+{
+  "id": "coral_tooth",
+  "common_name": "Coral Tooth",
+  "scientific_name": "Hericium coralloides",
+  "key_features": [
+    "The fruiting body is 4-18 cm across, whitish, and heavily branched and toothed.",
+    "Both the flesh and the spore print are white."
+  ],
+  "other_features": [],
+  "where": "on wood of broadleaf trees",
+  "edibility": "edible",
+  "season": "widely distributed",
+  "region": [
+    "northern_california",
+    "pacific_northwest"
+  ],
+  "notes": "Current Name: Hericium coralloides (Scop.) Pers., Neues Mag. Bot. 1: 109 Synonymy: Clavaria madreporaeformis Retz., Suppl. Scand. 1: 19 Dryodon acicularis (Sacc.) Bourdot [as 'aciculare'], Bull. trimest. Soc. mycol. Fr. 48: 221 Dryodon coralloides (Scop.) P. Karst., Meddn Soc. Fauna Flora fenn. 6: 15 Dryodon coralloides var. crispus Cejp, Fauna Flora Cechoslov., II, Hydnaceae: 98 Friesites caput-ursi (Fr.) P. Karst., Meddn Soc. Fauna Flora fenn. 5: 41 Friesites coralloides (Scop.) P. Karst. [as 'corallioides'], Meddn Soc. Fauna Flora fenn. 5: 41 Hericium abietinum (Schrad.) Schleich., Cat. pl. Helv.: 57 Hericium alpestre f. caput-ursi (Fr.) Nikol., Acta Inst. Bot. Acad. Sci. USSR Plant. Crypt., Ser. II 5: 337 Hericium caput-ursi (Fr.) Corner, Bull. Br. Mus. nat. Hist., Bot. 1: 192 Hericium laciniatum (Leers) Banker, Mem. Torrey bot. Club 12: 114 Hericium ramosum (Bull.) Letell., Hist. Champ. France (Paris): 43 Hericium ramosum f. caput-ursi (Fr.) D. Hall & D.E. Stuntz, Mycologia 63: 1111 Hericium reichii Opiz, Lotos 1: 256 Hydnum abietinum Schrad., Spicil. fl. germ. 1: 181 Hydnum aciculare Sacc., Michelia 2(no. 6): 154 Hydnum caput-ursi Fr., Monogr. Hymenomyc. Suec. (Upsaliae) 2: 278 Hydnum coralloides Scop., Fl. carniol., Edn 2 (Wien) 2: 472 Hydnum coralloides var. abietinum (Schrad.) Pers., Syn. meth. fung. (Göttingen) 2: 564 Hydnum coralloides Scop., Fl. carniol., Edn 2 (Wien) 2: 472 var. coralloides Hydnum laciniatum Leers, Fl. herborn.: 276 Hydnum novae-zealandiae Colenso, Proc. N.Z. Inst. 21: 79 Hydnum ramosum Schwein., Herb. Fr.: 390 Manina caput-ursi (Fr.) Banker, Mycologia 4: 277 Manina coralloides (Scop.) Banker, Mycologia 4: 276 Medusina coralloides (Scop.) Chevall., Fl. gén. env. Paris (Paris) 1: 279 Merisma coralloides (Scop.) Spreng., Syst. veg., Edn 16 4: 496",
+  "lookalikes": [],
+  "observable_traits": {
+    "habitat": {
+      "substrate": [
+        "dead_wood"
+      ]
+    },
+    "cap": {
+      "shape": [
+        "convex"
+      ],
+      "color_hex": [],
+      "size_range_cm": [
+        0,
+        0
+      ]
+    },
+    "hymenium": {
+      "type": "teeth"
+    },
+    "stalk": {
+      "present": true,
+      "ring": false,
+      "volva": false
+    },
+    "flesh": {
+      "color_hex": [],
+      "color_change": "none"
+    },
+    "spore_print": {
+      "color_hex": []
+    },
+    "smell": "none",
+    "bruising": {
+      "bruises": false
+    }
+  },
+  "safety_warnings": []
+}

@@ -1,0 +1,58 @@
+{
+  "id": "hen_of_the_woods",
+  "common_name": "Hen of the Woods",
+  "scientific_name": "Grifola frondosa",
+  "key_features": [
+    "frondosa grows from an underground tuber-like structure known as a sclerotium, about the size of a potato.",
+    "The fruiting bodies form clumps up to 50 cm or rarely 150 cm.",
+    "The mushrooms toughen as they mature.",
+    "The caps are grayish-brown, often curled or spoon-shaped, with wavy margins and 2-10 cm broad."
+  ],
+  "other_features": [],
+  "where": "It is native to China, Europe (August to October), and eastern North America (from September to October).\n\nIt occurs most prolifically in eastern North America, but has been found as far west as Idaho.\n\nLike the sulphur shelf mushroom, G. frondosa is a perennial fungus that often grows in the same place for several years in succession.",
+  "edibility": "choice",
+  "season": "Unknown",
+  "region": [
+    "northern_california"
+  ],
+  "notes": "G. frondosa grows from an underground tuber-like structure known as a sclerotium, about the size of a potato. The fruiting bodies form clumps up to 50 cm or rarely 150 cm. The mushrooms toughen as they mature.\n\nThe caps are grayish-brown, often curled or spoon-shaped, with wavy margins and 2-10 cm broad. The undersurface of each cap bears about one to three pores per millimeter, with the tubes rarely deeper than 3 mm. The cream-coloured stipe (stalk) has a branchy structure. The spore print is white.\n\nIn Japan, the can grow to more than 100 lb.",
+  "lookalikes": [],
+  "observable_traits": {
+    "habitat": {
+      "substrate": [
+        "dead_wood",
+        "living_wood"
+      ]
+    },
+    "cap": {
+      "shape": [
+        "convex"
+      ],
+      "color_hex": [],
+      "size_range_cm": [
+        0,
+        0
+      ]
+    },
+    "hymenium": {
+      "type": "pores"
+    },
+    "stalk": {
+      "present": true,
+      "ring": false,
+      "volva": false
+    },
+    "flesh": {
+      "color_hex": [],
+      "color_change": "none"
+    },
+    "spore_print": {
+      "color_hex": []
+    },
+    "smell": "none",
+    "bruising": {
+      "bruises": false
+    }
+  },
+  "safety_warnings": []
+}

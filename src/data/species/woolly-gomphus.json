@@ -1,0 +1,63 @@
+{
+  "id": "woolly_gomphus",
+  "common_name": "Woolly Gomphus",
+  "scientific_name": "Gomphus floccosus",
+  "key_features": [
+    "Adult fruit bodies are initially cylindrical, maturing to trumpet- or vase-shaped and reaching up to 30 cm (12 in) in height and width.",
+    "There is no clear demarcation between the cap and stipe.",
+    "The stipe can be up to 15 cm (6 in) tall and 6 cm wide, though it tapers to a narrower base.",
+    "It is solid in younger specimens, though is often hollowed out by insect larvae in older.",
+    "At higher elevations, two or three fruit bodies may arise from one stipe."
+  ],
+  "other_features": [],
+  "where": "The fungus appears to form symbiotic (ectomycorrhizal) relationships with various conifers including Douglas-fir (Pseudotsuga menziesii), fir (Abies) species such as momi fir (Abies firma), European silver fir (A. alba) and Khinghan fir (A. nephrolepis), pine (Pinus) species such as Pinus densiflora and western hemlock (Tsuga heterophylla). In Mexico, the fungus associates with Abies religiosa —the mycorrhizal association between these two species has been synthesized under controlled laboratory conditions. T. floccosus is more abundant in older stands of trees and places where there is more decomposed wood on the forest floor.\n\nThe species occurs in coniferous forests in North America, particularly the western states in late summer and autumn. It is most abundant in rainy parts of the Pacific Northwest, northern California and the Sierra Nevada. It also occurs across Asia, having been recorded from Japan, North Korea, China, Tibet, India, Nepal and Pakistan. Turbinellus floccosus has been occasionally recorded from introduced conifer plantations in Australia.",
+  "edibility": "caution",
+  "season": "Unknown",
+  "region": [
+    "northern_california",
+    "pacific_northwest"
+  ],
+  "notes": "Adult fruit bodies are initially cylindrical, maturing to trumpet- or vase-shaped and reaching up to 30 cm (12 in) in height and width. There is no clear demarcation between the cap and stipe. The stipe can be up to 15 cm (6 in) tall and 6 cm wide, though it tapers to a narrower base. It is solid in younger specimens, though is often hollowed out by insect larvae in older. At higher elevations, two or three fruit bodies may arise from one stipe. Colored various shades of reddish- to yellowish-orange, the cap surface is broken into scales, with the spaces between more yellow and the scales themselves more orange. The most colorful specimens occur in warm humid weather. Older specimens are often paler.\n\nThe white flesh is fibrous and thick, though thins with age. Somewhat brittle, it can sometimes turn brown when cut or bruised. The smell has been reported as indistinct or \"earthy and sweet\", and the taste \"sweet and sour\". The spore-bearing undersurface is irregularly folded, forked or ridged rather than gilled and is pale buff or yellowish to whitish in color. These ridges are up to 4 mm high, and are decurrent—they extend below and run down the cap's attachment to the stipe, though irregularly so. The spore print is brownish, the spores ellipsoid with dimensions of 12.4–16.8 × 5.8–7.3 μm. The spore surface is roughened with ornamentations that can be made visible under the microscope by staining with methyl blue.\n\nThe fruit bodies can last for some considerable time, growing slowly over a month. Mushrooms in subalpine and alpine areas are typically heavy-set with a short stipe, their growth slower in the cold climate. This latter form is seen at lower altitudes in colder seasons. Smith gave this the name forma rainierensis. Conversely, mushrooms at low altitudes, such as in the redwood forests, can grow and expand rapidly with large caps that have prominent scales. Smith described a paler form with a solid stipe from the Sierra Nevada as forma wilsonii. American mycologist R. H. Petersen described an olive-capped form that is otherwise identical to the typical form. These forms are not recognised as distinct.",
+  "lookalikes": [],
+  "observable_traits": {
+    "habitat": {
+      "substrate": [
+        "leaf_litter"
+      ]
+    },
+    "cap": {
+      "shape": [
+        "convex"
+      ],
+      "color_hex": [],
+      "size_range_cm": [
+        0,
+        0
+      ]
+    },
+    "hymenium": {
+      "type": "ridges"
+    },
+    "stalk": {
+      "present": true,
+      "ring": false,
+      "volva": false
+    },
+    "flesh": {
+      "color_hex": [],
+      "color_change": "none"
+    },
+    "spore_print": {
+      "color_hex": []
+    },
+    "smell": "none",
+    "bruising": {
+      "bruises": false
+    }
+  },
+  "safety_warnings": [
+    "Turbinellus floccosus is poisonous to some people who eat it, but has been consumed without incident by others.",
+    "Despite its toxicity, T.",
+    "floccosus are nontoxic, or whether the local people have developed an immunity to it."
+  ]
+}

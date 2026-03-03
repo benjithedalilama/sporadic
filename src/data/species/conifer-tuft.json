@@ -1,0 +1,65 @@
+{
+  "id": "conifer_tuft",
+  "common_name": "Conifer Tuft",
+  "scientific_name": "Hypholoma capnoides",
+  "key_features": [
+    "Grayish immature gills, mild taste (versus Hypholoma fasiculare, green-yellow gills, bitter taste) Spores purple-brown to deep purple gray (versus Pholiota spp., Galerina spp., Xeromphalina campanella)."
+  ],
+  "other_features": [
+    "Small- to medium sized, dark-spored yellowish to brownish mushroom, growing in clusters on rotting conifer logs.",
+    "See references"
+  ],
+  "where": "decaying conifer logs",
+  "edibility": "caution",
+  "season": "widely distributed in North America. North America, Europe, and Asia.",
+  "region": [
+    "northern_california",
+    "pacific_northwest"
+  ],
+  "notes": "Common name: Conifer Tuft",
+  "lookalikes": [
+    {
+      "species_id": "sulfur_tuft",
+      "common_name": "",
+      "danger_level": "safe",
+      "distinguishing_features": []
+    }
+  ],
+  "observable_traits": {
+    "habitat": {
+      "substrate": [
+        "dead_wood"
+      ]
+    },
+    "cap": {
+      "shape": [
+        "convex"
+      ],
+      "color_hex": [],
+      "size_range_cm": [
+        0,
+        0
+      ]
+    },
+    "hymenium": {
+      "type": "gills"
+    },
+    "stalk": {
+      "present": true,
+      "ring": false,
+      "volva": false
+    },
+    "flesh": {
+      "color_hex": [],
+      "color_change": "none"
+    },
+    "spore_print": {
+      "color_hex": []
+    },
+    "smell": "none",
+    "bruising": {
+      "bruises": false
+    }
+  },
+  "safety_warnings": []
+}

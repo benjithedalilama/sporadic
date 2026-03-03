@@ -1,0 +1,54 @@
+{
+  "id": "butter_bolete",
+  "common_name": "Butter Bolete",
+  "scientific_name": "Butyriboletus persolidus",
+  "key_features": [
+    "Butter Bolete (Butyriboletus persolidus)"
+  ],
+  "other_features": [],
+  "where": "Unknown",
+  "edibility": "caution",
+  "season": "Unknown",
+  "region": [
+    "northern_california"
+  ],
+  "notes": "",
+  "lookalikes": [],
+  "observable_traits": {
+    "habitat": {
+      "substrate": [
+        "soil"
+      ]
+    },
+    "cap": {
+      "shape": [
+        "convex"
+      ],
+      "color_hex": [],
+      "size_range_cm": [
+        0,
+        0
+      ]
+    },
+    "hymenium": {
+      "type": "pores"
+    },
+    "stalk": {
+      "present": true,
+      "ring": false,
+      "volva": false
+    },
+    "flesh": {
+      "color_hex": [],
+      "color_change": "none"
+    },
+    "spore_print": {
+      "color_hex": []
+    },
+    "smell": "none",
+    "bruising": {
+      "bruises": false
+    }
+  },
+  "safety_warnings": []
+}

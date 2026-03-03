@@ -1,0 +1,57 @@
+{
+  "id": "brick_cap",
+  "common_name": "Brick Cap",
+  "scientific_name": "Hypholoma lateritium",
+  "key_features": [
+    "Reddish cap with a pale margin, gills cream to yellow becoming purplish from the spores, has a partial veil, stipe white, clustered habit"
+  ],
+  "other_features": [
+    "Reddish cap with a pale margin, gills cream to yellow becoming purplish from the spores, has a partial veil, stipe white, clustered habit"
+  ],
+  "where": "on broadleaf logs and stumps",
+  "edibility": "toxic",
+  "season": "widely distributed",
+  "region": [
+    "northern_california",
+    "pacific_northwest"
+  ],
+  "notes": "Brick Cap Hypholoma lateritium (Schaeff.) P. Kumm., Führ. Pilzk. (Zwickau): 72 Synonymy: Agaricus carneolus Batsch, Elench. fung. (Halle): 83 Agaricus lateritius Schaeff., Fung. Bavar. Palat. 4: 22 Agaricus lateritius var. pomposus (Bolton) Pers., Syn. meth. fung. (Göttingen) 2: 421 Agaricus pomposus Schumach., Enum. pl. (Kjbenhavn) 2: 251 Agaricus pomposus Bolton, Hist. fung. Halifax (Huddersfield) 1: 5, pl. 5 Agaricus sublateritius Schaeff., Fung. Bavar. Palat. 4: tab. 49, figs 6-7 Agaricus sublateritius var. schaefferi Berk. & Broome, Ann. Mag. nat. Hist., Ser. 5 3: 206 Agaricus sublateritius var. squamosus Cooke, Illustrations of British Fungi (Hymenomycetes) (London) 4: pl. 573 Cortinarius schaefferi (Berk. & Broome) Rob. Henry, Bull. trimest. Soc. mycol. Fr. 97: 214 Deconica squamosa Cooke, Illustrations of British Fungi (Hymenomycetes) (London) 4: pl. 558 Dryophila sublateritia (Schaeff.) Quél., Fl. mycol. France (Paris): 1-492 Geophila sublateritia (Schaeff.) Quél., Enchir. fung. (Paris): 113 Hypholoma lateritium (Schaeff.) P. Kumm., Führ. Pilzk. (Zwickau): 72 var. lateritium Hypholoma lateritium var. pomposum (Bolton) P. Roux & Guy Garcia, in Roux, Mille et Un Champignons: 13 Hypholoma sublateritium (Schaeff.) Quél., Mém. Soc. Émul. Montbéliard, Sér. 2 5: 113 Hypholoma sublateritium f. pomposum (Bolton) Massee, Brit. Fung.-Fl. 1: 381 Hypholoma sublateritium f. vulgaris Massee, Brit. Fung.-Fl. 1: 381 Hypholoma sublateritium var. pomposum (Bolton) Rea, Brit. basidiomyc. (Cambridge): 261 Hypholoma sublateritium var. schaefferi (Berk. & Broome) Sacc., Syll. fung. (Abellini) 5: 1028 Hypholoma sublateritium var. squamosum (Cooke) Sacc., Syll. fung. (Abellini) 5: 1028 Naematoloma sublateritium (Schaeff.) P. Karst., Bidr. Känn. Finl. Nat. Folk 32: 495 Pratella lateritia (Schaeff.) Gray, Nat. Arr. Brit. Pl. (London) 1: 627",
+  "lookalikes": [],
+  "observable_traits": {
+    "habitat": {
+      "substrate": [
+        "dead_wood"
+      ]
+    },
+    "cap": {
+      "shape": [
+        "convex"
+      ],
+      "color_hex": [],
+      "size_range_cm": [
+        0,
+        0
+      ]
+    },
+    "hymenium": {
+      "type": "gills"
+    },
+    "stalk": {
+      "present": true,
+      "ring": false,
+      "volva": false
+    },
+    "flesh": {
+      "color_hex": [],
+      "color_change": "none"
+    },
+    "spore_print": {
+      "color_hex": []
+    },
+    "smell": "none",
+    "bruising": {
+      "bruises": false
+    }
+  },
+  "safety_warnings": []
+}

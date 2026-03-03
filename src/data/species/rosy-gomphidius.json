@@ -1,0 +1,58 @@
+{
+  "id": "rosy_gomphidius",
+  "common_name": "Rosy Gomphidius",
+  "scientific_name": "Gomphidius subroseus",
+  "key_features": [
+    "The cap is pinkish tan and up to 3-7 cm wide.",
+    "The stem is 3–7 cm long and about 1–2 cm wide.",
+    "The veil may leave a ring.",
+    "The gills are deeply decurrent and the spore print is dark gray to black."
+  ],
+  "other_features": [],
+  "where": "It is found in Europe and North America. It appears from July to September in the Mountain states and September–November on the West Coast.\n\nIt was once thought to be mycorrhizal with Pinus sylvestris. However, Olson et al. (2002) found it to be more likely to be parasitic on Suillus bovinus, which is apparently mycorrhizal with P. sylvestris.",
+  "edibility": "caution",
+  "season": "Unknown",
+  "region": [
+    "northern_california",
+    "pacific_northwest"
+  ],
+  "notes": "The cap is pinkish tan and up to 3-7 cm wide. The stem is 3–7 cm long and about 1–2 cm wide. The veil may leave a ring. The gills are deeply decurrent and the spore print is dark gray to black.",
+  "lookalikes": [],
+  "observable_traits": {
+    "habitat": {
+      "substrate": [
+        "soil"
+      ]
+    },
+    "cap": {
+      "shape": [
+        "convex"
+      ],
+      "color_hex": [],
+      "size_range_cm": [
+        0,
+        0
+      ]
+    },
+    "hymenium": {
+      "type": "gills"
+    },
+    "stalk": {
+      "present": true,
+      "ring": false,
+      "volva": false
+    },
+    "flesh": {
+      "color_hex": [],
+      "color_change": "none"
+    },
+    "spore_print": {
+      "color_hex": []
+    },
+    "smell": "none",
+    "bruising": {
+      "bruises": false
+    }
+  },
+  "safety_warnings": []
+}

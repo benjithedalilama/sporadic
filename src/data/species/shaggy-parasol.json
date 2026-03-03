@@ -1,0 +1,59 @@
+{
+  "id": "shaggy_parasol",
+  "common_name": "Shaggy Parasol",
+  "scientific_name": "Chlorophyllum brunneum",
+  "key_features": [
+    "The shaggy parasol is a large and conspicuous agaric, with thick brown scales and protuberances on its fleshy white cap.",
+    "The gills and spore print are both white in colour.",
+    "Its stipe is slender, but bulbous at the base, is coloured uniformly and bears no patterns.",
+    "It is fleshy, and a reddish, or maroon discoloration occurs and a pungent odour is evolved when it is cut.",
+    "The egg-shaped caps become wider and flatter as they mature."
+  ],
+  "other_features": [],
+  "where": "Unknown",
+  "edibility": "caution",
+  "season": "Unknown",
+  "region": [
+    "northern_california"
+  ],
+  "notes": "The shaggy parasol is a large and conspicuous agaric, with thick brown scales and protuberances on its fleshy white cap. The gills and spore print are both white in colour. Its stipe is slender, but bulbous at the base, is coloured uniformly and bears no patterns. It is fleshy, and a reddish, or maroon discoloration occurs and a pungent odour is evolved when it is cut. The egg-shaped caps become wider and flatter as they mature.\n\nIn all three species, the cap reaches about 6 to 20 cm in width and the stipe grows to 5 to 20 cm tall with a diameter up to 2 to 3 cm.",
+  "lookalikes": [],
+  "observable_traits": {
+    "habitat": {
+      "substrate": [
+        "soil"
+      ]
+    },
+    "cap": {
+      "shape": [
+        "convex"
+      ],
+      "color_hex": [],
+      "size_range_cm": [
+        0,
+        0
+      ]
+    },
+    "hymenium": {
+      "type": "gills",
+      "gill_attachment": "free"
+    },
+    "stalk": {
+      "present": true,
+      "ring": true,
+      "volva": false
+    },
+    "flesh": {
+      "color_hex": [],
+      "color_change": "none"
+    },
+    "spore_print": {
+      "color_hex": []
+    },
+    "smell": "none",
+    "bruising": {
+      "bruises": false
+    }
+  },
+  "safety_warnings": []
+}

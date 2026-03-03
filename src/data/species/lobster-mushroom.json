@@ -1,0 +1,61 @@
+{
+  "id": "lobster_mushroom",
+  "common_name": "Lobster Mushroom",
+  "scientific_name": "Hypomyces lactifluorum",
+  "key_features": [
+    "Granular, rough surface.",
+    "1-3 inches tall, 1-1.5 inches wide.",
+    "Vibrant red to pale yellow."
+  ],
+  "other_features": [
+    "Granular, rough surface.",
+    "1-3 inches tall, 1-1.5 inches wide.",
+    "Vibrant red to pale yellow."
+  ],
+  "where": "Hypomyces lactifluorum is found in wooded areas, often near Russula brevipes or Lactarius growing in conifer forests, in particular under ponderosa pine in the American Southwest and the Pacific Northwest. Its range in the woods has been described as \"solitary, scattered or gregarious\" depending on location.",
+  "edibility": "edible",
+  "season": "Unknown",
+  "region": [
+    "northern_california",
+    "pacific_northwest"
+  ],
+  "notes": "Common Name: Lobster Mushroom",
+  "lookalikes": [],
+  "observable_traits": {
+    "habitat": {
+      "substrate": [
+        "soil"
+      ]
+    },
+    "cap": {
+      "shape": [
+        "convex"
+      ],
+      "color_hex": [],
+      "size_range_cm": [
+        0,
+        0
+      ]
+    },
+    "hymenium": {
+      "type": "none"
+    },
+    "stalk": {
+      "present": true,
+      "ring": false,
+      "volva": false
+    },
+    "flesh": {
+      "color_hex": [],
+      "color_change": "none"
+    },
+    "spore_print": {
+      "color_hex": []
+    },
+    "smell": "none",
+    "bruising": {
+      "bruises": false
+    }
+  },
+  "safety_warnings": []
+}

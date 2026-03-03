@@ -1,0 +1,58 @@
+{
+  "id": "chaga",
+  "common_name": "Chaga",
+  "scientific_name": "Inonotus obliquus",
+  "key_features": [
+    "Inonotus obliquus causes a white heart rot to develop in the host tree.",
+    "The chaga spores enter the tree through wounds, particularly poorly healed branch stubs.",
+    "The white rot decay will spread throughout the heartwood of the host.",
+    "During the infection cycle, penetration of the sapwood occurs only around the sterile exterior mycelium mass.",
+    "The chaga fungus will continue to cause decay within the living tree for 10–80+ years."
+  ],
+  "other_features": [],
+  "where": "Inonotus obliquus is found most commonly in the Circumboreal Region of the Northern Hemisphere, where it is distributed in birch forests.\n\nGenerally found growing on birch (Betula spp.) trees, it has also been found on alder (Alnus spp.), beech (Fagus spp.) and poplar (Populus spp.).",
+  "edibility": "caution",
+  "season": "Unknown",
+  "region": [
+    "pacific_northwest"
+  ],
+  "notes": "Inonotus obliquus causes a white heart rot to develop in the host tree. The chaga spores enter the tree through wounds, particularly poorly healed branch stubs. The white rot decay will spread throughout the heartwood of the host. During the infection cycle, penetration of the sapwood occurs only around the sterile exterior mycelium mass. The chaga fungus will continue to cause decay within the living tree for 10–80+ years. While the tree is alive, only sterile mycelial masses are produced (the black exterior conk). The sexual stage begins after the tree, or some portion of the tree, is killed by the infection. I. obliquus will begin to produce fertile fruiting bodies underneath the bark. These bodies begin as a whitish mass that turn to brown with time. Since the sexual stage occurs almost entirely under the bark, the fruiting body is rarely seen. These fruiting bodies produce basidiospores which will spread the infection to other vulnerable trees.\n\nThe mycelial canker is about 10-25 cm wide, while the underlying crust can be 5-50 cm long.",
+  "lookalikes": [],
+  "observable_traits": {
+    "habitat": {
+      "substrate": [
+        "living_wood"
+      ]
+    },
+    "cap": {
+      "shape": [
+        "convex"
+      ],
+      "color_hex": [],
+      "size_range_cm": [
+        0,
+        0
+      ]
+    },
+    "hymenium": {
+      "type": "pores"
+    },
+    "stalk": {
+      "present": true,
+      "ring": false,
+      "volva": false
+    },
+    "flesh": {
+      "color_hex": [],
+      "color_change": "none"
+    },
+    "spore_print": {
+      "color_hex": []
+    },
+    "smell": "none",
+    "bruising": {
+      "bruises": false
+    }
+  },
+  "safety_warnings": []
+}

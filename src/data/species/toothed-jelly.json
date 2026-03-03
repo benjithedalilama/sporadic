@@ -1,0 +1,57 @@
+{
+  "id": "toothed_jelly",
+  "common_name": "Toothed Jelly",
+  "scientific_name": "Pseudohydnum gelatinosum",
+  "key_features": [
+    "The gelatinous fruit bodies are whitish to light grayish or tan, 2-7 cm wide and tall, with teeth up to 3 mm long.",
+    "The spore print is white.",
+    "It has little to no flavour."
+  ],
+  "other_features": [],
+  "where": "The species was thought to be cosmopolitan, but recent DNA evidence suggests that it is confined to Europe and northern Asia, with superficially similar (but distinct) taxa elsewhere. P. gelatinosum grows on dead conifer wood.\n\nThe North American species can be found near both coasts, between November– February on the west and July–September in other places. Western specimens usually have a distinct vertical stalk compared to those in the east.",
+  "edibility": "caution",
+  "season": "Unknown",
+  "region": [
+    "northern_california",
+    "pacific_northwest"
+  ],
+  "notes": "The gelatinous fruit bodies are whitish to light grayish or tan, 2-7 cm wide and tall, with teeth up to 3 mm long. The spore print is white. It has little to no flavour.",
+  "lookalikes": [],
+  "observable_traits": {
+    "habitat": {
+      "substrate": [
+        "dead_wood"
+      ]
+    },
+    "cap": {
+      "shape": [
+        "convex"
+      ],
+      "color_hex": [],
+      "size_range_cm": [
+        0,
+        0
+      ]
+    },
+    "hymenium": {
+      "type": "teeth"
+    },
+    "stalk": {
+      "present": true,
+      "ring": false,
+      "volva": false
+    },
+    "flesh": {
+      "color_hex": [],
+      "color_change": "none"
+    },
+    "spore_print": {
+      "color_hex": []
+    },
+    "smell": "none",
+    "bruising": {
+      "bruises": false
+    }
+  },
+  "safety_warnings": []
+}

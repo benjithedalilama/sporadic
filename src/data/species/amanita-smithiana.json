@@ -1,0 +1,73 @@
+{
+  "id": "amanita_smithiana",
+  "common_name": "Smith's Amanita",
+  "scientific_name": "Amanita smithiana",
+  "key_features": [
+    "Amanita silvicola has a smaller stature and the stem base is more rounded/less rooting on the bottom.",
+    "Tricholoma murrilianum is denser with harder flesh, has a different odor, and dark scales on the stem and cap,"
+  ],
+  "other_features": [
+    "White, tall, mushroom whose cap has cottony, white warts that become tan colored when dried out;",
+    "ragged scaly stem with spindle-shaped base, often rooting;",
+    "poorly developed annulus;",
+    "volva with concentric zones;"
+  ],
+  "where": "conifer woods",
+  "edibility": "toxic",
+  "season": "Pacific Northwest, with rare reports further south.",
+  "region": [
+    "pacific_northwest"
+  ],
+  "notes": "The cap has a diameter of 5 – and is white and scaled with remnants of the universal veil. The stipe is 6 – long by 1 – thick, white and similarly scaled, with a ring. The spores are ellipsoid to elongated, amyloid, and measure 11–12.5 by 7–8 μm.",
+  "lookalikes": [
+    {
+      "species_id": "amanita_silvicola",
+      "common_name": "",
+      "danger_level": "safe",
+      "distinguishing_features": []
+    }
+  ],
+  "observable_traits": {
+    "habitat": {
+      "substrate": [
+        "soil"
+      ]
+    },
+    "cap": {
+      "shape": [
+        "convex"
+      ],
+      "color_hex": [],
+      "size_range_cm": [
+        0,
+        0
+      ]
+    },
+    "hymenium": {
+      "type": "gills",
+      "gill_attachment": "free"
+    },
+    "stalk": {
+      "present": true,
+      "ring": true,
+      "volva": true
+    },
+    "flesh": {
+      "color_hex": [],
+      "color_change": "none"
+    },
+    "spore_print": {
+      "color_hex": []
+    },
+    "smell": "none",
+    "bruising": {
+      "bruises": false
+    }
+  },
+  "safety_warnings": [
+    "TOXIC: Causes acute kidney failure requiring hospitalization",
+    "Can be confused with Matsutake and other white Amanita species",
+    "Symptoms include severe gastrointestinal distress followed by kidney damage",
+    "Found in Pacific Northwest conifer forests — same habitat as Matsutake"
+  ]
+}

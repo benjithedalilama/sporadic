@@ -1,0 +1,55 @@
+{
+  "id": "crested_coral",
+  "common_name": "Crested Coral",
+  "scientific_name": "Clavulina cristata",
+  "key_features": [
+    "The fruit bodies have no distinctive odor, and a mild taste."
+  ],
+  "other_features": [],
+  "where": "Clavulina cristata is found growing solitary or in clusters on the ground (sometimes on rotten wood) in both coniferous and hardwood forests in temperate areas of the Americas (October–March on the west coast of North America and July–October further inland) and Europe (June–November). It is a common mushroom, and typically fruits from late summer to winter.",
+  "edibility": "caution",
+  "season": "Unknown",
+  "region": [
+    "northern_california",
+    "pacific_northwest"
+  ],
+  "notes": "The fruit bodies, which are generally white- to cream-colored, can be up to 8 cm tall, and 2.5 – broad. The coral \"arms\" are sparingly branched (3–4 times), 2–4 mm wide, smooth, and sometimes wrinkled longitudinally. The tips are cristate, having small pointed projections, and will often darken with age or in dry weather. The stems vary in form and can be 5-40 mm long and 5–20 mm wide. The fruit bodies have no distinctive odor, and a mild taste.\n\nThe fruit bodies may have a darker color either due to natural variation (whereby the appearance of this species may approach and be confused with C. cinerea) or because of infection by a microscopic fungus, Helminthosphaeria clavariarum.",
+  "lookalikes": [],
+  "observable_traits": {
+    "habitat": {
+      "substrate": [
+        "dead_wood"
+      ]
+    },
+    "cap": {
+      "shape": [
+        "convex"
+      ],
+      "color_hex": [],
+      "size_range_cm": [
+        0,
+        0
+      ]
+    },
+    "hymenium": {
+      "type": "none"
+    },
+    "stalk": {
+      "present": true,
+      "ring": false,
+      "volva": false
+    },
+    "flesh": {
+      "color_hex": [],
+      "color_change": "none"
+    },
+    "spore_print": {
+      "color_hex": []
+    },
+    "smell": "none",
+    "bruising": {
+      "bruises": false
+    }
+  },
+  "safety_warnings": []
+}

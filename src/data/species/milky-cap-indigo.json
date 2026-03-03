@@ -1,0 +1,59 @@
+{
+  "id": "milky_cap_indigo",
+  "common_name": "Indigo Milk Cap",
+  "scientific_name": "Lactarius indigo",
+  "key_features": [
+    "Like many other mushrooms, L.",
+    "indigo develops from a nodule that forms within the underground mycelium, a mass of threadlike fungal cells called hyphae that make up the bulk of the organism.",
+    "Under appropriate environmental conditions of temperature, humidity, and nutrient availability, the visible reproductive structures (fruit bodies) are formed.",
+    "The cap of the fruit body, measuring between 4–15 cm in diameter, is initially convex and later develops a central depression;",
+    "in age it becomes even more deeply depressed, becoming somewhat funnel-shaped as the edge of the cap lifts upward."
+  ],
+  "other_features": [],
+  "where": "Unknown",
+  "edibility": "edible",
+  "season": "Unknown",
+  "region": [
+    "northern_california"
+  ],
+  "notes": "Like many other mushrooms, L. indigo develops from a nodule that forms within the underground mycelium, a mass of threadlike fungal cells called hyphae that make up the bulk of the organism. Under appropriate environmental conditions of temperature, humidity, and nutrient availability, the visible reproductive structures (fruit bodies) are formed. The cap of the fruit body, measuring between 4–15 cm in diameter, is initially convex and later develops a central depression; in age it becomes even more deeply depressed, becoming somewhat funnel-shaped as the edge of the cap lifts upward. The margin of the cap is rolled inwards when young, but unrolls and elevates as it matures. The cap surface is indigo blue when fresh, but fades to a paler grayish- or silvery-blue, sometimes with greenish splotches. It is often zonate: marked with concentric lines that form alternating pale and darker zones, and the cap may have dark blue spots, especially towards the edge. Young caps are sticky to the touch.\n\nThe flesh is pallid to bluish in color, slowly turning greenish after being exposed to air; its taste is mild to slightly acrid. The flesh of the entire mushroom is brittle, and the stem, if bent sufficiently, will snap open cleanly. The latex exuded from injured tissue is indigo blue, and stains the wounded tissue greenish; like the flesh, the latex has a mild taste. Lactarius indigo is noted for not producing as much latex as other Lactarius species, and older specimens in particular may be too dried out to produce any latex.\n\nThe gills of the mushroom range from adnate (squarely attached to the stem) to slightly decurrent (running down the length of the stem), and crowded close together. Their color is an indigo blue, becoming paler with age or staining green with damage. The stem is 2–8 cm tall by 1–2.5 cm thick, and the same diameter throughout or sometimes narrowed at base. Its color is indigo blue to silvery- or grayish blue. The interior of the stem is solid and firm initially, but develops a hollow with age. Like the cap, it is initially sticky or slimy to the touch when young, but soon dries out. Its attachment to the cap is usually in a central position, although it may also be off-center. Fruit bodies of L. indigo have no distinguishable odor.\n\nL. indigo var. diminutivus (the \"smaller indigo milk cap\") is a smaller variant of the mushroom, with a cap diameter between 3–7 cm, and a stem 1.5–4 cm long and 0.3–1 cm thick. It is often seen in Virginia. Hesler and Smith, who first described the variant based on specimens found in Brazoria County, Texas, described its typical habitat as \"along [the] sides of a muddy ditch under grasses and weeds, [with] loblolly pine nearby\".",
+  "lookalikes": [],
+  "observable_traits": {
+    "habitat": {
+      "substrate": [
+        "soil"
+      ]
+    },
+    "cap": {
+      "shape": [
+        "convex"
+      ],
+      "color_hex": [],
+      "size_range_cm": [
+        0,
+        0
+      ]
+    },
+    "hymenium": {
+      "type": "gills",
+      "gill_attachment": "attached"
+    },
+    "stalk": {
+      "present": true,
+      "ring": false,
+      "volva": false
+    },
+    "flesh": {
+      "color_hex": [],
+      "color_change": "none"
+    },
+    "spore_print": {
+      "color_hex": []
+    },
+    "smell": "none",
+    "bruising": {
+      "bruises": false
+    }
+  },
+  "safety_warnings": []
+}

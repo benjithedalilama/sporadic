@@ -1,0 +1,55 @@
+{
+  "id": "short_stalked_russula",
+  "common_name": "Short-stalked Russula",
+  "scientific_name": "Russula brevipes",
+  "key_features": [
+    "The cap cuticle is arranged in the form of a cutis (characterized by hyphae that run parallel to the cap surface) comprising interwoven hyphae with rounded tips."
+  ],
+  "other_features": [],
+  "where": "It is a common ectomycorrhizal fungus associated with several hosts across temperate forest ecosystems. Typical hosts include trees in the genera Abies, Picea, Pseudotsuga, and Tsuga. The fungus has been reported in Pakistan's Himalayan moist temperate forests associated with Pinus wallichiana. Fruit bodies grow singly or in groups; fruiting season occurs from summer to autumn. It appears from July to October in eastern North America, and from October to January in western North America (most abundantly in late autumn). The mushrooms are usually found as \"shrumps\"—low, partially emerged mounds on the forest floor, and have often been partially consumed by mammals such as rodents or deer.\n\nStudies have demonstrated that geographically separated R. brevipes populations (globally and continentally) develop significant genetic differentiation, suggesting that gene flow between these populations is small. In contrast, there was little genetic differentiation observed between populations sampled from a smaller area (less than about 1000 m). R. brevipes is one of several Russula species that associates with the myco-heterotrophic orchid Limodorum abortivum.",
+  "edibility": "caution",
+  "season": "Unknown",
+  "region": [
+    "northern_california",
+    "pacific_northwest"
+  ],
+  "notes": "Fully grown, the cap can range from 7 to 30 cm in diameter, whitish to dull-yellow, and is funnel-shaped with a central depression. The gills are narrow and thin, decurrent in attachment, nearly white when young but becoming pale yellow to buff with age, and sometimes forked near the stipe. The stipe is 3–8 cm long and 2.5–4 cm thick. It is initially white but develops yellowish-brownish discolorations with age. The mushroom sometimes develops a pale green band at the top of the stipe. The spore print is white to light cream.\n\nThe spores of R. brevipes are egg-shaped to more or less spherical, and measure 7.5–10 by 6.5–8.5 μm; they have a partially reticulate (network-like) surface dotted with warts measuring up to 1 μm high. The cap cuticle is arranged in the form of a cutis (characterized by hyphae that run parallel to the cap surface) comprising interwoven hyphae with rounded tips. There are no cystidia on the cap (pileocystidia).\n\nThe variant R. brevipes var. acrior Shaffer has a subtle green shading at the stipe apex and on the gills. R. brevipes var. megaspora has spores measuring 9–14 by 8–12 μm.",
+  "lookalikes": [],
+  "observable_traits": {
+    "habitat": {
+      "substrate": [
+        "leaf_litter"
+      ]
+    },
+    "cap": {
+      "shape": [
+        "convex"
+      ],
+      "color_hex": [],
+      "size_range_cm": [
+        0,
+        0
+      ]
+    },
+    "hymenium": {
+      "type": "gills"
+    },
+    "stalk": {
+      "present": true,
+      "ring": false,
+      "volva": false
+    },
+    "flesh": {
+      "color_hex": [],
+      "color_change": "none"
+    },
+    "spore_print": {
+      "color_hex": []
+    },
+    "smell": "none",
+    "bruising": {
+      "bruises": false
+    }
+  },
+  "safety_warnings": []
+}

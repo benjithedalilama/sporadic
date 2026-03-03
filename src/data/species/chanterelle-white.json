@@ -1,0 +1,67 @@
+{
+  "id": "chanterelle_white",
+  "common_name": "White Chanterelle",
+  "scientific_name": "Cantharellus subalbidus",
+  "key_features": [
+    "Cantharellus subalbidus can be distinguished in dried herbarium material by its pale cap surface and thick cap and stem context, but virtually no separating characters exist to reliably separate C."
+  ],
+  "other_features": [
+    "\"Mushrooms up to 14 cm across, relatively compact, cream to ivory colored overall;",
+    "cap generally darkening to a pale buff color when old or water soaked, entire mushroom becoming dark orange or rust color when very dry;",
+    "hymenium of generally well-separated and long ridges, extending from the cap well down the solid stem;",
+    "flesh firm, dense, cream colored, and slowly staining dull yellow when handled;"
+  ],
+  "where": "Under conifers, common under Douglas Fir \"apparently mycorrhizal with Douglas-fir and hemlocks ... endemic to coastal and montane forests\"",
+  "edibility": "choice",
+  "season": "Pacific Northwest and northern California. \"==[==E]ndemic to coastal and montane forests of California, Oregon, Washington, and British Columbia. They commonly fruit in late summer and early fall in mature to old forests.\" \"Common and widely distributed in northwestern North American including northern Idaho.\"",
+  "region": [
+    "northern_california",
+    "pacific_northwest"
+  ],
+  "notes": "Citations in published lists or literature: ??Index of Fungi?? 1: 226",
+  "lookalikes": [
+    {
+      "species_id": "description_above",
+      "common_name": "",
+      "danger_level": "safe",
+      "distinguishing_features": []
+    }
+  ],
+  "observable_traits": {
+    "habitat": {
+      "substrate": [
+        "soil"
+      ]
+    },
+    "cap": {
+      "shape": [
+        "convex"
+      ],
+      "color_hex": [],
+      "size_range_cm": [
+        0,
+        0
+      ]
+    },
+    "hymenium": {
+      "type": "ridges"
+    },
+    "stalk": {
+      "present": true,
+      "ring": false,
+      "volva": false
+    },
+    "flesh": {
+      "color_hex": [],
+      "color_change": "none"
+    },
+    "spore_print": {
+      "color_hex": []
+    },
+    "smell": "none",
+    "bruising": {
+      "bruises": false
+    }
+  },
+  "safety_warnings": []
+}

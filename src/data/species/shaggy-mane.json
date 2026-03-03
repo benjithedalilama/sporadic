@@ -1,0 +1,60 @@
+{
+  "id": "shaggy_mane",
+  "common_name": "Shaggy Mane",
+  "scientific_name": "Coprinus comatus",
+  "key_features": [
+    "The shaggy ink cap is easily recognizable from its almost cylindrical cap which initially covers most of its stem.",
+    "The cap ranges from 4-8 cm in width and 6-20 cm in height.",
+    "It is mostly white with shaggy scales, which are more pale brown at the apex.",
+    "The free gills change rapidly from white to pink, then deliquesces (melts) into a black liquid filled with spores (hence the \"ink cap\" name).",
+    "It is deliquescent."
+  ],
+  "other_features": [],
+  "where": "It grows in groups in grasslands and meadows in North America and Europe, from June through to November in the United Kingdom. It appears to have been introduced to Australia, New Zealand and Iceland.\n\nCoprinus comatus is a nematophagous fungus capable of killing and digesting the nematode species Panagrellus redivivus and Meloidogyne arenaria.",
+  "edibility": "edible",
+  "season": "Unknown",
+  "region": [
+    "northern_california",
+    "pacific_northwest"
+  ],
+  "notes": "The shaggy ink cap is easily recognizable from its almost cylindrical cap which initially covers most of its stem. The cap ranges from 4-8 cm in width and 6-20 cm in height. It is mostly white with shaggy scales, which are more pale brown at the apex.\n\nThe free gills change rapidly from white to pink, then deliquesces (melts) into a black liquid filled with spores (hence the \"ink cap\" name). It is deliquescent. The white and fairly thick stipe measures 6–40 cm high by 1–2.5 cm in diameter and has a loose ring near the bottom. Microscopically, the mushroom lacks pleurocystidia. The spore print is black-brown and the spores measure 10–13 by 6.5–8 μm. The flesh is white and the taste mild.",
+  "lookalikes": [],
+  "observable_traits": {
+    "habitat": {
+      "substrate": [
+        "grass"
+      ]
+    },
+    "cap": {
+      "shape": [
+        "convex"
+      ],
+      "color_hex": [],
+      "size_range_cm": [
+        0,
+        0
+      ]
+    },
+    "hymenium": {
+      "type": "gills",
+      "gill_attachment": "free"
+    },
+    "stalk": {
+      "present": true,
+      "ring": false,
+      "volva": false
+    },
+    "flesh": {
+      "color_hex": [],
+      "color_change": "none"
+    },
+    "spore_print": {
+      "color_hex": []
+    },
+    "smell": "none",
+    "bruising": {
+      "bruises": false
+    }
+  },
+  "safety_warnings": []
+}

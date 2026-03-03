@@ -1,0 +1,64 @@
+{
+  "id": "amanita_muscaria_var_guessowii",
+  "common_name": "Yellow Fly Agaric",
+  "scientific_name": "Amanita muscaria var. guessowii",
+  "key_features": [
+    "The cap is 6-18 cm wide, globose then convex, flattening in age.",
+    "It is bright yellow or yellow-orange, usually more orange or reddish orange towards the center, and fading to pale yellow.",
+    "The volva is distributed over the cap as cream to pale tan warts;",
+    "it is otherwise smooth and sticky when wet.",
+    "The margin becomes slightly striate in age."
+  ],
+  "other_features": [],
+  "where": "American yellow fly agaric is found growing solitary or gregariously, it is mycorrhizal with conifers mostly but also deciduous trees as well, it is found often in the fall but sometimes in the spring, common in the northeast, from eastern Canada to North Carolina, northwest Florida, and west to Michigan.",
+  "edibility": "toxic",
+  "season": "Unknown",
+  "region": [
+    "pacific_northwest"
+  ],
+  "notes": "The cap is 6-18 cm wide, globose then convex, flattening in age. It is bright yellow or yellow-orange, usually more orange or reddish orange towards the center, and fading to pale yellow. The volva is distributed over the cap as cream to pale tan warts; it is otherwise smooth and sticky when wet. The margin becomes slightly striate in age. The mild-smelling flesh is white and it does not stain when cut or injured.",
+  "lookalikes": [],
+  "observable_traits": {
+    "habitat": {
+      "substrate": [
+        "soil"
+      ]
+    },
+    "cap": {
+      "shape": [
+        "convex"
+      ],
+      "color_hex": [],
+      "size_range_cm": [
+        0,
+        0
+      ]
+    },
+    "hymenium": {
+      "type": "gills",
+      "gill_attachment": "free"
+    },
+    "stalk": {
+      "present": true,
+      "ring": true,
+      "volva": true
+    },
+    "flesh": {
+      "color_hex": [],
+      "color_change": "none"
+    },
+    "spore_print": {
+      "color_hex": []
+    },
+    "smell": "none",
+    "bruising": {
+      "bruises": false
+    }
+  },
+  "safety_warnings": [
+    "TOXIC: Contains ibotenic acid and muscimol",
+    "Yellow to orange cap distinguishes it from the red var. muscaria",
+    "Causes nausea, vomiting, confusion, and delirium",
+    "Do not consume — poisoning requires medical attention"
+  ]
+}

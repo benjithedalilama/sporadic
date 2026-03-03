@@ -1,0 +1,57 @@
+{
+  "id": "winter_chanterelle",
+  "common_name": "Winter Chanterelle",
+  "scientific_name": "Craterellus tubaeformis",
+  "key_features": [
+    "A small brown-capped chanterelle with well developed veins, and a yellow stem"
+  ],
+  "other_features": [
+    "A small brown-capped chanterelle with well developed veins, and a yellow stem"
+  ],
+  "where": "It grows in temperate and cold parts of North America (near both coasts) and Europe, including Scandinavia, Finland, Russia, and the British Isles, as well as in the Himalayas in Asia, including Assam, in the central parts of the Indian subcontinent, and in Thailand.\n\nGrowing in large groups, it is most common in forests with a large amount of well-rotted coarse woody debris, growing on moss or rotten wood, and in North America mostly in conifer bogs. In the Pacific Northwest, it can be found from November to January.\n\nThe species is mycorrhizal (forming symbiotic associations with plants), providing an obstacle to its cultivation.\n\nThe western North American C. tubaeformis has been shown to make ectomycorrhizal relationships with western hemlock (Tsuga heterophylla) and Douglas-fir (Pseudotsuga menziesii).",
+  "edibility": "edible",
+  "season": "under conifers, often in bogs",
+  "region": [
+    "northern_california",
+    "pacific_northwest"
+  ],
+  "notes": "English common names: winter chanterelle, yellow foot",
+  "lookalikes": [],
+  "observable_traits": {
+    "habitat": {
+      "substrate": [
+        "moss"
+      ]
+    },
+    "cap": {
+      "shape": [
+        "convex"
+      ],
+      "color_hex": [],
+      "size_range_cm": [
+        0,
+        0
+      ]
+    },
+    "hymenium": {
+      "type": "ridges"
+    },
+    "stalk": {
+      "present": true,
+      "ring": false,
+      "volva": false
+    },
+    "flesh": {
+      "color_hex": [],
+      "color_change": "none"
+    },
+    "spore_print": {
+      "color_hex": []
+    },
+    "smell": "none",
+    "bruising": {
+      "bruises": false
+    }
+  },
+  "safety_warnings": []
+}

@@ -1,0 +1,56 @@
+{
+  "id": "artists_conk",
+  "common_name": "Artist's Conk",
+  "scientific_name": "Ganoderma applanatum",
+  "key_features": [
+    "These layers can be distinguished in a cross section or from observation of the concentric rings on the upper surface of the fruiting body."
+  ],
+  "other_features": [],
+  "where": "G. applanatum is a wood-decay fungus, causing a rot of heartwood in a variety of trees. It can also grow as a pathogen of live sapwood, particularly on older trees that are sufficiently wet. It is a common cause of decay and death of beech and poplar, and less often of several other tree genera, including alder, apple, elm, buckeye and horse chestnut, maple, oak, live oak, walnut, willow, western hemlock, Douglas fir, old or sick olive tree, and spruce. G. applanatum grows more often on dead trees than living ones.\n\nThere are anecdotal references of higher primates consuming this fungus for self-medication. In her book Gorillas in the Mist (1983), Dian Fossey wrote:\n\n\"Still another special food (for the gorillas) is bracket fungus (Ganoderma applanatum)... The shelflike projection is difficult to break free, so younger animals often have to wrap their arms and legs awkwardly around a trunk and content themselves by only gnawing at the delicacy. Older animals who succeed in breaking the fungus loose have been observed carrying it several hundred feet from its source, all the while guarding it possessively from more dominant individuals' attempts to take it away. Both the scarcity of the fungus and the gorillas' liking of it cause many intragroup squabbles, a number of which are settled by the silverback, who simply takes the item of contention for himself.\"\n\nThe midge Agathomyia wankowiczii lays its eggs on the fruiting body of the fungus, forming galls. Female forked fungus beetles, Bolitotherus cornutus lay their eggs on the surface of the fruiting bodies and the larvae live inside of the fruiting bodies of G. applanatum and a few other bracket fungi. Meanwhile, the fly Hirtodrosophila mycetophaga courts and mates entirely on the underside of dark fungi.",
+  "edibility": "caution",
+  "season": "Unknown",
+  "region": [
+    "northern_california",
+    "pacific_northwest"
+  ],
+  "notes": "Ganoderma applanatum is parasitic and saprophytic, and grows as a mycelium within the wood of living and dead trees. It grows in single, scattered, or compound formations. It forms fruiting bodies that are 3–30 cm wide, 5–50 cm long and 1–10 cm thick; exceptionally it may grow up to 75 cm across. It is hard as leather and woody-textured. The upper surface of the fruiting body appears brown, covered with reddish-brown. The underside is white but stains brown.\n\nThe fruiting bodies are perennial, and may persist for multiple years, increasing in size and forming new layers of pores as they grow. These layers can be distinguished in a cross section or from observation of the concentric rings on the upper surface of the fruiting body. This allows the fruiting body's age to be determined using the same method as tree rings.\n\nBrown spores are released from the pores on the underside of the fruiting body. The spores are highly concentrated, and as many as 4.65 billion spores can be dispersed from a 10 cm by 10 cm section of the conk within 24 hours. The tubes are 4–12 mm deep and terminate in pores that are round with 4–6 per millimetre. The spore print is reddish brown.",
+  "lookalikes": [],
+  "observable_traits": {
+    "habitat": {
+      "substrate": [
+        "dead_wood",
+        "living_wood"
+      ]
+    },
+    "cap": {
+      "shape": [
+        "convex"
+      ],
+      "color_hex": [],
+      "size_range_cm": [
+        0,
+        0
+      ]
+    },
+    "hymenium": {
+      "type": "pores"
+    },
+    "stalk": {
+      "present": true,
+      "ring": false,
+      "volva": false
+    },
+    "flesh": {
+      "color_hex": [],
+      "color_change": "none"
+    },
+    "spore_print": {
+      "color_hex": []
+    },
+    "smell": "none",
+    "bruising": {
+      "bruises": false
+    }
+  },
+  "safety_warnings": []
+}

@@ -1,0 +1,59 @@
+{
+  "id": "red_hot_milk_cap",
+  "common_name": "Red Hot Milk Cap",
+  "scientific_name": "Lactarius rufus",
+  "key_features": [
+    "The cap is up to 10 cm in diameter.",
+    "It is dark brick, bay, or red-brown.",
+    "At first it is convex, and often has a small central boss (umbo), but later flattens, eventually acquiring a shallow central depression.",
+    "The surface is dry and matt.",
+    "The concolorous, but paler stem often becomes hollow with age."
+  ],
+  "other_features": [],
+  "where": "Lactarius rufus appears from late spring to late autumn. It is frequent in the northern temperate zones in Europe and North America. It is most commonly found with pine trees, but can also appear with birch, conifer, or spruce. It is common in northern California, and the Pacific Northwest from late summer to early winter.",
+  "edibility": "caution",
+  "season": "Unknown",
+  "region": [
+    "northern_california",
+    "pacific_northwest"
+  ],
+  "notes": "The cap is up to 10 cm in diameter. It is dark brick, bay, or red-brown. At first it is convex, and often has a small central boss (umbo), but later flattens, eventually acquiring a shallow central depression. The surface is dry and matt. The concolorous, but paler stem  often becomes hollow with age. The gills are slightly decurrent, cream, becoming coloured as the cap later, only paler. The spore print is creamy white, with a slight salmon tinge. The flesh is white, as is the (abundant) milk, which tastes mild initially, gradually becoming very hot, and acrid after a minute or so.",
+  "lookalikes": [],
+  "observable_traits": {
+    "habitat": {
+      "substrate": [
+        "soil"
+      ]
+    },
+    "cap": {
+      "shape": [
+        "convex"
+      ],
+      "color_hex": [],
+      "size_range_cm": [
+        0,
+        0
+      ]
+    },
+    "hymenium": {
+      "type": "gills"
+    },
+    "stalk": {
+      "present": true,
+      "ring": false,
+      "volva": false
+    },
+    "flesh": {
+      "color_hex": [],
+      "color_change": "none"
+    },
+    "spore_print": {
+      "color_hex": []
+    },
+    "smell": "none",
+    "bruising": {
+      "bruises": false
+    }
+  },
+  "safety_warnings": []
+}

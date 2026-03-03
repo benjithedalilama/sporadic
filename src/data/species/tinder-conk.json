@@ -1,0 +1,64 @@
+{
+  "id": "tinder_conk",
+  "common_name": "Tinder Conk",
+  "scientific_name": "Fomes fomentarius",
+  "key_features": [
+    "Large, perennial ungulate (hoof-shaped), woody bracket on hardwood trunks, with pale, circular pores, tubes filling entire cavity, light spores."
+  ],
+  "other_features": [
+    "Large, perennial ungulate (hoof-shaped), woody bracket on hardwood trunks, with pale, circular pores, tubes filling entire cavity, light spores."
+  ],
+  "where": "On the wood of broadleaf trees often birches and beech.",
+  "edibility": "caution",
+  "season": "Boreal",
+  "region": [
+    "pacific_northwest"
+  ],
+  "notes": "Common Names: bq. +English:+ Tinder Fungus, Hoof Fungus, Tinder Conk, Tinder Polypore, Ice Man Fungus, Fungus Chirurgorum, Surgeon's Agaric, Agaricus chirurgorum, Boletus chirurgorum, Spunk, Touchwood, Tinder +German:+ Zunderschwamm +French:+ Amadouvier +Romanian:+ Iască +Hungarian:+ Bükkfatapló +Finnish:+ Taulakääpä +Norwegian:+ Knuskkjuke +Japanese:+ ツリガネタケ (Tsuriganetake) +Chinese:+ 木蹄層孔菌",
+  "lookalikes": [
+    {
+      "species_id": "phellinus_spp",
+      "common_name": "",
+      "danger_level": "safe",
+      "distinguishing_features": []
+    }
+  ],
+  "observable_traits": {
+    "habitat": {
+      "substrate": [
+        "dead_wood",
+        "living_wood"
+      ]
+    },
+    "cap": {
+      "shape": [
+        "convex"
+      ],
+      "color_hex": [],
+      "size_range_cm": [
+        0,
+        0
+      ]
+    },
+    "hymenium": {
+      "type": "pores"
+    },
+    "stalk": {
+      "present": true,
+      "ring": false,
+      "volva": false
+    },
+    "flesh": {
+      "color_hex": [],
+      "color_change": "none"
+    },
+    "spore_print": {
+      "color_hex": []
+    },
+    "smell": "none",
+    "bruising": {
+      "bruises": false
+    }
+  },
+  "safety_warnings": []
+}

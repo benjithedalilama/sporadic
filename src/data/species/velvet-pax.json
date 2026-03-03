@@ -1,0 +1,61 @@
+{
+  "id": "velvet_pax",
+  "common_name": "Velvet Pax",
+  "scientific_name": "Tapinella atrotomentosa",
+  "key_features": [
+    "The fruit body is squat mushroom with a cap up to 20 cm wide, sepia- or walnut brown in colour with a rolled rim and depressed centre.",
+    "The gills are cream-yellow and forked.",
+    "The thick stipe juts out sidewards from the mushroom;",
+    "it is up to 12 cm long and dark brown, covered with dark brown velvety fur.",
+    "The flesh is yellowish, and has been described as appetising in appearance, and is little affected by insects;"
+  ],
+  "other_features": [],
+  "where": "It is a saprobic fungus found growing on tree stumps of conifers in North America, Europe, Central America (Costa Rica), east into Asia where it has been recorded from Pakistan and China. The fruit bodies appear in summer and autumn, even in drier spells when other mushrooms are not evident.",
+  "edibility": "caution",
+  "season": "Unknown",
+  "region": [
+    "northern_california",
+    "pacific_northwest"
+  ],
+  "notes": "The fruit body is squat mushroom with a cap up to 20 cm wide, sepia- or walnut brown in colour with a rolled rim and depressed centre. The gills are cream-yellow and forked. The thick stipe juts out sidewards from the mushroom; it is up to 12 cm long and dark brown, covered with dark brown velvety fur.\n\nThe flesh is yellowish, and has been described as appetising in appearance, and is little affected by insects; the taste however is acrid. The spore print is yellowish to brownish and the spores are round to oval, measuring 5–6 μm long.",
+  "lookalikes": [],
+  "observable_traits": {
+    "habitat": {
+      "substrate": [
+        "dead_wood"
+      ]
+    },
+    "cap": {
+      "shape": [
+        "convex"
+      ],
+      "color_hex": [],
+      "size_range_cm": [
+        0,
+        0
+      ]
+    },
+    "hymenium": {
+      "type": "gills"
+    },
+    "stalk": {
+      "present": true,
+      "ring": false,
+      "volva": false
+    },
+    "flesh": {
+      "color_hex": [],
+      "color_change": "none"
+    },
+    "spore_print": {
+      "color_hex": []
+    },
+    "smell": "none",
+    "bruising": {
+      "bruises": false
+    }
+  },
+  "safety_warnings": [
+    "Linus Zeitlmayr reports that young mushrooms are edible, but warns than older ones have a foul bitter or inky flavour and are possibly poisonous."
+  ]
+}

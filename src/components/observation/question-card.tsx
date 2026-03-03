@@ -2,8 +2,9 @@ import React, { useState } from 'react';
 import { View, Text, Pressable, StyleSheet } from 'react-native';
 import Animated, {
   useAnimatedStyle,
-  withSpring,
+  withTiming,
   useSharedValue,
+  Easing,
 } from 'react-native-reanimated';
 import { colors, spacing } from '@/src/constants/theme';
 import { typography } from '@/src/constants/typography';
@@ -19,9 +20,9 @@ export interface QuestionCardProps {
   onSkip: () => void;
 }
 
-const SPRING_CONFIG = {
-  damping: 25,
-  stiffness: 400,
+const TIMING_CONFIG = {
+  duration: 200,
+  easing: Easing.out(Easing.cubic),
 };
 
 export function QuestionCard({ question, value, onChange, onSkip }: QuestionCardProps) {
@@ -30,8 +31,8 @@ export function QuestionCard({ question, value, onChange, onSkip }: QuestionCard
   const helpHeight = useSharedValue(0);
 
   const helpStyle = useAnimatedStyle(() => ({
-    maxHeight: withSpring(helpExpanded ? 200 : 0, SPRING_CONFIG),
-    opacity: withSpring(helpExpanded ? 1 : 0, SPRING_CONFIG),
+    maxHeight: withTiming(helpExpanded ? 200 : 0, TIMING_CONFIG),
+    opacity: withTiming(helpExpanded ? 1 : 0, TIMING_CONFIG),
   }));
 
   const renderInput = () => {

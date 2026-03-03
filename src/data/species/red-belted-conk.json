@@ -1,0 +1,59 @@
+{
+  "id": "red_belted_conk",
+  "common_name": "Red-belted Conk",
+  "scientific_name": "Fomitopsis mounceae",
+  "key_features": [
+    "Fomitopsis mounceae is typically fan-like in shape, with distinct bands usually brown or red in colour.",
+    "It can have a resinous, sticky coating.",
+    "As the conks age, they often become bumpy or warty.",
+    "The cap is 8-25 cm wide and 5-12 cm thick at the base.",
+    "The underside of the conk is typically white or yellow in colour, with 3–6 round pores per millimetre."
+  ],
+  "other_features": [],
+  "where": "The perennial woody conk causes cubical brown rot typical of Fomitopsis. It favours aspen or conifer trees. It is a detritivore, and does not typically grow on live trees. It typically grows at lower elevations than F. schrenkii.\n\nIt is distributed across Canada and the northern United States, as far south as northern California.",
+  "edibility": "caution",
+  "season": "Unknown",
+  "region": [
+    "northern_california",
+    "pacific_northwest"
+  ],
+  "notes": "Fomitopsis mounceae is typically fan-like in shape, with distinct bands usually brown or red in colour. It can have a resinous, sticky coating. As the conks age, they often become bumpy or warty. The cap is 8-25 cm wide and 5-12 cm thick at the base.\n\nThe underside of the conk is typically white or yellow in colour, with 3–6 round pores per millimetre. If broken open, the inside is yellowish, or sometimes woody and brown, with no distinct bands. It stains brown in KOH.\n\nThe spore print is whitish to cream.",
+  "lookalikes": [],
+  "observable_traits": {
+    "habitat": {
+      "substrate": [
+        "dead_wood"
+      ]
+    },
+    "cap": {
+      "shape": [
+        "convex"
+      ],
+      "color_hex": [],
+      "size_range_cm": [
+        0,
+        0
+      ]
+    },
+    "hymenium": {
+      "type": "pores"
+    },
+    "stalk": {
+      "present": true,
+      "ring": false,
+      "volva": false
+    },
+    "flesh": {
+      "color_hex": [],
+      "color_change": "none"
+    },
+    "spore_print": {
+      "color_hex": []
+    },
+    "smell": "none",
+    "bruising": {
+      "bruises": false
+    }
+  },
+  "safety_warnings": []
+}

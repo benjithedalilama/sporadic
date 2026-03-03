@@ -1,0 +1,63 @@
+{
+  "id": "shaggy_scalycap",
+  "common_name": "Shaggy Scalycap",
+  "scientific_name": "Pholiota squarrosa",
+  "key_features": [
+    "It has a dry cap cuticle and at times greenish tints to the gills and a more ragged appearance than P.",
+    "squarrosoides."
+  ],
+  "other_features": [],
+  "where": "On conifer wood and aspens and birches.",
+  "edibility": "caution",
+  "season": "Widely distributed.",
+  "region": [
+    "northern_california",
+    "pacific_northwest"
+  ],
+  "notes": "Current Name: Pholiota squarrosa (Vahl) P. Kumm., Führ. Pilzk. (Zwickau): 22, 83 Synonymy: Agaricus floccosus Schaeff., Fung. Bavar. Palat. 1: tab. 61 Agaricus squarrosus Vahl, in Oeder, Fl. Danic. 3: tab. 491 Agaricus squarrosus Bull., Herb. Fr. 3: tab. 266 Agaricus squarrosus var. verruculosus (Lasch) Fr., Epicr. syst. mycol. (Upsaliae): 166 [1836-1838] Agaricus verruculosus Lasch, Linnaea 4: 353 Dryophila squarrosa (Vahl) Quél., Enchir. fung. (Paris): 68 Fungus squarrosus (Vahl) Kuntze, Revis. gen. pl. (Leipzig) 3: 479 Hypodendrum floccosum (Schaeff.) Overh., N. Amer. Fl. (New York) 10: 280 Lepiota squarrosa (Vahl) Gray, Nat. Arr. Brit. Pl. (London) 1: 602 Lepiota squarrosa (Vahl) Gray, Nat. Arr. Brit. Pl. (London) 1: 602 var. squarrosa Pholiota squarrosa var. verruculosa (Lasch) Sacc., Syll. fung. (Abellini) 5: 749 Stropharia squarrosa (Vahl) Morgan, J. Mycol. 14: 73 (1908",
+  "lookalikes": [
+    {
+      "species_id": "pholiota_squarrosoides",
+      "common_name": "",
+      "danger_level": "safe",
+      "distinguishing_features": []
+    }
+  ],
+  "observable_traits": {
+    "habitat": {
+      "substrate": [
+        "dead_wood"
+      ]
+    },
+    "cap": {
+      "shape": [
+        "convex"
+      ],
+      "color_hex": [],
+      "size_range_cm": [
+        0,
+        0
+      ]
+    },
+    "hymenium": {
+      "type": "gills"
+    },
+    "stalk": {
+      "present": true,
+      "ring": false,
+      "volva": false
+    },
+    "flesh": {
+      "color_hex": [],
+      "color_change": "none"
+    },
+    "spore_print": {
+      "color_hex": []
+    },
+    "smell": "none",
+    "bruising": {
+      "bruises": false
+    }
+  },
+  "safety_warnings": []
+}

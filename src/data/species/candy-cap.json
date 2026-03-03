@@ -1,0 +1,60 @@
+{
+  "id": "candy_cap",
+  "common_name": "Candy Cap",
+  "scientific_name": "Lactarius rubidus",
+  "key_features": [
+    "Candy caps are small to medium-size mushrooms, with a pileus ranging from 2–7 cm in diameter, and colored orange-brown to reddish-brown.",
+    "The pileus shape ranges from broadly convex in young specimens to plane to slightly depressed in older ones;",
+    "lamellae are attached to subdecurrent.",
+    "The stipe is 3-6 cm long.",
+    "The entire fruiting body can be either firm or fragile and brittle."
+  ],
+  "other_features": [],
+  "where": "Near the West Coast of North America, candy caps can be found from December through March.\n\nLike other species of Lactarius, candy caps are generally thought to be ectotrophic, with L. camphoratus having been identified in ectomycorrhizal root tips. However, unusually for a mycorrhizal species, L. rubidus is also commonly observed growing directly on decaying conifer wood. All candy cap species seem to be associated with a range of tree species.",
+  "edibility": "edible",
+  "season": "Unknown",
+  "region": [
+    "northern_california",
+    "redwood_coast"
+  ],
+  "notes": "Candy caps are small to medium-size mushrooms, with a pileus ranging from 2–7 cm in diameter, and colored orange-brown to reddish-brown. The pileus shape ranges from broadly convex in young specimens to plane to slightly depressed in older ones; lamellae are attached to subdecurrent. The stipe is 3-6 cm long.\n\nThe entire fruiting body can be either firm or fragile and brittle. Like all members of Lactarius, the fruiting body exudes a latex when broken, which in these species is whitish and watery in appearance, and is often compared to whey or nonfat milk. The latex may have little flavor or may be slightly sweet, but should never taste bitter or acrid. These species are particularly distinguishable by their scent, which has been variously compared to maple syrup, camphor, curry, fenugreek, burnt sugar, Malt-O-Meal, or Maggi-Würze. This scent may be quite faint in fresh specimens, but typically becomes quite strong when the fruiting body is dried.\n\nMicroscopically, they share features typical of Lactarius, including round to slightly ovular spores with distinct amyloid ornamentation and sphaerocysts that are abundant in the pileus and stipe trama, but infrequent in the lamellar trama.",
+  "lookalikes": [],
+  "observable_traits": {
+    "habitat": {
+      "substrate": [
+        "dead_wood"
+      ]
+    },
+    "cap": {
+      "shape": [
+        "convex"
+      ],
+      "color_hex": [],
+      "size_range_cm": [
+        0,
+        0
+      ]
+    },
+    "hymenium": {
+      "type": "gills",
+      "gill_attachment": "attached"
+    },
+    "stalk": {
+      "present": true,
+      "ring": false,
+      "volva": false
+    },
+    "flesh": {
+      "color_hex": [],
+      "color_change": "none"
+    },
+    "spore_print": {
+      "color_hex": []
+    },
+    "smell": "maple",
+    "bruising": {
+      "bruises": false
+    }
+  },
+  "safety_warnings": []
+}

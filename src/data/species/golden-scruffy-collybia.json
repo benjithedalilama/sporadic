@@ -1,0 +1,54 @@
+{
+  "id": "golden_scruffy_collybia",
+  "common_name": "Golden Scruffy Collybia",
+  "scientific_name": "Cyptotrama asprata",
+  "key_features": [
+    "The flesh of this mushroom is white or pale yellow, with no distinctive taste or odor."
+  ],
+  "other_features": [],
+  "where": "Cyptotrama asprata is a saprobic fungus, and grows on the decaying wood of deciduous and coniferous trees. Host species include white fir (Abies concolor), sugar maple (Acer saccharum) and other maple (Acer) species, grey alder (Alnus oblongifolia), beech (Fagus) species, spruce (Picea) species, ponderosa pine (Pinus ponderosa) and other pine (Pinus) species, poplar (Populus) and oak (Quercus) species. In temperate North America, specimens are typically collected between July through September.\n\nThe species has a pantropical distribution, and is widely distributed in tropical regions of the world. It has been collected from Australia, southeastern Canada, China, Costa Rica, India, Hawaii, New Zealand, Japan, and the Russian Far East. It is absent from Europe and northwestern North America.",
+  "edibility": "caution",
+  "season": "Unknown",
+  "region": [
+    "northern_california"
+  ],
+  "notes": "The cap is 0.6 to 2.7 cm in diameter, convex to cushion-shaped. The cap surface is dry, and younger specimens are covered with characteristic spikes; as the spikes break up with age, they tend to look more hairy or woolly. Older specimens typically have the surface features worn off. The cap margin tends to be rolled inwards when young, gradually becoming straight with maturity. The color of the cap is bright or pale yellow, increasing in intensity towards the center of the cap. C. asprata has a web-like ring that soon disappears. The gills, pale yellow to white in color, are distantly spaced and have an adnate (squarely attached) or short decurrent (running down the length) attachment to the stem; they feel greasy when dried and crushed. The stem is 1 to 6.7 cm long by 0.2 to 0.4 cm thick at the stem apex; the stem is slightly thicker towards the base, and may be covered with hyphae that appear woolly (flocculose) or hairy (fibrillose). The surface of the stem may also be scaly – especially towards the base – or it may be covered with very small particles (granular). The flesh of this mushroom is white or pale yellow, with no distinctive taste or odor. The spore print is white. It is considered inedible.",
+  "lookalikes": [],
+  "observable_traits": {
+    "habitat": {
+      "substrate": [
+        "dead_wood"
+      ]
+    },
+    "cap": {
+      "shape": [
+        "convex"
+      ],
+      "color_hex": [],
+      "size_range_cm": [
+        0,
+        0
+      ]
+    },
+    "hymenium": {
+      "type": "gills"
+    },
+    "stalk": {
+      "present": true,
+      "ring": false,
+      "volva": false
+    },
+    "flesh": {
+      "color_hex": [],
+      "color_change": "none"
+    },
+    "spore_print": {
+      "color_hex": []
+    },
+    "smell": "none",
+    "bruising": {
+      "bruises": false
+    }
+  },
+  "safety_warnings": []
+}

@@ -1,0 +1,65 @@
+{
+  "id": "destroying_angel",
+  "common_name": "Western Destroying Angel",
+  "scientific_name": "Amanita ocreata",
+  "key_features": [
+    "Amanita ocreata is generally stouter than the other fungi termed destroying angels.",
+    "It first appears as a white egg-shaped object covered with a universal veil.",
+    "As it grows, the mushroom breaks free, though there may rarely be ragged patches of veil left at the cap edges.",
+    "The cap is initially hemispherical, before becoming more convex and flattening, sometimes irregularly.",
+    "This may result in undulations in the cap, which may be between 5–15 cm in diameter."
+  ],
+  "other_features": [],
+  "where": "Appearing from January to April, A. ocreata occurs later in the year than other amanitas except A. calyptroderma. It is found in mixed woodland on the Pacific coast of North America, from Washington south through California to Baja California in Mexico. It may feasibly occur on Vancouver Island in British Columbia though this has never been confirmed. It forms ectomycorrhizal relationships and is found in association with coast live oak (Quercus agrifolia), as well as hazel (Corylus spp.). In Oregon and Washington, it may also be associated with the Garry oak (Quercus garryana).",
+  "edibility": "deadly",
+  "season": "Unknown",
+  "region": [
+    "northern_california"
+  ],
+  "notes": "Amanita ocreata Peck, Bull. Torrey bot. Club 36: 330",
+  "lookalikes": [],
+  "observable_traits": {
+    "habitat": {
+      "substrate": [
+        "soil"
+      ]
+    },
+    "cap": {
+      "shape": [
+        "convex"
+      ],
+      "color_hex": [],
+      "size_range_cm": [
+        0,
+        0
+      ]
+    },
+    "hymenium": {
+      "type": "gills",
+      "gill_attachment": "free"
+    },
+    "stalk": {
+      "present": true,
+      "ring": true,
+      "volva": true
+    },
+    "flesh": {
+      "color_hex": [],
+      "color_change": "none"
+    },
+    "spore_print": {
+      "color_hex": []
+    },
+    "smell": "none",
+    "bruising": {
+      "bruises": false
+    }
+  },
+  "safety_warnings": [
+    "DEADLY: Contains amatoxins — even a single cap can be fatal",
+    "Symptoms may be delayed 6-12 hours, giving a false sense of safety",
+    "Causes irreversible liver and kidney failure",
+    "No antidote exists — immediate emergency medical treatment is critical",
+    "Can be confused with edible Agaricus species, Volvariella, or puffball buttons"
+  ]
+}

@@ -9,7 +9,7 @@ import Animated, {
   withSequence,
   withTiming,
   withDelay,
-  withSpring,
+  Easing,
 } from 'react-native-reanimated';
 import { PressableScale } from '@/src/components/ui/pressable-scale';
 import { EdibilityBadge } from '@/src/components/species/edibility-badge';
@@ -29,18 +29,18 @@ function TypingIndicator() {
   useEffect(() => {
     dot1.value = withRepeat(
       withSequence(
-        withTiming(-4, { duration: 250 }),
-        withTiming(0, { duration: 250 })
+        withTiming(-2, { duration: 300, easing: Easing.inOut(Easing.quad) }),
+        withTiming(0, { duration: 300, easing: Easing.inOut(Easing.quad) })
       ),
       -1,
       false
     );
     dot2.value = withRepeat(
       withDelay(
-        120,
+        150,
         withSequence(
-          withTiming(-4, { duration: 250 }),
-          withTiming(0, { duration: 250 })
+          withTiming(-2, { duration: 300, easing: Easing.inOut(Easing.quad) }),
+          withTiming(0, { duration: 300, easing: Easing.inOut(Easing.quad) })
         )
       ),
       -1,
@@ -48,10 +48,10 @@ function TypingIndicator() {
     );
     dot3.value = withRepeat(
       withDelay(
-        240,
+        300,
         withSequence(
-          withTiming(-4, { duration: 250 }),
-          withTiming(0, { duration: 250 })
+          withTiming(-2, { duration: 300, easing: Easing.inOut(Easing.quad) }),
+          withTiming(0, { duration: 300, easing: Easing.inOut(Easing.quad) })
         )
       ),
       -1,
@@ -115,7 +115,7 @@ export default function ReviewScreen() {
 
   useEffect(() => {
     if (feedback) {
-      feedbackOpacity.value = withSpring(1, { damping: 25, stiffness: 400 });
+      feedbackOpacity.value = withTiming(1, { duration: 250, easing: Easing.out(Easing.cubic) });
     }
   }, [feedback]);
 

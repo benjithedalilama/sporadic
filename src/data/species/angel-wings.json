@@ -1,0 +1,60 @@
+{
+  "id": "angel_wings",
+  "common_name": "Angel Wings",
+  "scientific_name": "Pleurocybella porrigens",
+  "key_features": [
+    "The mushroom species is distinguished by its fruit bodies, pure white when young and sometimes yellowing with age."
+  ],
+  "other_features": [],
+  "where": "The species is widespread in temperate forests of the Northern Hemisphere. In North America, it can be found from August to November. It is a white-rot wood-decay fungus on conifer wood, particularly hemlock (genus Tsuga).",
+  "edibility": "toxic",
+  "season": "Unknown",
+  "region": [
+    "northern_california",
+    "pacific_northwest"
+  ],
+  "notes": "The mushroom species is distinguished by its fruit bodies, pure white when young and sometimes yellowing with age. The cap is about 4-9 cm wide, shaped like a petal or a fan. The stipe is either very short or completely absent, and the flesh has a faint but pleasant smell. The gills are crowded, and decurrent if a stipe is present. The flesh is thin and fragile compared to the oyster mushrooms (Pleurotus ssp.). The spore print is white.",
+  "lookalikes": [],
+  "observable_traits": {
+    "habitat": {
+      "substrate": [
+        "dead_wood"
+      ]
+    },
+    "cap": {
+      "shape": [
+        "convex"
+      ],
+      "color_hex": [],
+      "size_range_cm": [
+        0,
+        0
+      ]
+    },
+    "hymenium": {
+      "type": "gills"
+    },
+    "stalk": {
+      "present": true,
+      "ring": false,
+      "volva": false
+    },
+    "flesh": {
+      "color_hex": [],
+      "color_change": "none"
+    },
+    "spore_print": {
+      "color_hex": []
+    },
+    "smell": "none",
+    "bruising": {
+      "bruises": false
+    }
+  },
+  "safety_warnings": [
+    "TOXIC: Linked to fatal encephalopathy in Japan (2004)",
+    "Risk appears highest for people with pre-existing kidney conditions",
+    "White, thin, shelf-like growth on dead conifers",
+    "Previously considered edible but now classified as toxic"
+  ]
+}

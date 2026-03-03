@@ -1,0 +1,68 @@
+{
+  "id": "delicious_milky_cap",
+  "common_name": "Saffron Milk Cap",
+  "scientific_name": "Lactarius deliciosus",
+  "key_features": [
+    "deliciosus is within the group of orange milking species the only one in which the latex doesn't turn darker, but becomes green after several hours.",
+    "It always has scrobiculae on the stipe (never does L.",
+    "deterrimus and L.",
+    "fennoscandicus!) and usually a cap with silvery shining +/- concentric zones."
+  ],
+  "other_features": [
+    "!image 29786!"
+  ],
+  "where": "Associated with pine",
+  "edibility": "edible",
+  "season": "Unknown",
+  "region": [
+    "northern_california",
+    "pacific_northwest"
+  ],
+  "notes": "Current Name: Lactarius deliciosus (L.) Gray, Nat. Arr. Brit. Pl. (London) 1: 624 Synonymy: Agaricus deliciosus L., Sp. pl. 2: 1172 Galorrheus deliciosus (L.) P. Kumm., Führ. Pilzk. (Zwickau): 126 Lactifluus deliciosus (L.) Kuntze, Revis. gen. pl. (Leipzig) 2: 856",
+  "lookalikes": [
+    {
+      "species_id": "lactarius_deterrimus",
+      "common_name": "",
+      "danger_level": "safe",
+      "distinguishing_features": []
+    }
+  ],
+  "observable_traits": {
+    "habitat": {
+      "substrate": [
+        "soil"
+      ]
+    },
+    "cap": {
+      "shape": [
+        "convex"
+      ],
+      "color_hex": [],
+      "size_range_cm": [
+        0,
+        0
+      ]
+    },
+    "hymenium": {
+      "type": "gills",
+      "gill_attachment": "attached"
+    },
+    "stalk": {
+      "present": true,
+      "ring": false,
+      "volva": false
+    },
+    "flesh": {
+      "color_hex": [],
+      "color_change": "none"
+    },
+    "spore_print": {
+      "color_hex": []
+    },
+    "smell": "none",
+    "bruising": {
+      "bruises": false
+    }
+  },
+  "safety_warnings": []
+}

@@ -1,0 +1,1157 @@
+[
+  {
+    "id": "chanterelle",
+    "scientific_name": "Cantharellus cibarius",
+    "common_name": "Golden Chanterelle",
+    "wikidata_qid": "Q200646",
+    "region": ["northern_california", "redwood_coast"]
+  },
+  {
+    "id": "oyster",
+    "scientific_name": "Pleurotus ostreatus",
+    "common_name": "Oyster Mushroom",
+    "wikidata_qid": "Q131581",
+    "region": ["northern_california", "redwood_coast"]
+  },
+  {
+    "id": "death_cap",
+    "scientific_name": "Amanita phalloides",
+    "common_name": "Death Cap",
+    "wikidata_qid": "Q192611",
+    "region": ["northern_california", "redwood_coast"]
+  },
+  {
+    "id": "fly_agaric",
+    "scientific_name": "Amanita muscaria",
+    "common_name": "Fly Agaric",
+    "wikidata_qid": "Q131476",
+    "region": ["northern_california", "pacific_northwest"]
+  },
+  {
+    "id": "king_bolete",
+    "scientific_name": "Boletus edulis",
+    "common_name": "King Bolete",
+    "wikidata_qid": "Q132734",
+    "region": ["northern_california", "pacific_northwest"]
+  },
+  {
+    "id": "chicken_of_the_woods",
+    "scientific_name": "Laetiporus sulphureus",
+    "common_name": "Chicken of the Woods",
+    "wikidata_qid": "Q311311",
+    "region": ["northern_california", "pacific_northwest"]
+  },
+  {
+    "id": "lions_mane",
+    "scientific_name": "Hericium erinaceus",
+    "common_name": "Lion's Mane",
+    "wikidata_qid": "Q311238",
+    "region": ["northern_california", "pacific_northwest"]
+  },
+  {
+    "id": "matsutake",
+    "scientific_name": "Tricholoma murrillianum",
+    "common_name": "Western Matsutake",
+    "wikidata_qid": "Q7842180",
+    "region": ["northern_california", "pacific_northwest"]
+  },
+  {
+    "id": "morel",
+    "scientific_name": "Morchella elata",
+    "common_name": "Black Morel",
+    "wikidata_qid": "Q2450176",
+    "region": ["northern_california", "pacific_northwest"]
+  },
+  {
+    "id": "destroying_angel",
+    "scientific_name": "Amanita ocreata",
+    "common_name": "Western Destroying Angel",
+    "wikidata_qid": "Q3252825",
+    "region": ["northern_california"]
+  },
+  {
+    "id": "shaggy_mane",
+    "scientific_name": "Coprinus comatus",
+    "common_name": "Shaggy Mane",
+    "wikidata_qid": "Q133507",
+    "region": ["northern_california", "pacific_northwest"]
+  },
+  {
+    "id": "turkey_tail",
+    "scientific_name": "Trametes versicolor",
+    "common_name": "Turkey Tail",
+    "wikidata_qid": "Q310234",
+    "region": ["northern_california", "pacific_northwest"]
+  },
+  {
+    "id": "hedgehog_mushroom",
+    "scientific_name": "Hydnum repandum",
+    "common_name": "Hedgehog Mushroom",
+    "wikidata_qid": "Q311285",
+    "region": ["northern_california", "pacific_northwest"]
+  },
+  {
+    "id": "black_trumpet",
+    "scientific_name": "Craterellus cornucopioides",
+    "common_name": "Black Trumpet",
+    "wikidata_qid": "Q311167",
+    "region": ["northern_california", "pacific_northwest"]
+  },
+  {
+    "id": "candy_cap",
+    "scientific_name": "Lactarius rubidus",
+    "common_name": "Candy Cap",
+    "wikidata_qid": "Q10538340",
+    "region": ["northern_california", "redwood_coast"]
+  },
+  {
+    "id": "sulfur_tuft",
+    "scientific_name": "Hypholoma fasciculare",
+    "common_name": "Sulfur Tuft",
+    "wikidata_qid": "Q311264",
+    "region": ["northern_california", "pacific_northwest"]
+  },
+  {
+    "id": "honey_mushroom",
+    "scientific_name": "Armillaria mellea",
+    "common_name": "Honey Mushroom",
+    "wikidata_qid": "Q310973",
+    "region": ["northern_california", "pacific_northwest"]
+  },
+  {
+    "id": "jack_o_lantern",
+    "scientific_name": "Omphalotus olivascens",
+    "common_name": "Western Jack O'Lantern",
+    "wikidata_qid": "Q3349770",
+    "region": ["northern_california"]
+  },
+  {
+    "id": "amanita_velosa",
+    "scientific_name": "Amanita velosa",
+    "common_name": "Springtime Amanita",
+    "wikidata_qid": "Q4739042",
+    "region": ["northern_california"]
+  },
+  {
+    "id": "blewit",
+    "scientific_name": "Lepista nuda",
+    "common_name": "Wood Blewit",
+    "wikidata_qid": "Q311332",
+    "region": ["northern_california", "pacific_northwest"]
+  },
+  {
+    "id": "fairy_ring",
+    "scientific_name": "Marasmius oreades",
+    "common_name": "Fairy Ring Mushroom",
+    "wikidata_qid": "Q644748",
+    "region": ["northern_california", "pacific_northwest"]
+  },
+  {
+    "id": "giant_puffball",
+    "scientific_name": "Calvatia gigantea",
+    "common_name": "Giant Puffball",
+    "wikidata_qid": "Q311068",
+    "region": ["northern_california", "pacific_northwest"]
+  },
+  {
+    "id": "red_belted_conk",
+    "scientific_name": "Fomitopsis mounceae",
+    "common_name": "Red-belted Conk",
+    "wikidata_qid": "Q5464637",
+    "region": ["northern_california", "pacific_northwest"]
+  },
+  {
+    "id": "reishi",
+    "scientific_name": "Ganoderma oregonense",
+    "common_name": "Oregon Reishi",
+    "wikidata_qid": "Q17364508",
+    "region": ["northern_california", "pacific_northwest"]
+  },
+  {
+    "id": "cauliflower_mushroom",
+    "scientific_name": "Sparassis radicata",
+    "common_name": "Cauliflower Mushroom",
+    "wikidata_qid": "Q2398655",
+    "region": ["northern_california", "pacific_northwest"]
+  },
+  {
+    "id": "lobster_mushroom",
+    "scientific_name": "Hypomyces lactifluorum",
+    "common_name": "Lobster Mushroom",
+    "wikidata_qid": "Q5462073",
+    "region": ["northern_california", "pacific_northwest"]
+  },
+  {
+    "id": "death_angel",
+    "scientific_name": "Amanita bisporigera",
+    "common_name": "Eastern Destroying Angel",
+    "wikidata_qid": "Q3252768",
+    "region": ["pacific_northwest"]
+  },
+  {
+    "id": "panther_cap",
+    "scientific_name": "Amanita pantherina",
+    "common_name": "Panther Cap",
+    "wikidata_qid": "Q194175",
+    "region": ["northern_california", "pacific_northwest"]
+  },
+  {
+    "id": "gemmed_amanita",
+    "scientific_name": "Amanita gemmata",
+    "common_name": "Gemmed Amanita",
+    "wikidata_qid": "Q2449756",
+    "region": ["northern_california", "pacific_northwest"]
+  },
+  {
+    "id": "deadly_galerina",
+    "scientific_name": "Galerina marginata",
+    "common_name": "Deadly Galerina",
+    "wikidata_qid": "Q726550",
+    "region": ["northern_california", "pacific_northwest"]
+  },
+  {
+    "id": "shaggy_parasol",
+    "scientific_name": "Chlorophyllum brunneum",
+    "common_name": "Shaggy Parasol",
+    "wikidata_qid": "Q3681893",
+    "region": ["northern_california"]
+  },
+  {
+    "id": "green_spored_parasol",
+    "scientific_name": "Chlorophyllum molybdites",
+    "common_name": "Green-spored Parasol",
+    "wikidata_qid": "Q1547008",
+    "region": ["northern_california"]
+  },
+  {
+    "id": "admirable_bolete",
+    "scientific_name": "Aureoboletus mirabilis",
+    "common_name": "Admirable Bolete",
+    "wikidata_qid": "Q4821454",
+    "region": ["northern_california", "pacific_northwest"]
+  },
+  {
+    "id": "butter_bolete",
+    "scientific_name": "Butyriboletus persolidus",
+    "common_name": "Butter Bolete",
+    "wikidata_qid": "Q27105543",
+    "region": ["northern_california"]
+  },
+  {
+    "id": "slippery_jack",
+    "scientific_name": "Suillus luteus",
+    "common_name": "Slippery Jack",
+    "wikidata_qid": "Q311425",
+    "region": ["northern_california", "pacific_northwest"]
+  },
+  {
+    "id": "satans_bolete",
+    "scientific_name": "Rubroboletus satanas",
+    "common_name": "Satan's Bolete",
+    "wikidata_qid": "Q311019",
+    "region": ["northern_california"]
+  },
+  {
+    "id": "witchs_hat",
+    "scientific_name": "Hygrocybe conica",
+    "common_name": "Witch's Hat",
+    "wikidata_qid": "Q5957765",
+    "region": ["northern_california", "pacific_northwest"]
+  },
+  {
+    "id": "violet_webcap",
+    "scientific_name": "Cortinarius violaceus",
+    "common_name": "Violet Webcap",
+    "wikidata_qid": "Q311186",
+    "region": ["northern_california", "pacific_northwest"]
+  },
+  {
+    "id": "deadly_webcap",
+    "scientific_name": "Cortinarius rubellus",
+    "common_name": "Deadly Webcap",
+    "wikidata_qid": "Q2625810",
+    "region": ["pacific_northwest"]
+  },
+  {
+    "id": "chanterelle_white",
+    "scientific_name": "Cantharellus subalbidus",
+    "common_name": "White Chanterelle",
+    "wikidata_qid": "Q5083432",
+    "region": ["northern_california", "pacific_northwest"]
+  },
+  {
+    "id": "pig_ear",
+    "scientific_name": "Gomphus clavatus",
+    "common_name": "Pig's Ear",
+    "wikidata_qid": "Q1140282",
+    "region": ["northern_california", "pacific_northwest"]
+  },
+  {
+    "id": "inky_cap",
+    "scientific_name": "Coprinopsis atramentaria",
+    "common_name": "Common Inky Cap",
+    "wikidata_qid": "Q311104",
+    "region": ["northern_california", "pacific_northwest"]
+  },
+  {
+    "id": "mica_cap",
+    "scientific_name": "Coprinellus micaceus",
+    "common_name": "Mica Cap",
+    "wikidata_qid": "Q311187",
+    "region": ["northern_california", "pacific_northwest"]
+  },
+  {
+    "id": "meadow_mushroom",
+    "scientific_name": "Agaricus campestris",
+    "common_name": "Meadow Mushroom",
+    "wikidata_qid": "Q207370",
+    "region": ["northern_california", "pacific_northwest"]
+  },
+  {
+    "id": "horse_mushroom",
+    "scientific_name": "Agaricus arvensis",
+    "common_name": "Horse Mushroom",
+    "wikidata_qid": "Q311002",
+    "region": ["northern_california", "pacific_northwest"]
+  },
+  {
+    "id": "prince_mushroom",
+    "scientific_name": "Agaricus augustus",
+    "common_name": "The Prince",
+    "wikidata_qid": "Q311007",
+    "region": ["northern_california", "pacific_northwest"]
+  },
+  {
+    "id": "yellow_stainer",
+    "scientific_name": "Agaricus xanthodermus",
+    "common_name": "Yellow-staining Mushroom",
+    "wikidata_qid": "Q311016",
+    "region": ["northern_california"]
+  },
+  {
+    "id": "shiitake_wild",
+    "scientific_name": "Lentinula edodes",
+    "common_name": "Shiitake",
+    "wikidata_qid": "Q319436",
+    "region": ["northern_california"]
+  },
+  {
+    "id": "enoki_wild",
+    "scientific_name": "Flammulina velutipes",
+    "common_name": "Velvet Foot",
+    "wikidata_qid": "Q311213",
+    "region": ["northern_california", "pacific_northwest"]
+  },
+  {
+    "id": "maitake",
+    "scientific_name": "Grifola frondosa",
+    "common_name": "Hen of the Woods",
+    "wikidata_qid": "Q311248",
+    "region": ["northern_california", "pacific_northwest"]
+  },
+  {
+    "id": "chaga",
+    "scientific_name": "Inonotus obliquus",
+    "common_name": "Chaga",
+    "wikidata_qid": "Q311284",
+    "region": ["pacific_northwest"]
+  },
+  {
+    "id": "artists_conk",
+    "scientific_name": "Ganoderma applanatum",
+    "common_name": "Artist's Conk",
+    "wikidata_qid": "Q311233",
+    "region": ["northern_california", "pacific_northwest"]
+  },
+  {
+    "id": "dyers_polypore",
+    "scientific_name": "Phaeolus schweinitzii",
+    "common_name": "Dyer's Polypore",
+    "wikidata_qid": "Q311386",
+    "region": ["northern_california", "pacific_northwest"]
+  },
+  {
+    "id": "tinder_conk",
+    "scientific_name": "Fomes fomentarius",
+    "common_name": "Tinder Conk",
+    "wikidata_qid": "Q311221",
+    "region": ["pacific_northwest"]
+  },
+  {
+    "id": "bay_bolete",
+    "scientific_name": "Imleria badia",
+    "common_name": "Bay Bolete",
+    "wikidata_qid": "Q132636",
+    "region": ["northern_california", "pacific_northwest"]
+  },
+  {
+    "id": "amanita_muscaria_var_guessowii",
+    "scientific_name": "Amanita muscaria var. guessowii",
+    "common_name": "Yellow Fly Agaric",
+    "wikidata_qid": "Q13219037",
+    "region": ["pacific_northwest"]
+  },
+  {
+    "id": "liberty_cap",
+    "scientific_name": "Psilocybe semilanceata",
+    "common_name": "Liberty Cap",
+    "wikidata_qid": "Q311399",
+    "region": ["pacific_northwest"]
+  },
+  {
+    "id": "waxy_cap",
+    "scientific_name": "Hygrocybe punicea",
+    "common_name": "Crimson Waxy Cap",
+    "wikidata_qid": "Q4808625",
+    "region": ["northern_california", "pacific_northwest"]
+  },
+  {
+    "id": "parasol_mushroom",
+    "scientific_name": "Macrolepiota procera",
+    "common_name": "Parasol Mushroom",
+    "wikidata_qid": "Q178827",
+    "region": ["northern_california", "pacific_northwest"]
+  },
+  {
+    "id": "milky_cap_indigo",
+    "scientific_name": "Lactarius indigo",
+    "common_name": "Indigo Milk Cap",
+    "wikidata_qid": "Q311329",
+    "region": ["northern_california"]
+  },
+  {
+    "id": "saffron_milk_cap",
+    "scientific_name": "Lactarius deliciosus",
+    "common_name": "Saffron Milk Cap",
+    "wikidata_qid": "Q311318",
+    "region": ["northern_california", "pacific_northwest"]
+  },
+  {
+    "id": "short_stalked_russula",
+    "scientific_name": "Russula brevipes",
+    "common_name": "Short-stalked Russula",
+    "wikidata_qid": "Q7381580",
+    "region": ["northern_california", "pacific_northwest"]
+  },
+  {
+    "id": "shrimp_russula",
+    "scientific_name": "Russula xerampelina",
+    "common_name": "Shrimp Russula",
+    "wikidata_qid": "Q1939534",
+    "region": ["northern_california", "pacific_northwest"]
+  },
+  {
+    "id": "emetic_russula",
+    "scientific_name": "Russula emetica",
+    "common_name": "The Sickener",
+    "wikidata_qid": "Q311413",
+    "region": ["northern_california", "pacific_northwest"]
+  },
+  {
+    "id": "fly_agaric_var_formosa",
+    "scientific_name": "Amanita muscaria var. formosa",
+    "common_name": "Yellow-orange Fly Agaric",
+    "wikidata_qid": "Q4739042",
+    "region": ["northern_california"]
+  },
+  {
+    "id": "deer_mushroom",
+    "scientific_name": "Pluteus cervinus",
+    "common_name": "Deer Mushroom",
+    "wikidata_qid": "Q311396",
+    "region": ["northern_california", "pacific_northwest"]
+  },
+  {
+    "id": "angel_wings",
+    "scientific_name": "Pleurocybella porrigens",
+    "common_name": "Angel Wings",
+    "wikidata_qid": "Q992804",
+    "region": ["northern_california", "pacific_northwest"]
+  },
+  {
+    "id": "false_chanterelle",
+    "scientific_name": "Hygrophoropsis aurantiaca",
+    "common_name": "False Chanterelle",
+    "wikidata_qid": "Q311262",
+    "region": ["northern_california", "pacific_northwest"]
+  },
+  {
+    "id": "velvet_shank",
+    "scientific_name": "Flammulina velutipes",
+    "common_name": "Velvet Shank",
+    "wikidata_qid": "Q311213",
+    "region": ["northern_california", "pacific_northwest"]
+  },
+  {
+    "id": "paddy_straw",
+    "scientific_name": "Volvariella volvacea",
+    "common_name": "Paddy Straw Mushroom",
+    "wikidata_qid": "Q311450",
+    "region": ["northern_california"]
+  },
+  {
+    "id": "oyster_phoenix",
+    "scientific_name": "Pleurotus pulmonarius",
+    "common_name": "Phoenix Oyster",
+    "wikidata_qid": "Q2438073",
+    "region": ["northern_california", "pacific_northwest"]
+  },
+  {
+    "id": "red_hot_milk_cap",
+    "scientific_name": "Lactarius rufus",
+    "common_name": "Red Hot Milk Cap",
+    "wikidata_qid": "Q379729",
+    "region": ["northern_california", "pacific_northwest"]
+  },
+  {
+    "id": "winter_chanterelle",
+    "scientific_name": "Craterellus tubaeformis",
+    "common_name": "Winter Chanterelle",
+    "wikidata_qid": "Q311172",
+    "region": ["northern_california", "pacific_northwest"]
+  },
+  {
+    "id": "coral_mushroom",
+    "scientific_name": "Ramaria botrytis",
+    "common_name": "Pink-tipped Coral",
+    "wikidata_qid": "Q310984",
+    "region": ["northern_california", "pacific_northwest"]
+  },
+  {
+    "id": "witchs_butter",
+    "scientific_name": "Tremella mesenterica",
+    "common_name": "Witch's Butter",
+    "wikidata_qid": "Q311437",
+    "region": ["northern_california", "pacific_northwest"]
+  },
+  {
+    "id": "wood_ear",
+    "scientific_name": "Auricularia auricula-judae",
+    "common_name": "Wood Ear",
+    "wikidata_qid": "Q311044",
+    "region": ["northern_california", "pacific_northwest"]
+  },
+  {
+    "id": "earthstar",
+    "scientific_name": "Geastrum triplex",
+    "common_name": "Collared Earthstar",
+    "wikidata_qid": "Q1398483",
+    "region": ["northern_california"]
+  },
+  {
+    "id": "stinkhorn",
+    "scientific_name": "Phallus impudicus",
+    "common_name": "Common Stinkhorn",
+    "wikidata_qid": "Q311384",
+    "region": ["northern_california", "pacific_northwest"]
+  },
+  {
+    "id": "common_puffball",
+    "scientific_name": "Lycoperdon perlatum",
+    "common_name": "Common Puffball",
+    "wikidata_qid": "Q311343",
+    "region": ["northern_california", "pacific_northwest"]
+  },
+  {
+    "id": "pear_shaped_puffball",
+    "scientific_name": "Apioperdon pyriforme",
+    "common_name": "Pear-shaped Puffball",
+    "wikidata_qid": "Q311345",
+    "region": ["northern_california", "pacific_northwest"]
+  },
+  {
+    "id": "amanita_smithiana",
+    "scientific_name": "Amanita smithiana",
+    "common_name": "Smith's Amanita",
+    "wikidata_qid": "Q4739127",
+    "region": ["pacific_northwest"]
+  },
+  {
+    "id": "western_cauliflower",
+    "scientific_name": "Sparassis radicata",
+    "common_name": "Western Cauliflower Mushroom",
+    "wikidata_qid": "Q2398655",
+    "region": ["northern_california", "pacific_northwest"]
+  },
+  {
+    "id": "train_wrecker",
+    "scientific_name": "Neolentinus lepideus",
+    "common_name": "Train Wrecker",
+    "wikidata_qid": "Q949006",
+    "region": ["northern_california", "pacific_northwest"]
+  },
+  {
+    "id": "woolly_chanterelle",
+    "scientific_name": "Turbinellus floccosus",
+    "common_name": "Woolly Chanterelle",
+    "wikidata_qid": "Q5358752",
+    "region": ["northern_california", "pacific_northwest"]
+  },
+  {
+    "id": "golden_coral",
+    "scientific_name": "Ramaria aurea",
+    "common_name": "Golden Coral",
+    "wikidata_qid": "Q3490416",
+    "region": ["northern_california", "pacific_northwest"]
+  },
+  {
+    "id": "orange_peel",
+    "scientific_name": "Aleuria aurantia",
+    "common_name": "Orange Peel Fungus",
+    "wikidata_qid": "Q184949",
+    "region": ["northern_california", "pacific_northwest"]
+  },
+  {
+    "id": "false_morel",
+    "scientific_name": "Gyromitra esculenta",
+    "common_name": "False Morel",
+    "wikidata_qid": "Q311251",
+    "region": ["northern_california", "pacific_northwest"]
+  },
+  {
+    "id": "brain_mushroom",
+    "scientific_name": "Gyromitra infula",
+    "common_name": "Hooded False Morel",
+    "wikidata_qid": "Q1193979",
+    "region": ["northern_california", "pacific_northwest"]
+  },
+  {
+    "id": "scaly_chanterelle",
+    "scientific_name": "Turbinellus floccosus",
+    "common_name": "Scaly Chanterelle",
+    "wikidata_qid": "Q5358752",
+    "region": ["northern_california", "pacific_northwest"]
+  },
+  {
+    "id": "bears_head",
+    "scientific_name": "Hericium americanum",
+    "common_name": "Bear's Head Tooth",
+    "wikidata_qid": "Q10537872",
+    "region": ["northern_california", "pacific_northwest"]
+  },
+  {
+    "id": "coral_tooth",
+    "scientific_name": "Hericium coralloides",
+    "common_name": "Coral Tooth",
+    "wikidata_qid": "Q311257",
+    "region": ["northern_california", "pacific_northwest"]
+  },
+  {
+    "id": "white_matsutake",
+    "scientific_name": "Tricholoma magnivelare",
+    "common_name": "White Matsutake",
+    "wikidata_qid": "Q3519284",
+    "region": ["pacific_northwest"]
+  },
+  {
+    "id": "zellers_bolete",
+    "scientific_name": "Xerocomellus zelleri",
+    "common_name": "Zeller's Bolete",
+    "wikidata_qid": "Q7201128",
+    "region": ["northern_california", "pacific_northwest"]
+  },
+  {
+    "id": "spring_king",
+    "scientific_name": "Boletus rex-veris",
+    "common_name": "Spring King Bolete",
+    "wikidata_qid": "Q9003461",
+    "region": ["northern_california", "pacific_northwest"]
+  },
+  {
+    "id": "old_man_of_the_woods",
+    "scientific_name": "Strobilomyces strobilaceus",
+    "common_name": "Old Man of the Woods",
+    "wikidata_qid": "Q311422",
+    "region": ["northern_california", "pacific_northwest"]
+  },
+  {
+    "id": "birch_bolete",
+    "scientific_name": "Leccinum scabrum",
+    "common_name": "Birch Bolete",
+    "wikidata_qid": "Q162976",
+    "region": ["pacific_northwest"]
+  },
+  {
+    "id": "aspen_bolete",
+    "scientific_name": "Leccinum insigne",
+    "common_name": "Aspen Bolete",
+    "wikidata_qid": "Q6531168",
+    "region": ["pacific_northwest"]
+  },
+  {
+    "id": "painted_bolete",
+    "scientific_name": "Suillus spraguei",
+    "common_name": "Painted Bolete",
+    "wikidata_qid": "Q5308023",
+    "region": ["northern_california", "pacific_northwest"]
+  },
+  {
+    "id": "woolly_pine_spike",
+    "scientific_name": "Chroogomphus tomentosus",
+    "common_name": "Woolly Pine Spike",
+    "wikidata_qid": "Q10456994",
+    "region": ["northern_california", "pacific_northwest"]
+  },
+  {
+    "id": "parrot_waxy_cap",
+    "scientific_name": "Gliophorus psittacinus",
+    "common_name": "Parrot Waxy Cap",
+    "wikidata_qid": "Q1196137",
+    "region": ["northern_california", "pacific_northwest"]
+  },
+  {
+    "id": "scarlet_waxy_cap",
+    "scientific_name": "Hygrocybe coccinea",
+    "common_name": "Scarlet Waxy Cap",
+    "wikidata_qid": "Q3038805",
+    "region": ["northern_california", "pacific_northwest"]
+  },
+  {
+    "id": "fragrant_funnel",
+    "scientific_name": "Clitocybe fragrans",
+    "common_name": "Fragrant Funnel",
+    "wikidata_qid": "Q5130900",
+    "region": ["northern_california", "pacific_northwest"]
+  },
+  {
+    "id": "ivory_funnel",
+    "scientific_name": "Clitocybe dealbata",
+    "common_name": "Ivory Funnel",
+    "wikidata_qid": "Q868949",
+    "region": ["northern_california", "pacific_northwest"]
+  },
+  {
+    "id": "sweat_producing_clitocybe",
+    "scientific_name": "Clitocybe rivulosa",
+    "common_name": "False Champignon",
+    "wikidata_qid": "Q1348508",
+    "region": ["northern_california", "pacific_northwest"]
+  },
+  {
+    "id": "amethyst_deceiver",
+    "scientific_name": "Laccaria amethystina",
+    "common_name": "Amethyst Deceiver",
+    "wikidata_qid": "Q311312",
+    "region": ["northern_california", "pacific_northwest"]
+  },
+  {
+    "id": "common_laccaria",
+    "scientific_name": "Laccaria laccata",
+    "common_name": "Common Laccaria",
+    "wikidata_qid": "Q311315",
+    "region": ["northern_california", "pacific_northwest"]
+  },
+  {
+    "id": "oyster_king",
+    "scientific_name": "Pleurotus eryngii",
+    "common_name": "King Oyster",
+    "wikidata_qid": "Q311392",
+    "region": ["northern_california"]
+  },
+  {
+    "id": "nameko",
+    "scientific_name": "Pholiota nameko",
+    "common_name": "Nameko",
+    "wikidata_qid": "Q1319851",
+    "region": ["pacific_northwest"]
+  },
+  {
+    "id": "russeted_collybia",
+    "scientific_name": "Gymnopus dryophilus",
+    "common_name": "Russet Toughshank",
+    "wikidata_qid": "Q1259891",
+    "region": ["northern_california", "pacific_northwest"]
+  },
+  {
+    "id": "cauliflower_coral",
+    "scientific_name": "Ramaria botrytis",
+    "common_name": "Cauliflower Coral",
+    "wikidata_qid": "Q310984",
+    "region": ["northern_california", "pacific_northwest"]
+  },
+  {
+    "id": "crested_coral",
+    "scientific_name": "Clavulina cristata",
+    "common_name": "Crested Coral",
+    "wikidata_qid": "Q311098",
+    "region": ["northern_california", "pacific_northwest"]
+  },
+  {
+    "id": "dead_mans_fingers",
+    "scientific_name": "Xylaria polymorpha",
+    "common_name": "Dead Man's Fingers",
+    "wikidata_qid": "Q311455",
+    "region": ["northern_california", "pacific_northwest"]
+  },
+  {
+    "id": "carbon_antlers",
+    "scientific_name": "Xylaria hypoxylon",
+    "common_name": "Carbon Antlers",
+    "wikidata_qid": "Q311454",
+    "region": ["northern_california", "pacific_northwest"]
+  },
+  {
+    "id": "yellow_morel",
+    "scientific_name": "Morchella esculenta",
+    "common_name": "Yellow Morel",
+    "wikidata_qid": "Q327009",
+    "region": ["northern_california", "pacific_northwest"]
+  },
+  {
+    "id": "half_free_morel",
+    "scientific_name": "Morchella punctipes",
+    "common_name": "Half-free Morel",
+    "wikidata_qid": "Q1263666",
+    "region": ["northern_california", "pacific_northwest"]
+  },
+  {
+    "id": "hen_of_the_woods",
+    "scientific_name": "Grifola frondosa",
+    "common_name": "Hen of the Woods",
+    "wikidata_qid": "Q311248",
+    "region": ["northern_california"]
+  },
+  {
+    "id": "berkley_polypore",
+    "scientific_name": "Bondarzewia berkeleyi",
+    "common_name": "Berkeley's Polypore",
+    "wikidata_qid": "Q3344361",
+    "region": ["northern_california"]
+  },
+  {
+    "id": "umbrella_polypore",
+    "scientific_name": "Polyporus umbellatus",
+    "common_name": "Umbrella Polypore",
+    "wikidata_qid": "Q777858",
+    "region": ["northern_california", "pacific_northwest"]
+  },
+  {
+    "id": "birch_polypore",
+    "scientific_name": "Fomitopsis betulina",
+    "common_name": "Birch Polypore",
+    "wikidata_qid": "Q1246159",
+    "region": ["pacific_northwest"]
+  },
+  {
+    "id": "cinnabar_chanterelle",
+    "scientific_name": "Cantharellus cinnabarinus",
+    "common_name": "Cinnabar Chanterelle",
+    "wikidata_qid": "Q5117556",
+    "region": ["northern_california"]
+  },
+  {
+    "id": "golden_trumpets",
+    "scientific_name": "Xeromphalina campanella",
+    "common_name": "Golden Trumpets",
+    "wikidata_qid": "Q3572640",
+    "region": ["northern_california", "pacific_northwest"]
+  },
+  {
+    "id": "penny_bun",
+    "scientific_name": "Boletus edulis",
+    "common_name": "Penny Bun",
+    "wikidata_qid": "Q132734",
+    "region": ["northern_california", "pacific_northwest"]
+  },
+  {
+    "id": "coccora",
+    "scientific_name": "Amanita calyptroderma",
+    "common_name": "Coccora",
+    "wikidata_qid": "Q4739015",
+    "region": ["northern_california"]
+  },
+  {
+    "id": "western_giant_puffball",
+    "scientific_name": "Calvatia booniana",
+    "common_name": "Western Giant Puffball",
+    "wikidata_qid": "Q5021070",
+    "region": ["northern_california", "pacific_northwest"]
+  },
+  {
+    "id": "cloud_ear",
+    "scientific_name": "Auricularia polytricha",
+    "common_name": "Cloud Ear",
+    "wikidata_qid": "Q2630133",
+    "region": ["northern_california"]
+  },
+  {
+    "id": "split_gill",
+    "scientific_name": "Schizophyllum commune",
+    "common_name": "Split Gill",
+    "wikidata_qid": "Q311416",
+    "region": ["northern_california", "pacific_northwest"]
+  },
+  {
+    "id": "golden_spindles",
+    "scientific_name": "Clavulinopsis fusiformis",
+    "common_name": "Golden Spindles",
+    "wikidata_qid": "Q2398714",
+    "region": ["northern_california", "pacific_northwest"]
+  },
+  {
+    "id": "elfin_saddle",
+    "scientific_name": "Helvella lacunosa",
+    "common_name": "Elfin Saddle",
+    "wikidata_qid": "Q1072826",
+    "region": ["northern_california", "pacific_northwest"]
+  },
+  {
+    "id": "black_elfin_saddle",
+    "scientific_name": "Helvella atra",
+    "common_name": "Black Elfin Saddle",
+    "wikidata_qid": "Q5355355",
+    "region": ["northern_california", "pacific_northwest"]
+  },
+  {
+    "id": "western_amethyst_laccaria",
+    "scientific_name": "Laccaria amethysteo-occidentalis",
+    "common_name": "Western Amethyst Laccaria",
+    "wikidata_qid": "Q56274283",
+    "region": ["northern_california", "pacific_northwest"]
+  },
+  {
+    "id": "bleeding_tooth",
+    "scientific_name": "Hydnellum peckii",
+    "common_name": "Bleeding Tooth",
+    "wikidata_qid": "Q311260",
+    "region": ["northern_california", "pacific_northwest"]
+  },
+  {
+    "id": "hawks_wing",
+    "scientific_name": "Sarcodon imbricatus",
+    "common_name": "Hawk's Wing",
+    "wikidata_qid": "Q311414",
+    "region": ["northern_california", "pacific_northwest"]
+  },
+  {
+    "id": "toothed_jelly",
+    "scientific_name": "Pseudohydnum gelatinosum",
+    "common_name": "Toothed Jelly",
+    "wikidata_qid": "Q1196099",
+    "region": ["northern_california", "pacific_northwest"]
+  },
+  {
+    "id": "conifer_tuft",
+    "scientific_name": "Hypholoma capnoides",
+    "common_name": "Conifer Tuft",
+    "wikidata_qid": "Q1469070",
+    "region": ["northern_california", "pacific_northwest"]
+  },
+  {
+    "id": "brick_cap",
+    "scientific_name": "Hypholoma lateritium",
+    "common_name": "Brick Cap",
+    "wikidata_qid": "Q311266",
+    "region": ["northern_california", "pacific_northwest"]
+  },
+  {
+    "id": "gem_studded_puffball",
+    "scientific_name": "Lycoperdon perlatum",
+    "common_name": "Gem-studded Puffball",
+    "wikidata_qid": "Q311343",
+    "region": ["northern_california", "pacific_northwest"]
+  },
+  {
+    "id": "pestle_puffball",
+    "scientific_name": "Lycoperdon excipuliforme",
+    "common_name": "Pestle Puffball",
+    "wikidata_qid": "Q2397637",
+    "region": ["northern_california", "pacific_northwest"]
+  },
+  {
+    "id": "brown_roll_rim",
+    "scientific_name": "Paxillus involutus",
+    "common_name": "Brown Roll-rim",
+    "wikidata_qid": "Q147226",
+    "region": ["northern_california", "pacific_northwest"]
+  },
+  {
+    "id": "jack_o_lantern_eastern",
+    "scientific_name": "Omphalotus olearius",
+    "common_name": "Jack O'Lantern (Eastern)",
+    "wikidata_qid": "Q1088988",
+    "region": ["northern_california"]
+  },
+  {
+    "id": "earthball",
+    "scientific_name": "Scleroderma citrinum",
+    "common_name": "Common Earthball",
+    "wikidata_qid": "Q311415",
+    "region": ["northern_california", "pacific_northwest"]
+  },
+  {
+    "id": "dung_roundhead",
+    "scientific_name": "Protostropharia semiglobata",
+    "common_name": "Dung Roundhead",
+    "wikidata_qid": "Q2279447",
+    "region": ["northern_california", "pacific_northwest"]
+  },
+  {
+    "id": "shaggy_scalycap",
+    "scientific_name": "Pholiota squarrosa",
+    "common_name": "Shaggy Scalycap",
+    "wikidata_qid": "Q311390",
+    "region": ["northern_california", "pacific_northwest"]
+  },
+  {
+    "id": "white_saddle",
+    "scientific_name": "Helvella crispa",
+    "common_name": "White Saddle",
+    "wikidata_qid": "Q311256",
+    "region": ["northern_california", "pacific_northwest"]
+  },
+  {
+    "id": "ochre_spreading_tooth",
+    "scientific_name": "Steccherinum ochraceum",
+    "common_name": "Ochre Spreading Tooth",
+    "wikidata_qid": "Q10647854",
+    "region": ["northern_california", "pacific_northwest"]
+  },
+  {
+    "id": "gassy_webcap",
+    "scientific_name": "Cortinarius traganus",
+    "common_name": "Gassy Webcap",
+    "wikidata_qid": "Q3186834",
+    "region": ["northern_california", "pacific_northwest"]
+  },
+  {
+    "id": "purple_fairy_club",
+    "scientific_name": "Alloclavaria purpurea",
+    "common_name": "Purple Fairy Club",
+    "wikidata_qid": "Q10428574",
+    "region": ["northern_california", "pacific_northwest"]
+  },
+  {
+    "id": "conifer_coral",
+    "scientific_name": "Ramaria largentii",
+    "common_name": "Conifer Coral",
+    "wikidata_qid": "Q17362912",
+    "region": ["northern_california", "pacific_northwest"]
+  },
+  {
+    "id": "purple_coral",
+    "scientific_name": "Clavaria zollingeri",
+    "common_name": "Purple Coral",
+    "wikidata_qid": "Q10534618",
+    "region": ["northern_california"]
+  },
+  {
+    "id": "golden_scruffy_collybia",
+    "scientific_name": "Cyptotrama asprata",
+    "common_name": "Golden Scruffy Collybia",
+    "wikidata_qid": "Q5202685",
+    "region": ["northern_california"]
+  },
+  {
+    "id": "western_painted_suillus",
+    "scientific_name": "Suillus lakei",
+    "common_name": "Lake's Bolete",
+    "wikidata_qid": "Q7631485",
+    "region": ["northern_california", "pacific_northwest"]
+  },
+  {
+    "id": "short_stemmed_slippery_jack",
+    "scientific_name": "Suillus brevipes",
+    "common_name": "Short-stemmed Slippery Jack",
+    "wikidata_qid": "Q7561999",
+    "region": ["northern_california", "pacific_northwest"]
+  },
+  {
+    "id": "woolly_gomphus",
+    "scientific_name": "Gomphus floccosus",
+    "common_name": "Woolly Gomphus",
+    "wikidata_qid": "Q1140301",
+    "region": ["northern_california", "pacific_northwest"]
+  },
+  {
+    "id": "fried_chicken_mushroom",
+    "scientific_name": "Lyophyllum decastes",
+    "common_name": "Fried Chicken Mushroom",
+    "wikidata_qid": "Q311338",
+    "region": ["northern_california", "pacific_northwest"]
+  },
+  {
+    "id": "yellowfoot",
+    "scientific_name": "Craterellus tubaeformis",
+    "common_name": "Yellowfoot Chanterelle",
+    "wikidata_qid": "Q311172",
+    "region": ["northern_california", "pacific_northwest"]
+  },
+  {
+    "id": "rosy_gomphidius",
+    "scientific_name": "Gomphidius subroseus",
+    "common_name": "Rosy Gomphidius",
+    "wikidata_qid": "Q5582637",
+    "region": ["northern_california", "pacific_northwest"]
+  },
+  {
+    "id": "chicken_fat_suillus",
+    "scientific_name": "Suillus americanus",
+    "common_name": "Chicken Fat Mushroom",
+    "wikidata_qid": "Q7631473",
+    "region": ["pacific_northwest"]
+  },
+  {
+    "id": "delicious_milky_cap",
+    "scientific_name": "Lactarius deliciosus",
+    "common_name": "Saffron Milk Cap",
+    "wikidata_qid": "Q311318",
+    "region": ["northern_california", "pacific_northwest"]
+  },
+  {
+    "id": "slimy_spike",
+    "scientific_name": "Chroogomphus vinicolor",
+    "common_name": "Wine-cap Spike",
+    "wikidata_qid": "Q10456993",
+    "region": ["northern_california", "pacific_northwest"]
+  },
+  {
+    "id": "stropharia_wine_cap",
+    "scientific_name": "Stropharia rugosoannulata",
+    "common_name": "Wine Cap Stropharia",
+    "wikidata_qid": "Q311423",
+    "region": ["northern_california", "pacific_northwest"]
+  },
+  {
+    "id": "horn_of_plenty",
+    "scientific_name": "Craterellus cornucopioides",
+    "common_name": "Horn of Plenty",
+    "wikidata_qid": "Q311167",
+    "region": ["northern_california", "pacific_northwest"]
+  },
+  {
+    "id": "porcini",
+    "scientific_name": "Boletus edulis",
+    "common_name": "Porcini",
+    "wikidata_qid": "Q132734",
+    "region": ["northern_california", "pacific_northwest"]
+  },
+  {
+    "id": "man_on_horseback",
+    "scientific_name": "Tricholoma equestre",
+    "common_name": "Man on Horseback",
+    "wikidata_qid": "Q1073041",
+    "region": ["northern_california"]
+  },
+  {
+    "id": "green_cracking_russula",
+    "scientific_name": "Russula virescens",
+    "common_name": "Green Cracking Russula",
+    "wikidata_qid": "Q311412",
+    "region": ["northern_california"]
+  },
+  {
+    "id": "oak_loving_collybia",
+    "scientific_name": "Gymnopus dryophilus",
+    "common_name": "Oak-loving Collybia",
+    "wikidata_qid": "Q1259891",
+    "region": ["northern_california", "pacific_northwest"]
+  },
+  {
+    "id": "velvet_pax",
+    "scientific_name": "Tapinella atrotomentosa",
+    "common_name": "Velvet Pax",
+    "wikidata_qid": "Q2458994",
+    "region": ["northern_california", "pacific_northwest"]
+  }
+]

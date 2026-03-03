@@ -1,0 +1,59 @@
+{
+  "id": "coccora",
+  "common_name": "Coccora",
+  "scientific_name": "Amanita calyptroderma",
+  "key_features": [
+    "This mushroom's cap is about 10–25 cm in diameter, usually orange-brown in color (but sometimes white), and partially covered by a thick white patch of universal veil.",
+    "It has white, close gills.",
+    "Its cream-colored stalk is about 10–20 cm in length and 2–4 cm in width, adorned with a partial veil.",
+    "It has a partially hollow stem (filled with a stringy white pith), and a large, sacklike volva at the base of the stalk.",
+    "The spores of this species, which are white, do not change color when placed in a solution of Melzer's reagent, and thus are termed inamyloid."
+  ],
+  "other_features": [],
+  "where": "This mushroom occurs in conifer forests, forming mycorrhizae with madrone (Arbutus menziesii) in the southern part of its range (Central California northwards to Washington). However, in the northern part of its range (Washington to southern Canada), its preferred host is Douglas-fir (Pseudotsuga menziesii).",
+  "edibility": "caution",
+  "season": "Unknown",
+  "region": [
+    "northern_california"
+  ],
+  "notes": "This mushroom's cap is about 10–25 cm in diameter, usually orange-brown in color (but sometimes white), and partially covered by a thick white patch of universal veil. It has white, close gills. Its cream-colored stalk is about 10–20 cm in length and 2–4 cm in width, adorned with a partial veil. It has a partially hollow stem (filled with a stringy white pith), and a large, sacklike volva at the base of the stalk.\n\nThe spores of this species, which are white, do not change color when placed in a solution of Melzer's reagent, and thus are termed inamyloid. This characteristic in combination with the skirt-like annulus and absence of a bulb at the base of the stalk place this mushroom in the section Caesareae.",
+  "lookalikes": [],
+  "observable_traits": {
+    "habitat": {
+      "substrate": [
+        "soil"
+      ]
+    },
+    "cap": {
+      "shape": [
+        "convex"
+      ],
+      "color_hex": [],
+      "size_range_cm": [
+        0,
+        0
+      ]
+    },
+    "hymenium": {
+      "type": "gills",
+      "gill_attachment": "free"
+    },
+    "stalk": {
+      "present": true,
+      "ring": true,
+      "volva": true
+    },
+    "flesh": {
+      "color_hex": [],
+      "color_change": "none"
+    },
+    "spore_print": {
+      "color_hex": []
+    },
+    "smell": "none",
+    "bruising": {
+      "bruises": false
+    }
+  },
+  "safety_warnings": []
+}

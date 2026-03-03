@@ -1,0 +1,58 @@
+{
+  "id": "violet_webcap",
+  "common_name": "Violet Webcap",
+  "scientific_name": "Cortinarius violaceus",
+  "key_features": [
+    "The cap surface, unlike that of many other Cortinarius species, is neither sticky nor slimy, though it is occasionally greasy.",
+    "Fruit bodies identified as C."
+  ],
+  "other_features": [],
+  "where": "under conifers and broadleaf trees",
+  "edibility": "caution",
+  "season": "widely distributed in Europe and North America, generally Northern areas",
+  "region": [
+    "northern_california",
+    "pacific_northwest"
+  ],
+  "notes": "Current Name: Cortinarius violaceus (L.) Gray, Nat. Arr. Brit. Pl. (London) 1: 217 Synonymy: Agaricus violaceus L., Sp. pl. 2: 1173 Agaricus violaceus L., Sp. pl. 2: 1173 var. violaceus Gomphos violaceus (L.) Kuntze, Revis. gen. pl. (Leipzig) 3: 478 Inoloma violaceum (L.) Wünsche, Die Pilze: 128",
+  "lookalikes": [],
+  "observable_traits": {
+    "habitat": {
+      "substrate": [
+        "soil",
+        "moss",
+        "dead_wood"
+      ]
+    },
+    "cap": {
+      "shape": [
+        "convex"
+      ],
+      "color_hex": [],
+      "size_range_cm": [
+        0,
+        0
+      ]
+    },
+    "hymenium": {
+      "type": "gills"
+    },
+    "stalk": {
+      "present": true,
+      "ring": false,
+      "volva": false
+    },
+    "flesh": {
+      "color_hex": [],
+      "color_change": "none"
+    },
+    "spore_print": {
+      "color_hex": []
+    },
+    "smell": "none",
+    "bruising": {
+      "bruises": false
+    }
+  },
+  "safety_warnings": []
+}

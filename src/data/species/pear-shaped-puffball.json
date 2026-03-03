@@ -1,0 +1,59 @@
+{
+  "id": "pear_shaped_puffball",
+  "common_name": "Pear-shaped Puffball",
+  "scientific_name": "Apioperdon pyriforme",
+  "key_features": [
+    "The fruit body of the pear-shaped puffball measures up to 3 cm wide and 6 cm tall.",
+    "They are often pear-shaped as the name suggests, but they may also be nearly spherical.",
+    "When very young they are covered in small white spines that typically fall off before maturity.",
+    "A small developing pore may be visible at the top, while the sterile base of the mushroom is small and appears to be pinched in.",
+    "Colour ranges from nearly white to yellowish brown with the darker shades developing with age, though the base remains white."
+  ],
+  "other_features": [],
+  "where": "It can be found throughout Europe from July to December. In western North America, it appears from fall to winter. It grows on decaying wood.",
+  "edibility": "edible",
+  "season": "Unknown",
+  "region": [
+    "northern_california",
+    "pacific_northwest"
+  ],
+  "notes": "The fruit body of the pear-shaped puffball measures up to 3 cm wide and 6 cm tall. They are often pear-shaped as the name suggests, but they may also be nearly spherical. When very young they are covered in small white spines that typically fall off before maturity. A small developing pore may be visible at the top, while the sterile base of the mushroom is small and appears to be pinched in. Colour ranges from nearly white to yellowish brown with the darker shades developing with age, though the base remains white. The central pore ruptures at late maturity to allow the wind and rain to disperse the spores. The base is attached to the wood by means of rhizomorphs (thick, cord-like strands of mycelium).\n\n\n\nThe gleba, or inner spore mass, is white when young, but it becomes greenish-yellow to dark olive-brown with age. The spores measure 3 to 4.5 μm and are round, smooth and a dark olive-brown in colour.",
+  "lookalikes": [],
+  "observable_traits": {
+    "habitat": {
+      "substrate": [
+        "dead_wood"
+      ]
+    },
+    "cap": {
+      "shape": [
+        "convex"
+      ],
+      "color_hex": [],
+      "size_range_cm": [
+        0,
+        0
+      ]
+    },
+    "hymenium": {
+      "type": "none"
+    },
+    "stalk": {
+      "present": true,
+      "ring": false,
+      "volva": false
+    },
+    "flesh": {
+      "color_hex": [],
+      "color_change": "none"
+    },
+    "spore_print": {
+      "color_hex": []
+    },
+    "smell": "none",
+    "bruising": {
+      "bruises": false
+    }
+  },
+  "safety_warnings": []
+}

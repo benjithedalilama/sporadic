@@ -1,0 +1,59 @@
+{
+  "id": "half_free_morel",
+  "common_name": "Half-free Morel",
+  "scientific_name": "Morchella punctipes",
+  "key_features": [
+    "The fruit bodies of M.",
+    "punctipes are 2.5–18 cm tall.",
+    "The cap is 1.5-4.5 cm tall and wide with a shape that is glabrous, conical, or occasionally almost convex.",
+    "It has ridges bordering round, vertical pits.",
+    "The ridges are pale yellow to dull yellowish brown when young;"
+  ],
+  "other_features": [],
+  "where": "The species is native to eastern North America and is commonly found east of the Rocky Mountains. The mushrooms are found in hardwood forests, often where white ash, American elm, and American tulip trees grow. Fruit bodies appear around late March in southern areas to late May in northern areas.",
+  "edibility": "edible",
+  "season": "Unknown",
+  "region": [
+    "northern_california",
+    "pacific_northwest"
+  ],
+  "notes": "The fruit bodies of M. punctipes are 2.5–18 cm tall.\n\nThe cap is 1.5-4.5 cm tall and wide with a shape that is glabrous, conical, or occasionally almost convex. It has ridges bordering round, vertical pits. The ridges are pale yellow to dull yellowish brown when young; they darken to brown, dark brown, or black with maturity. The pits are whitish to pale yellowish when immature, darkening to brownish to yellowish brown with maturity. The caps attach to the stipe in a skirt-like manner, roughly halfway from the apex.\n\nThe stipe grows to be 1.5–15 cm tall and 0.8–4.5 cm wide. It is equal, fragile, and white to whitish or watery brownish in color. The surface of the stipe can have shallow, longitudinal grooves, and typically features white, mealy granules. The inside of the stipe is hollow and can have chambers near the bulbous base. When young, the stipe is short and can be hidden by the cap, but it gains significant length with age.",
+  "lookalikes": [],
+  "observable_traits": {
+    "habitat": {
+      "substrate": [
+        "dead_wood"
+      ]
+    },
+    "cap": {
+      "shape": [
+        "convex"
+      ],
+      "color_hex": [],
+      "size_range_cm": [
+        0,
+        0
+      ]
+    },
+    "hymenium": {
+      "type": "smooth"
+    },
+    "stalk": {
+      "present": true,
+      "ring": false,
+      "volva": false
+    },
+    "flesh": {
+      "color_hex": [],
+      "color_change": "none"
+    },
+    "spore_print": {
+      "color_hex": []
+    },
+    "smell": "none",
+    "bruising": {
+      "bruises": false
+    }
+  },
+  "safety_warnings": []
+}

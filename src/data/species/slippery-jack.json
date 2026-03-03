@@ -1,0 +1,63 @@
+{
+  "id": "slippery_jack",
+  "common_name": "Slippery Jack",
+  "scientific_name": "Suillus luteus",
+  "key_features": [
+    "Suillus brevipes lacks a ring."
+  ],
+  "other_features": [],
+  "where": "Under pines.",
+  "edibility": "edible",
+  "season": "Widely distributed.",
+  "region": [
+    "northern_california",
+    "pacific_northwest"
+  ],
+  "notes": "Current Name: Suillus luteus (L.) Roussel, Fl. Calvados, Edn 2: 34 Synonymy: Boletopsis lutea (L.) Henn., in Engler & Prantl, Nat. Pflanzenfam., Teil. I (Leipzig) 1**: 195 Boletus luteus Grev., Scott. crypt. fl. (Edinburgh): tab. 183 Boletus luteus L., Sp. pl. 2: 1177 Boletus volvatus Batsch, Elench. fung. (Halle): 99 Cricunopus luteus (L.) P. Karst., Revue mycol., Toulouse 3(no. 9): 16 Ixocomus luteus (L.) Quél., Fl. mycol. France (Paris): 414 Viscipellis luteus (L.) Quél., Enchir. fung. (Paris): 155 \"Slippery Jack\"",
+  "lookalikes": [
+    {
+      "species_id": "short_stemmed_slippery_jack",
+      "common_name": "",
+      "danger_level": "safe",
+      "distinguishing_features": []
+    }
+  ],
+  "observable_traits": {
+    "habitat": {
+      "substrate": [
+        "soil",
+        "leaf_litter"
+      ]
+    },
+    "cap": {
+      "shape": [
+        "convex"
+      ],
+      "color_hex": [],
+      "size_range_cm": [
+        0,
+        0
+      ]
+    },
+    "hymenium": {
+      "type": "pores"
+    },
+    "stalk": {
+      "present": true,
+      "ring": true,
+      "volva": false
+    },
+    "flesh": {
+      "color_hex": [],
+      "color_change": "none"
+    },
+    "spore_print": {
+      "color_hex": []
+    },
+    "smell": "none",
+    "bruising": {
+      "bruises": false
+    }
+  },
+  "safety_warnings": []
+}

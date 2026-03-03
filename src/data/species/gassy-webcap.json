@@ -1,0 +1,59 @@
+{
+  "id": "gassy_webcap",
+  "common_name": "Gassy Webcap",
+  "scientific_name": "Cortinarius traganus",
+  "key_features": [
+    "The cap is 4–13 cm in diameter, initially spherical to convex, with the margin rolled inward, then flattened, sometimes with large, broad, central umbo.",
+    "The margin often cracks star-like, particularly in dry weather.",
+    "The mushroom is a pale azure violet to pale lilac color, soon bleaching and fading to tan brown or rusty brown.",
+    "The cap is dry, silkily shiny or tomentose at the margin with membranaceous bronze fragments of the veil, the white fragments of which often adhere to the surface like scabs.",
+    "Later the surface becomes cracked into small scales."
+  ],
+  "other_features": [],
+  "where": "Mixed woods",
+  "edibility": "toxic",
+  "season": "widely distributed",
+  "region": [
+    "northern_california",
+    "pacific_northwest"
+  ],
+  "notes": "Current Name: Cortinarius traganus (Fr.) Fr., Epicr. syst. mycol. (Upsaliae): 281 [1836-1838] Synonymy: Agaricus traganus Fr., Observ. mycol. (Havniae) 2: 82 Inoloma traganum (Fr.) Wünsche Phlegmacium traganum (Fr.) M.M. Moser, in Gams, Kl. Krypt.-Fl. Mitteleuropa - Die Blätter- und Baupilze (Agaricales und Gastromycetes) (Stuttgart) 2: 213",
+  "lookalikes": [],
+  "observable_traits": {
+    "habitat": {
+      "substrate": [
+        "soil"
+      ]
+    },
+    "cap": {
+      "shape": [
+        "convex"
+      ],
+      "color_hex": [],
+      "size_range_cm": [
+        0,
+        0
+      ]
+    },
+    "hymenium": {
+      "type": "gills"
+    },
+    "stalk": {
+      "present": true,
+      "ring": false,
+      "volva": false
+    },
+    "flesh": {
+      "color_hex": [],
+      "color_change": "none"
+    },
+    "spore_print": {
+      "color_hex": []
+    },
+    "smell": "none",
+    "bruising": {
+      "bruises": false
+    }
+  },
+  "safety_warnings": []
+}

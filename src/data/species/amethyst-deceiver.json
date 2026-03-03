@@ -1,0 +1,55 @@
+{
+  "id": "amethyst_deceiver",
+  "common_name": "Amethyst Deceiver",
+  "scientific_name": "Laccaria amethystina",
+  "key_features": [
+    "The flesh is without a distinctive taste or smell, and is thin, with pale lilac coloration."
+  ],
+  "other_features": [],
+  "where": "The species is common in most temperate zones of Europe (June–December), Asia, Central, South, and eastern North America. It grows solitary to scattered with a variety of deciduous and coniferous trees, with which it is mycorrhizally associated, though it most commonly occurs with trees in the Fagales. It appears in late summer to early winter, and often with beech; in Central and South America, it more commonly grows in association with oak. Research has shown that L. amethystina is a so-called \"ammonia fungus\", an ecological classification referring to those fungi that grow abundantly on soil after the addition of ammonia, or other nitrogen-containing material; the congeneric species Laccaria bicolor is also an ammonia fungus.",
+  "edibility": "caution",
+  "season": "widespread",
+  "region": [
+    "northern_california",
+    "pacific_northwest"
+  ],
+  "notes": "“Common Name: Amethyst Laccaria” Laccaria amethystina (Huds.) Cooke, Grevillea 12(no. 63): 70 Synonymy: Agaricus amethystinus Huds., Fl. Angl., Edn 2 2: 612 Agaricus amethystinus Huds., Fl. Angl., Edn 2 2: 612 var. amethystinus Agaricus lividopurpureus With., 3: 366 Collybia amethystina (Huds.) Quél., Flore mycologique de la France et des pays limitrophes: 237",
+  "lookalikes": [],
+  "observable_traits": {
+    "habitat": {
+      "substrate": [
+        "soil"
+      ]
+    },
+    "cap": {
+      "shape": [
+        "convex"
+      ],
+      "color_hex": [],
+      "size_range_cm": [
+        0,
+        0
+      ]
+    },
+    "hymenium": {
+      "type": "gills"
+    },
+    "stalk": {
+      "present": true,
+      "ring": false,
+      "volva": false
+    },
+    "flesh": {
+      "color_hex": [],
+      "color_change": "none"
+    },
+    "spore_print": {
+      "color_hex": []
+    },
+    "smell": "none",
+    "bruising": {
+      "bruises": false
+    }
+  },
+  "safety_warnings": []
+}

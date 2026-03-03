@@ -1,0 +1,68 @@
+{
+  "id": "man_on_horseback",
+  "common_name": "Man on Horseback",
+  "scientific_name": "Tricholoma equestre",
+  "key_features": [
+    "by Michael Kuo This widely distributed species (or cluster of species, perhaps) can be recognized through a combination of features: White spore print, attached gills, medium stature, and other features that define the genus Tricholoma (see the key to Pale-Spored Gilled Mushrooms if you are unsure).",
+    "Odor and Taste: Taste mealy or not distinctive;",
+    "odor mealy or not distinctive."
+  ],
+  "other_features": [
+    "by Michael Kuo This widely distributed species (or cluster of species, perhaps) can be recognized through a combination of features: White spore print, attached gills, medium stature, and other features that define the genus Tricholoma (see the key to Pale-Spored Gilled Mushrooms if you are unsure).",
+    "Lack of a partial veil.",
+    "Growth under conifers.",
+    "A bright yellow cap that becomes brownish with age and lacks prominent blackish appressed fibrils."
+  ],
+  "where": "mossy or sandy soil with pines, manzanita, aspen",
+  "edibility": "caution",
+  "season": "North America, Europe",
+  "region": [
+    "northern_california"
+  ],
+  "notes": "“Common Name: Man On Horseback”",
+  "lookalikes": [
+    {
+      "species_id": "tricholoma_leucophyllum",
+      "common_name": "",
+      "danger_level": "safe",
+      "distinguishing_features": []
+    }
+  ],
+  "observable_traits": {
+    "habitat": {
+      "substrate": [
+        "soil"
+      ]
+    },
+    "cap": {
+      "shape": [
+        "convex"
+      ],
+      "color_hex": [],
+      "size_range_cm": [
+        3,
+        12
+      ]
+    },
+    "hymenium": {
+      "type": "gills"
+    },
+    "stalk": {
+      "present": true,
+      "ring": false,
+      "volva": false
+    },
+    "flesh": {
+      "color_hex": [],
+      "color_change": "none"
+    },
+    "spore_print": {
+      "color_hex": []
+    },
+    "smell": "none",
+    "bruising": {
+      "bruises": false
+    }
+  },
+  "safety_warnings": []
+}

@@ -1,0 +1,61 @@
+{
+  "id": "inky_cap",
+  "common_name": "Common Inky Cap",
+  "scientific_name": "Coprinopsis atramentaria",
+  "key_features": [
+    "Measuring 3-10 cm in diameter, the greyish or brownish-grey cap is furrowed, initially bell-shaped, and later more convex, splitting at the margin.",
+    "It melts from the outside in.",
+    "The very crowded gills are free;",
+    "they are white at first, then grey or pinkish and turn black and deliquesce.",
+    "The stipe measures 5-17 cm high by 1–2 cm thick, is grey in colour, and lacks a ring."
+  ],
+  "other_features": [],
+  "where": "Coprinopsis atramentaria occurs across the Northern Hemisphere, including Eurasia and North America, and has also been found in South Africa as well as Australia, where it has been recorded from such urban locations as the Royal Botanic Gardens in Sydney and around Lake Torrens. Like many ink caps, it grows in tufts. It is commonly associated with buried wood and is found in grassland, meadows, disturbed ground, and open terrain from late spring to autumn. Fruiting bodies have been known to push their way up through asphalt and even tennis courts. It is also common in urban areas and appears in vacant lots, and tufts of fungi can be quite large and fruit several times a year. If dug up, the mycelium can often be found originating on buried dead wood.",
+  "edibility": "caution",
+  "season": "Unknown",
+  "region": [
+    "northern_california",
+    "pacific_northwest"
+  ],
+  "notes": "Measuring 3-10 cm in diameter, the greyish or brownish-grey cap is furrowed, initially bell-shaped, and later more convex, splitting at the margin. It melts from the outside in. The very crowded gills are free; they are white at first, then grey or pinkish and turn black and deliquesce.\n\nThe stipe measures 5-17 cm high by 1–2 cm thick, is grey in colour, and lacks a ring. In young groups, the stems may be obscured by the caps. The spore print is black and the almond-shaped spores measure 8–11 by 5–6 μm. The flesh is thin and pale grey in colour.",
+  "lookalikes": [],
+  "observable_traits": {
+    "habitat": {
+      "substrate": [
+        "dead_wood",
+        "grass",
+        "soil"
+      ]
+    },
+    "cap": {
+      "shape": [
+        "convex"
+      ],
+      "color_hex": [],
+      "size_range_cm": [
+        0,
+        0
+      ]
+    },
+    "hymenium": {
+      "type": "gills"
+    },
+    "stalk": {
+      "present": true,
+      "ring": false,
+      "volva": false
+    },
+    "flesh": {
+      "color_hex": [],
+      "color_change": "none"
+    },
+    "spore_print": {
+      "color_hex": []
+    },
+    "smell": "none",
+    "bruising": {
+      "bruises": false
+    }
+  },
+  "safety_warnings": []
+}

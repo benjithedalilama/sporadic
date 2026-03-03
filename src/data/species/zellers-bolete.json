@@ -1,0 +1,61 @@
+{
+  "id": "zellers_bolete",
+  "common_name": "Zeller's Bolete",
+  "scientific_name": "Xerocomellus zelleri",
+  "key_features": [
+    "The cap is typically between 3–16 cm in diameter, initially convex but flattening somewhat in maturity.",
+    "It is fleshy, with an uneven velvety surface, and dark brown to nearly black;",
+    "the margin of the cap is a pale cream color.",
+    "Young specimens are covered by a grayish bloom.",
+    "The tubes that comprise the undersurface of the cap (the hymenium) are up to 1.5 cm long and angular, yellow, becoming dirty yellow and finally greenish-yellow;"
+  ],
+  "other_features": [],
+  "where": "This species grows solitarily or in small groups on the ground or in forest duff in mature coniferous forests, occasionally abundant on grassy edges of the forest, rarely on badly decayed conifer logs. It is an ectomycorrhizal mushroom, meaning that the fungal hyphae form sheaths around the rootlets of certain trees, exchanging nutrients with them in a mutualistic relationship. The fungus associates with alder, poplar and other hardwoods, and has been shown in laboratory culture to form ectomycorrhizae with Western Hemlock (Tsuga heterophylla). However, the fungus may have saprobic tendencies, as it has been noted to grow under California Redwood (sometimes in the rotted wood of old trunks), a tree not known to form mycorrizhae. It is known to form long rhizomorphs (aggregations of hyphae that resemble roots), and has been noted to be more abundant in sites with buried wood than without. In British Columbia, it occurs from summer to early winter, although it also appears infrequently in early spring. In California, the mushroom often fruits after the rainy period in autumn through to March or April. The dark coloring of the cap make this species difficult to notice, \"unless a glimpse of the yellow hymenium is obtained\". Fruit bodies are eaten by the American shrew-mole.\n\nXerocomellus zelleri is distributed in North America in the Pacific Northwest south to California and Mexico. In Mexico, it has been reported in high-altitude cloud forests of Mexican Beech (Fagus mexicana), a rare and endangered habitat. It has also been reported from Tibet, but this may be based on a misidentification.",
+  "edibility": "caution",
+  "season": "Unknown",
+  "region": [
+    "northern_california",
+    "pacific_northwest"
+  ],
+  "notes": "The cap is typically between 3–16 cm in diameter, initially convex but flattening somewhat in maturity. It is fleshy, with an uneven velvety surface, and dark brown to nearly black; the margin of the cap is a pale cream color. Young specimens are covered by a grayish bloom.\n\n\n\nThe tubes that comprise the undersurface of the cap (the hymenium) are up to 1.5 cm long and angular, yellow, becoming dirty yellow and finally greenish-yellow; there are 1–2 pores per millimeter on the hymenium surface. They may turn slightly brownish when exposed to the air for a time. The flesh is yellow to dirty yellow, up to 1.5 cm thick, and inconsistently bruises blue when cut or broken. The stem is up to 12 cm tall, 1–3 cm thick, and swollen toward the base. The stem surface is red or yellowish with red lines, often white or yellow at the base, and solid (that is, not hollow), with fibrous flesh; in maturity the stem ages to yellowish-red to dark red. The spore print is olive-brown, with one source noting that it may be juicy.\n\nThe spores are ellipsoid in shape, smooth, and have dimensions of 12–16 by 4–6 μm, although occasionally there will be some \"giant spores\" with lengths of up to 24 μm. The basidia, the spore-bearing cells, are 26–35 by 9.5–12 μm, and four-spored. The cystidia are roughly cylindrical and thin-walled, with dimensions of 38–77 by 5.5–14.8 μm. There are no clamp connections present in the hyphae. The fruit body tissue stains a greenish color when a drop of ammonia solution is applied.",
+  "lookalikes": [],
+  "observable_traits": {
+    "habitat": {
+      "substrate": [
+        "soil",
+        "grass",
+        "dead_wood"
+      ]
+    },
+    "cap": {
+      "shape": [
+        "convex"
+      ],
+      "color_hex": [],
+      "size_range_cm": [
+        0,
+        0
+      ]
+    },
+    "hymenium": {
+      "type": "pores"
+    },
+    "stalk": {
+      "present": true,
+      "ring": false,
+      "volva": false
+    },
+    "flesh": {
+      "color_hex": [],
+      "color_change": "none"
+    },
+    "spore_print": {
+      "color_hex": []
+    },
+    "smell": "none",
+    "bruising": {
+      "bruises": false
+    }
+  },
+  "safety_warnings": []
+}

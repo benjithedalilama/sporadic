@@ -1,0 +1,59 @@
+{
+  "id": "admirable_bolete",
+  "common_name": "Admirable Bolete",
+  "scientific_name": "Aureoboletus mirabilis",
+  "key_features": [
+    "The caps of the fruit bodies are up to 15 cm in diameter, red or brownish-red in color, initially convex but flattening out as they develop.",
+    "The cap is fleshy, with a rough surface that is slippery or slimy in young specimens, or in moist environments.",
+    "Older specimens generally have dry and velvety cap surfaces.",
+    "The texture of the cap surface is rough, at first because of flattened-down (appressed) fibrils, and later with bent-back (recurved) scales or sometimes with cracked rough patches that resemble dried cracked mud.",
+    "Young specimens may have a small flap of thin tissue attached to the margin or edge of the cap, remnants of a reduced partial veil."
+  ],
+  "other_features": [],
+  "where": "The fruit bodies grow solitarily, scattered, or sometimes in small groups on the ground or on well-decayed conifer logs, especially of western and mountain hemlock, but occasionally also Douglas-fir and western red cedar. The fungus is strongly suspected to form mycorrhizal associations with hemlock, although standard attempts at growing B. mirabilis mycorrhizae in laboratory culture have failed. Although fruit bodies are sometimes found growing on logs with advanced brown cubical rot—a trait suggestive of cellulose-decomposing saprobic fungi—the rotten wood harboring the fungi typically contains abundant conifer roots. It has been suggested that B. mirabilis has specifically adapted to this niche to reduce competition for nutrients with other mycorrhizal fungi, and further, that the inability to culture mycorrhizae in the lab using standard techniques may be because certain physical or chemical characteristics of the wood with brown cubical rot are required for fungal growth.\n\nAureoboletus mirabilis, which usually appears from late summer to autumn, is distributed in the hemlock forests of the Pacific Coast Ranges from Northern California to Alaska, the Cascade Range, as well as in interior forests such as in Manitoba. It has a disjunct distribution, as it has been also been collected in Japan and Taiwan.",
+  "edibility": "edible",
+  "season": "Unknown",
+  "region": [
+    "northern_california",
+    "pacific_northwest"
+  ],
+  "notes": "The caps of the fruit bodies are up to 15 cm in diameter, red or brownish-red in color, initially convex but flattening out as they develop. The cap is fleshy, with a rough surface that is slippery or slimy in young specimens, or in moist environments. Older specimens generally have dry and velvety cap surfaces. The texture of the cap surface is rough, at first because of flattened-down (appressed) fibrils, and later with bent-back (recurved) scales or sometimes with cracked rough patches that resemble dried cracked mud. Young specimens may have a small flap of thin tissue attached to the margin or edge of the cap, remnants of a reduced partial veil. The surface is covered with tufts of soft woolly hairs, and has persistent papillae.\n\nThe tubes underneath the cap are up to 2.5 cm long, and are initially pale yellowish before becoming greenish-yellow with age, or mustard-yellow if injured. The pores have diameters of 1–2 mm. The flesh can be pale pink, yellow, or white in color, sometimes with hints of blue, and is usually red just beneath the surface. The flesh is firm but watery, thick, and either not changing color or becoming deeper yellow with bruising. It is 1 to 1.5 cm thick at the junction of the stem with the cap.\n\nThe stem is up to 18 cm long, usually thickest at the base and tapering upward, up to 4 cm thick below and 0.5 to 1 cm at the apex. It typically starts out with a bulbous shape but becomes more equal in width throughout as it matures. The surface is dry, often roughened and pitted, and with a network of grooves or ridges (striations) or reticulations near the top of the stem. It is about the same color as the cap, but will bruise to a darker reddish-brown near the base. The stem is solid (that is, not hollow), and its flesh pale purplish at the top, but yellowish below. Mycelium at the base of the stem is also yellow.",
+  "lookalikes": [],
+  "observable_traits": {
+    "habitat": {
+      "substrate": [
+        "soil"
+      ]
+    },
+    "cap": {
+      "shape": [
+        "convex"
+      ],
+      "color_hex": [],
+      "size_range_cm": [
+        0,
+        0
+      ]
+    },
+    "hymenium": {
+      "type": "pores"
+    },
+    "stalk": {
+      "present": true,
+      "ring": false,
+      "volva": false
+    },
+    "flesh": {
+      "color_hex": [],
+      "color_change": "none"
+    },
+    "spore_print": {
+      "color_hex": []
+    },
+    "smell": "none",
+    "bruising": {
+      "bruises": false
+    }
+  },
+  "safety_warnings": []
+}

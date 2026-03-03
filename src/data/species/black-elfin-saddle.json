@@ -1,0 +1,56 @@
+{
+  "id": "black_elfin_saddle",
+  "common_name": "Black Elfin Saddle",
+  "scientific_name": "Helvella atra",
+  "key_features": [
+    "The gray mushroom has a saddle-shaped cap, up to 2 cm tall and wide.",
+    "The stalk is up to 3.5 cm long and 5 mm thick."
+  ],
+  "other_features": [],
+  "where": "This species has been found in China and Japan. It is listed in A Field Guide to Mushrooms of the Carolinas and has been reported on iNaturalist as having been found once in western North Carolina and across similar latitudes, including several times across the Eastern US, in Europe, Russia, etc.",
+  "edibility": "caution",
+  "season": "Unknown",
+  "region": [
+    "northern_california",
+    "pacific_northwest"
+  ],
+  "notes": "The gray mushroom has a saddle-shaped cap, up to 2 cm tall and wide. The stalk is up to 3.5 cm long and 5 mm thick.",
+  "lookalikes": [],
+  "observable_traits": {
+    "habitat": {
+      "substrate": [
+        "soil"
+      ]
+    },
+    "cap": {
+      "shape": [
+        "convex"
+      ],
+      "color_hex": [],
+      "size_range_cm": [
+        0,
+        0
+      ]
+    },
+    "hymenium": {
+      "type": "smooth"
+    },
+    "stalk": {
+      "present": true,
+      "ring": false,
+      "volva": false
+    },
+    "flesh": {
+      "color_hex": [],
+      "color_change": "none"
+    },
+    "spore_print": {
+      "color_hex": []
+    },
+    "smell": "none",
+    "bruising": {
+      "bruises": false
+    }
+  },
+  "safety_warnings": []
+}

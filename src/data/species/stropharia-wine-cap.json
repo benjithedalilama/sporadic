@@ -1,0 +1,59 @@
+{
+  "id": "stropharia_wine_cap",
+  "common_name": "Wine Cap Stropharia",
+  "scientific_name": "Stropharia rugosoannulata",
+  "key_features": [
+    "The mushroom can grow to 20 cm high with a reddish-brown convex to flattening cap up to 30 cm across, the size leading to another colloquial name godzilla mushroom.",
+    "The gills are typically adnate, initially pale, then grey and finally dark purple-brown in colour.",
+    "The spore print is dark purple-brown to black.",
+    "The firm flesh is white, as is the tall stem, which bears a wrinkled ring."
+  ],
+  "other_features": [],
+  "where": "Wood mulch, sawdust",
+  "edibility": "edible",
+  "season": "widely distributed",
+  "region": [
+    "northern_california",
+    "pacific_northwest"
+  ],
+  "notes": "Current Name: Stropharia rugosoannulata Farl. ex Murrill, Mycologia 14: 139 Synonymy: Geophila rugosoannulata (Farl. ex Murrill) Kühner & Romagn., Fl. Analyt. Champ. Supér. (Paris): 336 Naematoloma ferrei (Bres.) Singer, Lilloa 22: 503 Naematoloma rugosoannulatum (Farl. ex Murrill) S. Ito, Mycol. Fl. Japan 2: 337 Naematoloma rugosoannulatum (Farl. ex Murrill) S. Ito, Mycol. Fl. Japan 2: 337 f. rugosoannulatum Psilocybe rugosoannulata (Farl. ex Murrill) Noordel., Persoonia 16: 129 Stropharia ferrii Bres., Stud. Trent., ser. 2 7: 4 Stropharia rugosoannulata Farl. ex Murrill, Mycologia 14: 139 f. rugosoannulata Wine Cap",
+  "lookalikes": [],
+  "observable_traits": {
+    "habitat": {
+      "substrate": [
+        "dead_wood"
+      ]
+    },
+    "cap": {
+      "shape": [
+        "convex"
+      ],
+      "color_hex": [],
+      "size_range_cm": [
+        0,
+        0
+      ]
+    },
+    "hymenium": {
+      "type": "gills",
+      "gill_attachment": "attached"
+    },
+    "stalk": {
+      "present": true,
+      "ring": true,
+      "volva": false
+    },
+    "flesh": {
+      "color_hex": [],
+      "color_change": "none"
+    },
+    "spore_print": {
+      "color_hex": []
+    },
+    "smell": "none",
+    "bruising": {
+      "bruises": false
+    }
+  },
+  "safety_warnings": []
+}

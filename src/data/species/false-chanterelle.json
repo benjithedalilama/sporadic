@@ -1,0 +1,56 @@
+{
+  "id": "false_chanterelle",
+  "common_name": "False Chanterelle",
+  "scientific_name": "Hygrophoropsis aurantiaca",
+  "key_features": [
+    "The decurrent gill-like structures are narrow and forked, which is a distinctive and distinguishing feature."
+  ],
+  "other_features": [],
+  "where": "Hygrophoropsis aurantiaca is a widely distributed species. In Europe and North America, it is found in both hardwood and conifer forests, as well as heathland, in summer and autumn. In North America, it can be found from July–October to the east and September–January on the West Coast. It can be found in Central and South America, and Mexico, where it is common in coniferous forests. It has also been recorded in northern Asia, Australia and New Zealand. Populations in California represent a complex of undescribed species that are collectively referred to as Hygrophoropsis aurantiaca sensu lato.\n\nIt fruits from the ground or from decaying wood, on burned areas in forests, and is often found near fallen trees and tree stumps. The fungus can also grow on woodchips used in gardening and landscaping, and so it also appears on roadsides and other locations where this material is used. Fruit bodies occur singly to scattered, or in clusters, and can be very abundant. Generally considered a dry weather mushroom, it can be plentiful when other mushrooms are scarce.\n\nA saprophytic fungus, H. aurantiaca obtains nutrients from forest litter and decomposing wood, causing a brown rot on the wood upon which it grows.\n\nH. aurantiaca secretes large amounts of oxalic acid, a reducing agent and relatively strong acid. This stimulates weathering of the humus layer of forest soil, and influences the solubility and turnover of nutrients (particularly phosphorus and nitrogen), which in turn affects their availability for use by forest trees.",
+  "edibility": "toxic",
+  "season": "Unknown",
+  "region": [
+    "northern_california",
+    "pacific_northwest"
+  ],
+  "notes": "The species has a golden-orange cap ranging from 2-10 cm in diameter, initially convex but becoming funnel-shaped as the mushroom matures. The cap margin, which remains rolled in a little, becomes wavy or lobed in age. The cap surface is covered with a fine down. The decurrent gill-like structures are narrow and forked, which is a distinctive and distinguishing feature. They are generally a more intense shade of orange than the cap. Along the stipe, the gills may be slightly crimped. The orange stipe is 1.5-8 cm tall and 0.5-1 cm thick, and lacks a ring. It often has a darker, brownish, base. The ability to form sclerotia (compact masses of hardened fungal mycelium) has been documented for H. aurantiaca in laboratory studies. These structures contain glycogen and protein that may be used as food reserves during spore germination.\n\nThe soft, thin flesh ranges from white to yellowish to golden-orange. It has an odour and taste described variously as indistinct, or unpleasant and earthy. The spore print is white to cream. The oval spores are 5.5–7 by 4–4.5 micrometres (μm), with walls that tend to thicken in age. The spores are cyanophilous, meaning they will readily stain dark blue in methyl blue solution. Staining with Melzer's reagent often produces a dextrinoid (reddish-brown) colour reaction. Basidia (spore-bearing cells) measure 25–40 by 5–8 μm, and can be two-, three-, or four-spored. Cystidia (large sterile cells on the hymenium) are absent. The cap cuticle is in the form of a trichoderm, where the outermost hyphae are roughly parallel, like hairs, perpendicular to the cap surface. These hyphae are 4–15 μm in diameter, and contain intracellular pigments that impart an orange-brown to yellow-brown colouring to the cells. Clamp connections are present in the hyphae.\n\nTeratological (developmentally abnormal) forms of H. aurantiaca have been reported to occur in the United Kingdom. The fruit bodies of these specimens were club-shaped with a wrinkled upper surface of convoluted gill tissue. The overall morphology of these forms somewhat resembles species of Clavariadelphus. Although the cause of this abnormal development is not known with certainty, environmental pollutants or virus infection have been suggested as contributing factors.",
+  "lookalikes": [],
+  "observable_traits": {
+    "habitat": {
+      "substrate": [
+        "dead_wood",
+        "soil"
+      ]
+    },
+    "cap": {
+      "shape": [
+        "convex"
+      ],
+      "color_hex": [],
+      "size_range_cm": [
+        0,
+        0
+      ]
+    },
+    "hymenium": {
+      "type": "gills"
+    },
+    "stalk": {
+      "present": true,
+      "ring": false,
+      "volva": false
+    },
+    "flesh": {
+      "color_hex": [],
+      "color_change": "none"
+    },
+    "spore_print": {
+      "color_hex": []
+    },
+    "smell": "none",
+    "bruising": {
+      "bruises": false
+    }
+  },
+  "safety_warnings": []
+}

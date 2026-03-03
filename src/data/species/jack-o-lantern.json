@@ -1,0 +1,61 @@
+{
+  "id": "jack_o_lantern",
+  "common_name": "Western Jack O'Lantern",
+  "scientific_name": "Omphalotus olivascens",
+  "key_features": [
+    "The cap is 4-18 cm wide.",
+    "The stalks are 4-15 cm long and 1-4 cm wide.",
+    "The spores are white to pale yellow."
+  ],
+  "other_features": [],
+  "where": "It is endemic to the North American west coast, namely the California Floristic Province.\n\nA saprobe or parasite, O. olivascens is usually found on oak or Eucalyptus, rarely on other hosts.\n\nOmphalotus species cause a white rot by breaking down lignin in their tree hosts.",
+  "edibility": "toxic",
+  "season": "Unknown",
+  "region": [
+    "northern_california"
+  ],
+  "notes": "Common Name: Jack-O-Lantern Mushroom",
+  "lookalikes": [],
+  "observable_traits": {
+    "habitat": {
+      "substrate": [
+        "soil"
+      ]
+    },
+    "cap": {
+      "shape": [
+        "convex"
+      ],
+      "color_hex": [],
+      "size_range_cm": [
+        0,
+        0
+      ]
+    },
+    "hymenium": {
+      "type": "gills"
+    },
+    "stalk": {
+      "present": true,
+      "ring": false,
+      "volva": false
+    },
+    "flesh": {
+      "color_hex": [],
+      "color_change": "none"
+    },
+    "spore_print": {
+      "color_hex": []
+    },
+    "smell": "none",
+    "bruising": {
+      "bruises": false
+    }
+  },
+  "safety_warnings": [
+    "TOXIC: Causes severe gastrointestinal distress",
+    "Orange color and growth on wood help distinguish it from Chanterelles",
+    "True gills (vs. Chanterelle's false gills/ridges) are the key difference",
+    "Bioluminescent gills glow faintly in the dark"
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "id": "morel",
+  "common_name": "Black Morel",
+  "scientific_name": "Morchella elata",
+  "key_features": [
+    "Morchella elata has operculate asci (i.e., asci opening by an apical lid to discharge the spores).",
+    "It further has unicellular hyaline ascospores with polar oil droplets.",
+    "Despite the fact that many interpretations of M.",
+    "elata exist throughout the years, most authors agree that Fries' original concept refers to a species with dark, conical ascocarps and more or less parallel vertical ridges, with horizontal interconnecting ridges arranged in a \"ladderlike\" pattern."
+  ],
+  "other_features": [],
+  "where": "Unknown",
+  "edibility": "choice",
+  "season": "Unknown",
+  "region": [
+    "northern_california",
+    "pacific_northwest"
+  ],
+  "notes": "Morchella elata has operculate asci (i.e., asci opening by an apical lid to discharge the spores). It further has unicellular hyaline ascospores with polar oil droplets.\n\nDespite the fact that many interpretations of M. elata exist throughout the years, most authors agree that Fries' original concept refers to a species with dark, conical ascocarps and more or less parallel vertical ridges, with horizontal interconnecting ridges arranged in a \"ladderlike\" pattern.",
+  "lookalikes": [],
+  "observable_traits": {
+    "habitat": {
+      "substrate": [
+        "soil"
+      ]
+    },
+    "cap": {
+      "shape": [
+        "convex"
+      ],
+      "color_hex": [],
+      "size_range_cm": [
+        0,
+        0
+      ]
+    },
+    "hymenium": {
+      "type": "smooth"
+    },
+    "stalk": {
+      "present": true,
+      "ring": false,
+      "volva": false
+    },
+    "flesh": {
+      "color_hex": [],
+      "color_change": "none"
+    },
+    "spore_print": {
+      "color_hex": []
+    },
+    "smell": "none",
+    "bruising": {
+      "bruises": false
+    }
+  },
+  "safety_warnings": []
+}

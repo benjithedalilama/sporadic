@@ -1,0 +1,335 @@
+{
+  "_comment": "Mycologist-reviewed corrections for auto-generated species data. Applied by apply-corrections.ts.",
+
+  "edibility": {
+    "destroying-angel": "deadly",
+    "death-angel": "deadly",
+    "deadly-galerina": "deadly",
+    "deadly-webcap": "deadly",
+    "panther-cap": "toxic",
+    "amanita-smithiana": "toxic",
+    "gemmed-amanita": "toxic",
+    "amanita-muscaria-var-guessowii": "toxic",
+    "fly-agaric-var-formosa": "toxic",
+    "false-morel": "toxic",
+    "green-spored-parasol": "toxic",
+    "ivory-funnel": "toxic",
+    "jack-o-lantern": "toxic",
+    "satans-bolete": "toxic",
+    "yellow-stainer": "toxic",
+    "angel-wings": "toxic",
+    "brown-roll-rim": "toxic",
+    "earthball": "toxic",
+    "liberty-cap": "psychoactive",
+    "fairy-ring": "edible",
+    "witchs-butter": "edible",
+    "king-bolete": "choice",
+    "porcini": "choice",
+    "penny-bun": "choice",
+    "morel": "choice",
+    "yellow-morel": "choice",
+    "lions-mane": "choice",
+    "hedgehog-mushroom": "edible",
+    "chicken-of-the-woods": "edible",
+    "matsutake": "choice",
+    "chanterelle-white": "choice",
+    "black-trumpet": "choice",
+    "horn-of-plenty": "choice",
+    "meadow-mushroom": "edible",
+    "horse-mushroom": "edible",
+    "prince-mushroom": "edible",
+    "hen-of-the-woods": "choice",
+    "maitake": "choice",
+    "winter-chanterelle": "edible",
+    "yellowfoot": "edible",
+    "parasol-mushroom": "edible",
+    "shaggy-mane": "edible",
+    "stropharia-wine-cap": "edible",
+    "velvet-shank": "edible",
+    "enoki-wild": "edible",
+    "saffron-milk-cap": "edible",
+    "delicious-milky-cap": "edible",
+    "candy-cap": "edible",
+    "wood-blewit": "edible",
+    "bay-bolete": "edible",
+    "birch-bolete": "edible",
+    "admirable-bolete": "edible",
+    "slippery-jack": "edible",
+    "short-stemmed-slippery-jack": "edible",
+    "coral-tooth": "edible",
+    "bears-head": "edible",
+    "giant-puffball": "edible",
+    "western-giant-puffball": "edible",
+    "common-puffball": "edible",
+    "gem-studded-puffball": "edible",
+    "pear-shaped-puffball": "edible",
+    "cauliflower-mushroom": "edible",
+    "western-cauliflower": "edible",
+    "wood-ear": "edible",
+    "cloud-ear": "edible",
+    "nameko": "edible",
+    "shiitake-wild": "edible",
+    "half-free-morel": "edible",
+    "paddy-straw": "edible",
+    "honey-mushroom": "edible",
+    "cinnabar-chanterelle": "edible",
+    "pig-ear": "edible",
+    "lobster-mushroom": "edible",
+    "shrimp-russula": "edible",
+    "milky-cap-indigo": "edible"
+  },
+
+  "ring_true": [
+    "destroying-angel",
+    "death-angel",
+    "panther-cap",
+    "amanita-smithiana",
+    "amanita-muscaria-var-guessowii",
+    "fly-agaric-var-formosa",
+    "gemmed-amanita",
+    "coccora",
+    "deadly-galerina",
+    "honey-mushroom",
+    "parasol-mushroom",
+    "shaggy-parasol",
+    "green-spored-parasol",
+    "meadow-mushroom",
+    "horse-mushroom",
+    "prince-mushroom",
+    "yellow-stainer",
+    "slippery-jack",
+    "stropharia-wine-cap",
+    "dung-roundhead",
+    "old-man-of-the-woods"
+  ],
+
+  "volva_true": [
+    "destroying-angel",
+    "death-angel",
+    "panther-cap",
+    "amanita-smithiana",
+    "amanita-muscaria-var-guessowii",
+    "fly-agaric-var-formosa",
+    "gemmed-amanita",
+    "coccora",
+    "amanita-velosa",
+    "paddy-straw"
+  ],
+
+  "hymenium": {
+    "pores": [
+      "admirable-bolete", "aspen-bolete", "bay-bolete", "birch-bolete",
+      "butter-bolete", "chicken-fat-suillus", "king-bolete", "old-man-of-the-woods",
+      "painted-bolete", "penny-bun", "porcini", "satans-bolete",
+      "short-stemmed-slippery-jack", "slippery-jack", "spring-king",
+      "western-painted-suillus", "zellers-bolete",
+      "artists-conk", "berkley-polypore", "birch-polypore", "chaga",
+      "chicken-of-the-woods", "dyers-polypore", "hen-of-the-woods",
+      "maitake", "red-belted-conk", "reishi", "tinder-conk", "turkey-tail"
+    ],
+    "ridges": [
+      "black-trumpet", "chanterelle-white", "cinnabar-chanterelle",
+      "horn-of-plenty", "winter-chanterelle", "yellowfoot",
+      "scaly-chanterelle", "woolly-chanterelle",
+      "pig-ear", "woolly-gomphus"
+    ],
+    "teeth": [
+      "bears-head", "bleeding-tooth", "coral-tooth", "hawks-wing",
+      "hedgehog-mushroom", "lions-mane", "ochre-spreading-tooth",
+      "toothed-jelly"
+    ],
+    "smooth": [
+      "morel", "yellow-morel", "half-free-morel",
+      "false-morel", "brain-mushroom",
+      "elfin-saddle", "black-elfin-saddle", "white-saddle",
+      "orange-peel"
+    ],
+    "none": [
+      "common-puffball", "gem-studded-puffball", "giant-puffball",
+      "pear-shaped-puffball", "pestle-puffball", "western-giant-puffball",
+      "earthball", "earthstar",
+      "cauliflower-coral", "conifer-coral", "coral-mushroom",
+      "crested-coral", "golden-coral", "golden-spindles",
+      "purple-coral", "purple-fairy-club",
+      "cloud-ear", "wood-ear", "witchs-butter",
+      "stinkhorn", "carbon-antlers", "dead-mans-fingers",
+      "cauliflower-mushroom", "western-cauliflower",
+      "lobster-mushroom"
+    ]
+  },
+
+  "gill_attachment": {
+    "free": [
+      "destroying-angel", "death-angel", "panther-cap",
+      "amanita-smithiana", "amanita-muscaria-var-guessowii",
+      "fly-agaric-var-formosa", "gemmed-amanita", "coccora",
+      "amanita-velosa", "parasol-mushroom", "shaggy-parasol",
+      "green-spored-parasol", "meadow-mushroom", "horse-mushroom",
+      "prince-mushroom", "yellow-stainer", "paddy-straw",
+      "shaggy-mane"
+    ],
+    "attached": [
+      "honey-mushroom", "deadly-galerina", "fairy-ring",
+      "stropharia-wine-cap", "dung-roundhead",
+      "wood-blewit", "candy-cap", "saffron-milk-cap",
+      "delicious-milky-cap", "milky-cap-indigo",
+      "shrimp-russula"
+    ]
+  },
+
+  "smell": {
+    "candy-cap": "maple",
+    "matsutake": "spicy",
+    "horse-mushroom": "anise",
+    "prince-mushroom": "almond",
+    "meadow-mushroom": "mushroomy",
+    "yellow-stainer": "chemical"
+  },
+
+  "substrate": {
+    "amanita-smithiana": ["soil"],
+    "destroying-angel": ["soil"],
+    "death-angel": ["soil"],
+    "panther-cap": ["soil"],
+    "gemmed-amanita": ["soil"],
+    "amanita-muscaria-var-guessowii": ["soil"],
+    "fly-agaric-var-formosa": ["soil"],
+    "coccora": ["soil"],
+    "amanita-velosa": ["soil"],
+    "artists-conk": ["dead_wood", "living_wood"],
+    "bears-head": ["dead_wood"],
+    "birch-polypore": ["dead_wood"],
+    "chaga": ["living_wood"],
+    "cloud-ear": ["dead_wood"],
+    "hen-of-the-woods": ["dead_wood", "living_wood"],
+    "maitake": ["dead_wood", "living_wood"],
+    "lions-mane": ["dead_wood", "living_wood"],
+    "chicken-of-the-woods": ["dead_wood", "living_wood"],
+    "turkey-tail": ["dead_wood"],
+    "reishi": ["dead_wood", "living_wood"],
+    "honey-mushroom": ["dead_wood", "living_wood"],
+    "wood-ear": ["dead_wood"],
+    "coral-tooth": ["dead_wood"],
+    "red-belted-conk": ["dead_wood"],
+    "tinder-conk": ["dead_wood", "living_wood"],
+    "dyers-polypore": ["dead_wood"],
+    "berkley-polypore": ["dead_wood", "living_wood"]
+  },
+
+  "safety_warnings": {
+    "destroying-angel": [
+      "DEADLY: Contains amatoxins — even a single cap can be fatal",
+      "Symptoms may be delayed 6-12 hours, giving a false sense of safety",
+      "Causes irreversible liver and kidney failure",
+      "No antidote exists — immediate emergency medical treatment is critical",
+      "Can be confused with edible Agaricus species, Volvariella, or puffball buttons"
+    ],
+    "death-angel": [
+      "DEADLY: Contains amatoxins — even a small amount can be fatal",
+      "Symptoms delayed 6-12 hours after ingestion",
+      "Causes irreversible liver and kidney failure",
+      "No antidote — seek emergency medical care immediately if ingestion is suspected",
+      "Closely resembles edible button mushrooms and meadow mushrooms when young"
+    ],
+    "deadly-galerina": [
+      "DEADLY: Contains amatoxins identical to those in Death Cap and Destroying Angel",
+      "Small size makes it easy to overlook or confuse with edible species",
+      "Often grows alongside edible species on the same log",
+      "Can be confused with Honey Mushrooms, Kuehneromyces, or Psilocybe species",
+      "Even a few caps can cause fatal liver failure"
+    ],
+    "deadly-webcap": [
+      "DEADLY: Contains orellanine, which causes irreversible kidney failure",
+      "Symptoms may be delayed 2-17 days after ingestion",
+      "No effective antidote — may require kidney transplant or lifelong dialysis",
+      "Can be confused with edible Cortinarius or Chanterelle species"
+    ],
+    "panther-cap": [
+      "TOXIC: Contains ibotenic acid and muscimol — more potent than Fly Agaric",
+      "Causes severe gastrointestinal and neurological symptoms",
+      "Can be confused with the edible Blusher (Amanita rubescens)",
+      "Distinguished from Blusher by lack of reddening when cut"
+    ],
+    "amanita-smithiana": [
+      "TOXIC: Causes acute kidney failure requiring hospitalization",
+      "Can be confused with Matsutake and other white Amanita species",
+      "Symptoms include severe gastrointestinal distress followed by kidney damage",
+      "Found in Pacific Northwest conifer forests — same habitat as Matsutake"
+    ],
+    "gemmed-amanita": [
+      "TOXIC: Contains ibotenic acid and muscimol",
+      "Causes gastrointestinal and neurological symptoms",
+      "Can be confused with edible Amanita species",
+      "The pale yellowish cap with white warts can resemble Amanita calyptroderma"
+    ],
+    "amanita-muscaria-var-guessowii": [
+      "TOXIC: Contains ibotenic acid and muscimol",
+      "Yellow to orange cap distinguishes it from the red var. muscaria",
+      "Causes nausea, vomiting, confusion, and delirium",
+      "Do not consume — poisoning requires medical attention"
+    ],
+    "fly-agaric-var-formosa": [
+      "TOXIC: Contains ibotenic acid and muscimol",
+      "Yellow-orange cap color can cause confusion with edible species",
+      "Causes nausea, vomiting, confusion, and delirium",
+      "Do not consume — poisoning requires medical attention"
+    ],
+    "false-morel": [
+      "TOXIC: Contains gyromitrin, which metabolizes to monomethylhydrazine (rocket fuel)",
+      "Can cause liver failure and death in severe cases",
+      "Brain-like wrinkled cap distinguishes it from true morels (which have honeycomb pits)",
+      "Some people eat them after special preparation, but this is NOT recommended"
+    ],
+    "green-spored-parasol": [
+      "TOXIC: The most commonly consumed poisonous mushroom in North America",
+      "Causes severe gastrointestinal distress (vomiting, diarrhea, cramps)",
+      "Green spore print distinguishes it from edible parasol species",
+      "Often found on lawns and in parks — easily mistaken for edible species"
+    ],
+    "ivory-funnel": [
+      "TOXIC: Contains muscarine, which affects the nervous system",
+      "Causes profuse sweating, salivation, tears, and gastrointestinal distress",
+      "Small white cap can be confused with edible Fairy Ring mushrooms",
+      "Often grows in the same grassy habitats as edible species"
+    ],
+    "jack-o-lantern": [
+      "TOXIC: Causes severe gastrointestinal distress",
+      "Orange color and growth on wood help distinguish it from Chanterelles",
+      "True gills (vs. Chanterelle's false gills/ridges) are the key difference",
+      "Bioluminescent gills glow faintly in the dark"
+    ],
+    "satans-bolete": [
+      "TOXIC: Causes severe gastrointestinal distress",
+      "Red pore surface and blue staining when cut are distinctive",
+      "Do not consume any bolete with red pores as a precaution"
+    ],
+    "yellow-stainer": [
+      "TOXIC: Causes gastrointestinal distress in most people",
+      "Chrome yellow staining at the cap margin and stipe base when cut or bruised",
+      "Unpleasant chemical/ink-like smell, especially when cooking",
+      "Commonly confused with Meadow Mushroom and Horse Mushroom"
+    ],
+    "angel-wings": [
+      "TOXIC: Linked to fatal encephalopathy in Japan (2004)",
+      "Risk appears highest for people with pre-existing kidney conditions",
+      "White, thin, shelf-like growth on dead conifers",
+      "Previously considered edible but now classified as toxic"
+    ],
+    "brown-roll-rim": [
+      "TOXIC: Causes potentially fatal autoimmune hemolytic anemia with repeated consumption",
+      "Toxicity is cumulative — may seem safe after first consumption",
+      "Inrolled cap margin is distinctive",
+      "Previously eaten in Eastern Europe but now known to be dangerous"
+    ],
+    "earthball": [
+      "TOXIC: Causes gastrointestinal distress",
+      "Thick, tough rind and dark interior distinguish it from edible puffballs",
+      "Can be confused with puffballs — always cut open to check interior"
+    ],
+    "liberty-cap": [
+      "PSYCHOACTIVE: Contains psilocybin and psilocin — possession is illegal in most jurisdictions",
+      "Distinctive pointed cap with a small nipple-like umbo",
+      "Can be confused with several toxic small brown mushrooms (LBMs)"
+    ]
+  }
+}

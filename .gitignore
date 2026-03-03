@@ -39,3 +39,8 @@ yarn-error.*
 # generated native folders
 /ios
 /android
+
+# Pipeline
+pipeline/cache/
+pipeline/reports/
+pipeline/dist/

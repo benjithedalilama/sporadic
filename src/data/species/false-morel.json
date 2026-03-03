@@ -1,0 +1,64 @@
+{
+  "id": "false_morel",
+  "common_name": "False Morel",
+  "scientific_name": "Gyromitra esculenta",
+  "key_features": [
+    "Resembling a brain, the irregularly shaped cap may be 12 cm or more high and wide.",
+    "Initially smooth, it becomes progressively more wrinkled as it grows and ages.",
+    "The cap is brownish, and can variously be shaded reddish, chestnut, purplish, or golden.",
+    "It darkens to black in age.",
+    "Specimens from California may have more reddish-brown caps."
+  ],
+  "other_features": [],
+  "where": "G. esculenta grows on sandy soil in temperate coniferous forest and occasionally in deciduous woodlands. Among conifers it is mostly found under pines (Pinus spp.), but also sometimes under aspens (Populus spp.). The hunting period is from April to July, earlier than for other species, and the fungus may even sprout up with the melting snow. It can be abundant in some years and rare in others. The mushroom is more commonly found in places where ground has been disturbed, such as openings, rivulets, washes, timber clearings, plowed openings, forest fire clearings, and roadsides. Enthusiasts in Finland have been reported burying newspaper inoculated with the fungus in the ground in autumn and returning the following spring to collect mushrooms.\n\nAlthough more abundant in montane and northern coniferous woodlands such as the Sierra Nevada and the Cascade Range in northwestern North America, Gyromitra esculenta is found widely across the continent, as far south as Mexico. It is also common in Central Europe, less abundant in the east, and more in montane areas than lowlands. It has been recorded from Northern Ireland, from Uşak Province in Western Turkey, and from the vicinity of Kaş in the Antalya Province of Turkey's southern coast.",
+  "edibility": "toxic",
+  "season": "Unknown",
+  "region": [
+    "northern_california",
+    "pacific_northwest"
+  ],
+  "notes": "Resembling a brain, the irregularly shaped cap may be 12 cm or more high and wide. Initially smooth, it becomes progressively more wrinkled as it grows and ages. The cap is brownish, and can variously be shaded reddish, chestnut, purplish, or golden. It darkens to black in age. Specimens from California may have more reddish-brown caps. Attached to the cap at several points, the stipe is 3-6 cm high and 1-5 cm wide. G. esculenta has been reported to have a solid stipe whereas those of true morels (Morchella spp.) are hollow, although a modern source says it is hollow as well. The smell can be pleasant and has been described as fruity, and the fungus is mild-tasting.\n\nThe spore print is whitish, with transparent spores that are elliptical and 17–22 μm in length.",
+  "lookalikes": [],
+  "observable_traits": {
+    "habitat": {
+      "substrate": [
+        "soil"
+      ]
+    },
+    "cap": {
+      "shape": [
+        "convex"
+      ],
+      "color_hex": [],
+      "size_range_cm": [
+        0,
+        0
+      ]
+    },
+    "hymenium": {
+      "type": "smooth"
+    },
+    "stalk": {
+      "present": true,
+      "ring": false,
+      "volva": false
+    },
+    "flesh": {
+      "color_hex": [],
+      "color_change": "none"
+    },
+    "spore_print": {
+      "color_hex": []
+    },
+    "smell": "none",
+    "bruising": {
+      "bruises": false
+    }
+  },
+  "safety_warnings": [
+    "TOXIC: Contains gyromitrin, which metabolizes to monomethylhydrazine (rocket fuel)",
+    "Can cause liver failure and death in severe cases",
+    "Brain-like wrinkled cap distinguishes it from true morels (which have honeycomb pits)",
+    "Some people eat them after special preparation, but this is NOT recommended"
+  ]
+}

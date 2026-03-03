@@ -1,0 +1,55 @@
+{
+  "id": "mica_cap",
+  "common_name": "Mica Cap",
+  "scientific_name": "Coprinellus micaceus",
+  "key_features": [
+    "Its odor and taste are not distinctive."
+  ],
+  "other_features": [],
+  "where": "Unknown",
+  "edibility": "caution",
+  "season": "Unknown",
+  "region": [
+    "northern_california",
+    "pacific_northwest"
+  ],
+  "notes": "The cap is initially 1–2.5 cm in diameter, oval to cylindrical, but expands to become campanulate (bell-shaped), sometimes with an umbo (a central nipple-like protrusion); finally it flattens somewhat, becoming convex. When expanded, the cap diameter reaches 0.8–5 cm with the margin torn into rays and turned upwards slightly. The color is yellow-brown or tan often with a darker center, then pale yellow or buff from the margin inwards. The cap margin is prominently grooved almost all the way to the center; the grooves mark the positions of the longer gills on the underside of the cap. When young, the cap surface is covered with white or whitish shiny particles, remnants of the universal veil that covers immature specimens. The particles are loosely attached and easily washed away, so that older specimens are often smooth. Coprinellus micaceus is hygrophanous, meaning it assumes different colors depending on its state of hydration.\n\nThe gills are crowded together closely, and have an adnexed (narrow) attachment to the stipe. Initially white, they change color to dark brown then eventually black as the spores mature. Expansion of the cap causes the gills to split open down their median planes, tearing the cap margin into rays. The process of spore discharge and autodigestion begin at the bottom of the gills before the upper parts of the gills have become completely blackened. The brittle stipe is hollow, and measures 3–10 cm long by 2–5 mm thick and is roughly the same diameter throughout the length of the stipe. It is generally white but may discolor to pale dirty cream from the base up. The stipe surface is at first velvety with a very fine whitish powder, but this eventually wears off, leaving it more or less smooth. Stipes may have a rudimentary ring at the base, another universal veil remnant. The spore print is dark brown or black. The flesh is thin, fragile, white in the stipe, and brownish in the cap. Its odor and taste are not distinctive. Individual fruit bodies take an average of five to seven days to fully mature.",
+  "lookalikes": [],
+  "observable_traits": {
+    "habitat": {
+      "substrate": [
+        "soil"
+      ]
+    },
+    "cap": {
+      "shape": [
+        "convex"
+      ],
+      "color_hex": [],
+      "size_range_cm": [
+        0,
+        0
+      ]
+    },
+    "hymenium": {
+      "type": "gills"
+    },
+    "stalk": {
+      "present": true,
+      "ring": false,
+      "volva": false
+    },
+    "flesh": {
+      "color_hex": [],
+      "color_change": "none"
+    },
+    "spore_print": {
+      "color_hex": []
+    },
+    "smell": "none",
+    "bruising": {
+      "bruises": false
+    }
+  },
+  "safety_warnings": []
+}

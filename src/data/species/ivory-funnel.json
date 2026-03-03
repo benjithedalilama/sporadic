@@ -1,0 +1,60 @@
+{
+  "id": "ivory_funnel",
+  "common_name": "Ivory Funnel",
+  "scientific_name": "Clitocybe dealbata",
+  "key_features": [
+    "There is no distinctive taste or smell."
+  ],
+  "other_features": [],
+  "where": "lawns",
+  "edibility": "toxic",
+  "season": "widely distributed",
+  "region": [
+    "northern_california",
+    "pacific_northwest"
+  ],
+  "notes": "“Common Name: Sweat-Producing Clitocybe” Clitocybe dealbata (Sowerby) Gillet, Les Hyménomycètes ou description de tous les champignons (fungi) qui croissent en France (Alençon): 152 Sanctioning author: Fr. Basionym: Agaricus dealbatus Sowerby 1799",
+  "lookalikes": [],
+  "observable_traits": {
+    "habitat": {
+      "substrate": [
+        "grass"
+      ]
+    },
+    "cap": {
+      "shape": [
+        "convex"
+      ],
+      "color_hex": [],
+      "size_range_cm": [
+        0,
+        0
+      ]
+    },
+    "hymenium": {
+      "type": "gills"
+    },
+    "stalk": {
+      "present": true,
+      "ring": false,
+      "volva": false
+    },
+    "flesh": {
+      "color_hex": [],
+      "color_change": "none"
+    },
+    "spore_print": {
+      "color_hex": []
+    },
+    "smell": "none",
+    "bruising": {
+      "bruises": false
+    }
+  },
+  "safety_warnings": [
+    "TOXIC: Contains muscarine, which affects the nervous system",
+    "Causes profuse sweating, salivation, tears, and gastrointestinal distress",
+    "Small white cap can be confused with edible Fairy Ring mushrooms",
+    "Often grows in the same grassy habitats as edible species"
+  ]
+}

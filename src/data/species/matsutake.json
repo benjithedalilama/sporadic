@@ -1,0 +1,59 @@
+{
+  "id": "matsutake",
+  "common_name": "Western Matsutake",
+  "scientific_name": "Tricholoma murrillianum",
+  "key_features": [
+    "It is a gilled mushroom, colored mostly white with hints of tan.",
+    "It is ectomycorrhizal.",
+    "The cap grows up to 18 cm wide.",
+    "The gills are very close.",
+    "The stem is up to 14 cm long with partial veil remnants present."
+  ],
+  "other_features": [],
+  "where": "T. murrillianum is found in western North America from October to January, especially on the West Coast in sandy soil, along with pines, Douglas-fir, tanoak, madrone, and manzanita.",
+  "edibility": "choice",
+  "season": "Unknown",
+  "region": [
+    "northern_california",
+    "pacific_northwest"
+  ],
+  "notes": "It is a gilled mushroom, colored mostly white with hints of tan. It is ectomycorrhizal.\n\nThe cap grows up to 18 cm wide. The gills are very close. The stem is up to 14 cm long with partial veil remnants present. The taste is mild. The spore print is white.",
+  "lookalikes": [],
+  "observable_traits": {
+    "habitat": {
+      "substrate": [
+        "soil"
+      ]
+    },
+    "cap": {
+      "shape": [
+        "convex"
+      ],
+      "color_hex": [],
+      "size_range_cm": [
+        0,
+        0
+      ]
+    },
+    "hymenium": {
+      "type": "gills"
+    },
+    "stalk": {
+      "present": true,
+      "ring": false,
+      "volva": false
+    },
+    "flesh": {
+      "color_hex": [],
+      "color_change": "none"
+    },
+    "spore_print": {
+      "color_hex": []
+    },
+    "smell": "spicy",
+    "bruising": {
+      "bruises": false
+    }
+  },
+  "safety_warnings": []
+}

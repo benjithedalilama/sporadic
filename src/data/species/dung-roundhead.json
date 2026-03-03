@@ -1,0 +1,58 @@
+{
+  "id": "dung_roundhead",
+  "common_name": "Dung Roundhead",
+  "scientific_name": "Protostropharia semiglobata",
+  "key_features": [
+    "The flesh has no distinctive odor, and a taste that is mild to slightly bitter."
+  ],
+  "other_features": [],
+  "where": "A saprobic species, the fungus fruits in small groups on dung, in soil containing manure, on lawns, grasslands, or in livestock corrals. It has been recorded on the dung of a variety of wild and domesticated herbivores and ungulates, including rabbit, sheep, cow, buffalo, moose, bear, and wallaby. In some instances, the dung substrate is under moss so that it appears as if the mushroom is growing from the moss. Fruits bodies sometimes occur with another dung-loving fungus, Deconica coprophila. A widespread and common species, P. semiglobosa has a cosmopolitan distribution, having been recorded from northern Asia, Australia, Europe, Central and South America, North America, North Africa, and New Zealand. It is thought to have been introduced to Australia with imported domestic stock.",
+  "edibility": "caution",
+  "season": "Unknown",
+  "region": [
+    "northern_california",
+    "pacific_northwest"
+  ],
+  "notes": "The cap is obtuse to hemispherical in shape, reaching a diameter of 1–4.5 cm. The cap surface is smooth and sticky, and initially has a light yellow color that fades in maturity to dull yellow or whitish. The gills usually have an adnate attachment to the stem with a slight decurrent tooth. They are initially grayish, but become purplish brown to black, with white and fringed edges. They are distantly spaced and broad–about 6–8 mm; mature gills become ventricose (swollen).\n\nThe stem is 3–12 cm long by 0.2–0.5 cm thick, with a bulbous base. Initially filled with a cottony pith, the stem becomes hollow in maturity. A delicate ring forms an annular zone on the mid to upper portion of the stem that may be darkened from spore deposits. Above the annular zone, the stem is covered with fine silk-like hairs; below, it is sticky. The stem tissue is white with a yellowish pith. The flesh has no distinctive odor, and a taste that is mild to slightly bitter.\n\nThe mushroom produce a dark purple spore print. The thick-walled spores are ellipsoidal, smooth, and have a small apical germ pore; they measure 16.1–19.0 by 8.8–11.0 μm. The basidia (spore-bearing cells) are four-spored, club-shaped, hyaline (translucent), and measure 33–40 by 13–14.6 μm.",
+  "lookalikes": [],
+  "observable_traits": {
+    "habitat": {
+      "substrate": [
+        "dung",
+        "grass",
+        "moss"
+      ]
+    },
+    "cap": {
+      "shape": [
+        "convex"
+      ],
+      "color_hex": [],
+      "size_range_cm": [
+        0,
+        0
+      ]
+    },
+    "hymenium": {
+      "type": "gills",
+      "gill_attachment": "attached"
+    },
+    "stalk": {
+      "present": true,
+      "ring": true,
+      "volva": false
+    },
+    "flesh": {
+      "color_hex": [],
+      "color_change": "none"
+    },
+    "spore_print": {
+      "color_hex": []
+    },
+    "smell": "none",
+    "bruising": {
+      "bruises": false
+    }
+  },
+  "safety_warnings": []
+}

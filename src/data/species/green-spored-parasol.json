@@ -1,0 +1,64 @@
+{
+  "id": "green_spored_parasol",
+  "common_name": "Green-spored Parasol",
+  "scientific_name": "Chlorophyllum molybdites",
+  "key_features": [
+    "The pileus (cap) ranges from 8 to 30 cm in diameter, hemispherical and with a flattened top.",
+    "The cap is whitish in colour with coarse brownish scales.",
+    "The gills are free and white, usually turning dark and green with maturity.",
+    "It is the only large mushroom that has a green spore print.",
+    "The stipe ranges from 5 to 30 cm tall and bears a double-edged ring."
+  ],
+  "other_features": [],
+  "where": "Chlorophyllum molybdites grows in meadows, lawns and parks across eastern North America, as well as temperate and subtropical regions around the world. Fruiting bodies generally appear after summer and autumn rains. It appears to have spread to other countries, with reports from Scotland, Australia, and Cyprus.\n\nChlorophyllum molybdites is sometimes called fairy ring mushroom since it often forms fairy rings.",
+  "edibility": "toxic",
+  "season": "Unknown",
+  "region": [
+    "northern_california"
+  ],
+  "notes": "Common Name: Green-spored Parasol",
+  "lookalikes": [],
+  "observable_traits": {
+    "habitat": {
+      "substrate": [
+        "grass"
+      ]
+    },
+    "cap": {
+      "shape": [
+        "convex"
+      ],
+      "color_hex": [],
+      "size_range_cm": [
+        0,
+        0
+      ]
+    },
+    "hymenium": {
+      "type": "gills",
+      "gill_attachment": "free"
+    },
+    "stalk": {
+      "present": true,
+      "ring": true,
+      "volva": false
+    },
+    "flesh": {
+      "color_hex": [],
+      "color_change": "none"
+    },
+    "spore_print": {
+      "color_hex": []
+    },
+    "smell": "none",
+    "bruising": {
+      "bruises": false
+    }
+  },
+  "safety_warnings": [
+    "TOXIC: The most commonly consumed poisonous mushroom in North America",
+    "Causes severe gastrointestinal distress (vomiting, diarrhea, cramps)",
+    "Green spore print distinguishes it from edible parasol species",
+    "Often found on lawns and in parks — easily mistaken for edible species"
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "id": "old_man_of_the_woods",
+  "common_name": "Old Man of the Woods",
+  "scientific_name": "Strobilomyces strobilaceus",
+  "key_features": [
+    "Odor and taste not distinctive, Pores angular (Figure 1d), whitish at first, then gray brownish, reddish when bruised."
+  ],
+  "other_features": [],
+  "where": "Strobilomyces strobilaceus is found solitary or in groups in deciduous as well as coniferous forests in low mountain ranges and alpine areas of North America (in the east), Europe, and Asia (Iran and Taiwan). It is less common in lowlands. The fungus appears between July and October under oak and beech trees.",
+  "edibility": "caution",
+  "season": "Unknown",
+  "region": [
+    "northern_california",
+    "pacific_northwest"
+  ],
+  "notes": "The caps of the fruit bodies are between 4 and 11 cm wide, with a convex shape and a villous, involute margin. The cap surface is covered with tuft-like, dark grey to brown erect scales. The stipe is up to 14 cm long and 2 cm thick. It is coloured like the cap and has a woolly surface and a thick, ascending annulus or merely bands of colour from the partial veil. The pores on the underside of the cap are angular, light grey and turning blackish with age. The flesh is thick and initially white, but stains pink; the stains will turn blackish.\n\nThe dark brown to black spores are 9–15 by 8–12 μm, short elliptic and are covered with a mesh-like ornament. The spore print is blackish.",
+  "lookalikes": [],
+  "observable_traits": {
+    "habitat": {
+      "substrate": [
+        "soil"
+      ]
+    },
+    "cap": {
+      "shape": [
+        "convex"
+      ],
+      "color_hex": [],
+      "size_range_cm": [
+        6,
+        9
+      ]
+    },
+    "hymenium": {
+      "type": "pores"
+    },
+    "stalk": {
+      "present": true,
+      "ring": true,
+      "volva": false
+    },
+    "flesh": {
+      "color_hex": [],
+      "color_change": "none"
+    },
+    "spore_print": {
+      "color_hex": []
+    },
+    "smell": "none",
+    "bruising": {
+      "bruises": false
+    }
+  },
+  "safety_warnings": []
+}

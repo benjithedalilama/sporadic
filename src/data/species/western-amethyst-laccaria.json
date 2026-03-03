@@ -1,0 +1,59 @@
+{
+  "id": "western_amethyst_laccaria",
+  "common_name": "Western Amethyst Laccaria",
+  "scientific_name": "Laccaria amethysteo-occidentalis",
+  "key_features": [
+    "The mushroom is entirely purple.",
+    "The cap is 1–7 cm in width;",
+    "broad, convex to flat, often depressed, occasionally becoming slightly translucent-striated when fading, finely fibrillose, hygrophanous, fading to violet;",
+    "margin rolled inward, later becoming flat;",
+    "context thin and lighter grayish purple in color."
+  ],
+  "other_features": [],
+  "where": "It can be found on the ground near the North American West Coast from October to February.",
+  "edibility": "caution",
+  "season": "Unknown",
+  "region": [
+    "northern_california",
+    "pacific_northwest"
+  ],
+  "notes": "The mushroom is entirely purple. The cap is 1–7 cm in width; broad, convex to flat, often depressed, occasionally becoming slightly translucent-striated when fading, finely fibrillose, hygrophanous, fading to violet; margin rolled inward, later becoming flat; context thin and lighter grayish purple in color.\n\nThe gills are purple, thick and distant. The stem is up to 14 cm long, fibrous, with a whitish mycelium near the base.\n\nThe spores are 7.5–10.5 x 7–16 μm, subglobose or broadly elliptical. The spore print is white.\n\nBasidia are 34–56.5 × 9.7–14.7 µm, clavate, elongate, hyaline. Pleurocystidia absent. Cheilocystidia are 36.5–66.5 × 12–18.4 µm, subclavate to clavate, thin-walled, hyaline, often very abundant, extending well beyond basidia.",
+  "lookalikes": [],
+  "observable_traits": {
+    "habitat": {
+      "substrate": [
+        "soil"
+      ]
+    },
+    "cap": {
+      "shape": [
+        "convex"
+      ],
+      "color_hex": [],
+      "size_range_cm": [
+        0,
+        0
+      ]
+    },
+    "hymenium": {
+      "type": "gills"
+    },
+    "stalk": {
+      "present": true,
+      "ring": false,
+      "volva": false
+    },
+    "flesh": {
+      "color_hex": [],
+      "color_change": "none"
+    },
+    "spore_print": {
+      "color_hex": []
+    },
+    "smell": "none",
+    "bruising": {
+      "bruises": false
+    }
+  },
+  "safety_warnings": []
+}

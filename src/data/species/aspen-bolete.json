@@ -1,0 +1,54 @@
+{
+  "id": "aspen_bolete",
+  "common_name": "Aspen Bolete",
+  "scientific_name": "Leccinum insigne",
+  "key_features": [
+    "Aspen Bolete (Leccinum insigne)"
+  ],
+  "other_features": [],
+  "where": "Unknown",
+  "edibility": "caution",
+  "season": "Unknown",
+  "region": [
+    "pacific_northwest"
+  ],
+  "notes": "Leccinum insigne A.H. Sm., Thiers & Watling, Michigan Bot. 5: 160 Citations in published lists or literature: Index of Fungi 3: 384",
+  "lookalikes": [],
+  "observable_traits": {
+    "habitat": {
+      "substrate": [
+        "soil"
+      ]
+    },
+    "cap": {
+      "shape": [
+        "convex"
+      ],
+      "color_hex": [],
+      "size_range_cm": [
+        0,
+        0
+      ]
+    },
+    "hymenium": {
+      "type": "pores"
+    },
+    "stalk": {
+      "present": true,
+      "ring": false,
+      "volva": false
+    },
+    "flesh": {
+      "color_hex": [],
+      "color_change": "none"
+    },
+    "spore_print": {
+      "color_hex": []
+    },
+    "smell": "none",
+    "bruising": {
+      "bruises": false
+    }
+  },
+  "safety_warnings": []
+}

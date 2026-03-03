@@ -1,0 +1,56 @@
+{
+  "id": "white_matsutake",
+  "common_name": "White Matsutake",
+  "scientific_name": "Tricholoma magnivelare",
+  "key_features": [
+    "The cap ranges from 5-20 cm in width, and is white with reddish-yellow or brown spots.",
+    "The stalk is 4-15 cm tall and 2–6 cm wide.",
+    "The spores are white."
+  ],
+  "other_features": [],
+  "where": "Unknown",
+  "edibility": "caution",
+  "season": "Unknown",
+  "region": [
+    "pacific_northwest"
+  ],
+  "notes": "The cap ranges from 5-20 cm in width, and is white with reddish-yellow or brown spots. The stalk is 4-15 cm tall and 2–6 cm wide. The spores are white.",
+  "lookalikes": [],
+  "observable_traits": {
+    "habitat": {
+      "substrate": [
+        "soil"
+      ]
+    },
+    "cap": {
+      "shape": [
+        "convex"
+      ],
+      "color_hex": [],
+      "size_range_cm": [
+        0,
+        0
+      ]
+    },
+    "hymenium": {
+      "type": "gills"
+    },
+    "stalk": {
+      "present": true,
+      "ring": false,
+      "volva": false
+    },
+    "flesh": {
+      "color_hex": [],
+      "color_change": "none"
+    },
+    "spore_print": {
+      "color_hex": []
+    },
+    "smell": "none",
+    "bruising": {
+      "bruises": false
+    }
+  },
+  "safety_warnings": []
+}

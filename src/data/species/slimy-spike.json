@@ -1,0 +1,55 @@
+{
+  "id": "slimy_spike",
+  "common_name": "Wine-cap Spike",
+  "scientific_name": "Chroogomphus vinicolor",
+  "key_features": [
+    "its taste and odor have been variously described as \"not distinctive\" or \"pleasant\"."
+  ],
+  "other_features": [],
+  "where": "The mycorrhizal fungus sometimes fruits singly, but more often in scattered or groups on the ground under pines and other conifers. Fruiting usually occurs in the cooler weather of later summer and autumn. In coastal California, however, fruiting occurs in winter. It is often found near Suillus luteus and S. brevipes, and is known to parasitize the mycelium of both those and the truffle-like Rhizopogon species. Chroogomphus vinicolor has a widespread range in North America, extending south to Mexico. It has also been recorded from the Dominican Republic.",
+  "edibility": "caution",
+  "season": "Unknown",
+  "region": [
+    "northern_california",
+    "pacific_northwest"
+  ],
+  "notes": "The fruit body of C. vinicolor has caps that are initially conical to convex before later flattening out, sometimes developing a small umbo, or a central depression; the caps measure 2 – wide. Its color is highly variable, ranging from wine-red to reddish-brown to orange-brown or yellow-brown. Wine-red stains develop where the surface has dried or become rotten. The smooth cap surface is shiny, somewhat sticky when wet, and often radially streaked. The flesh is thick and orangish to ochraceous in color; its taste and odor have been variously described as \"not distinctive\" or \"pleasant\". The thick gills are decurrent (attached to and extending a short ways down the stem), well spaced, ochraceous buff to pale orange when young, but turning to blackish after the spores mature. In his original description, Peck noted that the gills, when viewed with a hand lens, \"appear velvety due to the abundant spores\". The fruit bodies are initially covered with a thin, web-like partial veil that soon disappears as the cap expands. The cylindrical stem measures 2.5 – long by 0.2 – thick, and taper towards the base. It is ochraceous to wine red or reddish-brown with a dry, smooth to fibrillose surface. The partial veil sometimes leaves an indistinct, thin fibrous ring on the upper stem.\n\nThe spore print is greyish-black. The spores are narrowly elliptical to spindle-shaped, smooth, and measure 17–23 by 4.5–7.5 μm. The cystidia are somewhat spindle-shaped or narrowly club-shaped, and measure 112–164 by 13–20 μm. They have characteristically thick walls, up to 7.5 μm wide in the middle portion.",
+  "lookalikes": [],
+  "observable_traits": {
+    "habitat": {
+      "substrate": [
+        "soil"
+      ]
+    },
+    "cap": {
+      "shape": [
+        "convex"
+      ],
+      "color_hex": [],
+      "size_range_cm": [
+        0,
+        0
+      ]
+    },
+    "hymenium": {
+      "type": "gills"
+    },
+    "stalk": {
+      "present": true,
+      "ring": false,
+      "volva": false
+    },
+    "flesh": {
+      "color_hex": [],
+      "color_change": "none"
+    },
+    "spore_print": {
+      "color_hex": []
+    },
+    "smell": "none",
+    "bruising": {
+      "bruises": false
+    }
+  },
+  "safety_warnings": []
+}

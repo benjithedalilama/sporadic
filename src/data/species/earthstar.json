@@ -1,0 +1,59 @@
+{
+  "id": "earthstar",
+  "common_name": "Collared Earthstar",
+  "scientific_name": "Geastrum triplex",
+  "key_features": [
+    "Like all mushrooms, the fruit body of G.",
+    "triplex is the visible part of a larger organism.",
+    "Hidden from sight are masses of nearly invisible fungal threads called mycelium, which form the active feeding and growing structures of the fungus.",
+    "The fruit body—created when environmental conditions such as temperature, moisture, and nutrient availability are optimal—is designed to produce and disseminate spores.",
+    "Geastrum triplex has the largest fruit body of the earthstar mushrooms."
+  ],
+  "other_features": [],
+  "where": "Geastrum triplex is a saprobic fungus: it derives nutrients from decomposing organic matter. The fruit bodies are usually found growing singly or more commonly in groups in hardwood forests where much humus has accumulated; in Mexico, they have been collected in tropical deciduous forest. Fruit bodies are often found around well-rotted tree stumps; they are initially almost buried in the loose duff, but emerge during maturity as the downward curling of the rays exposes the spore sac. Old fruit bodies are persistent, and may survive the winter to be found the following spring or summer. A Dutch study reported a propensity for G. triplex to grow on soil made calcium-rich from washed-out chalk of crushed shells on bicycling paths. It is described as common in North America and Europe. One author states it is commonly found under beech trees.\n\nGeastrum triplex has a widespread distribution, and has been collected in Asia (China, Korea Iran, and Turkey), Australia, Europe (Belgium, Czech Republic, Sweden, and the Canary Islands), and Africa (Congo, South Africa). In North America, its range extends north to Canada and south to Mexico, including the whole continental United States and Hawaii. In Central and South America the fungus has been reported from Panama, Trinidad and Tobago, Argentina, Brazil, and Chile.",
+  "edibility": "toxic",
+  "season": "Unknown",
+  "region": [
+    "northern_california"
+  ],
+  "notes": "Like all mushrooms, the fruit body of G. triplex is the visible part of a larger organism. Hidden from sight are masses of nearly invisible fungal threads called mycelium, which form the active feeding and growing structures of the fungus. The fruit body—created when environmental conditions such as temperature, moisture, and nutrient availability are optimal—is designed to produce and disseminate spores. Geastrum triplex has the largest fruit body of the earthstar mushrooms. The immature fruit body is typically 1 to 5 cm in diameter and up to 8 to 10 cm broad or exceptionally 11.5 cm with the rays spread out.\n\nThe fruit body is composed of a roughly spherical to egg-shaped structure, the endoperidium, topped by an opening, the ostiole, covered by fragments of tissue that form a small pointed beak (a peristome). The endoperidium typically lacks any sort of stem (being sessile); it is grayish brown to \"wood brown\" when young but light yellow-brown in dried, unopened specimens. The outer tissue layer, the exoperidium, develops splits which radiate from the apex and form between four and eight rays that separate from the endoperidium. The latter's thin and papery envelope surrounds a mass of spores and fertile tissue known as the gleba. The central part of the gleba contains a pseudocolumella (a columella not attached to the stalk) that is typically cylindrical or club-shaped and extends up from the base; its value for identification is limited due to the variability in persistence, size, structure and shape within the genus.\n\nThe exoperidium's rays are 2 to 4 cm long and up to 4 mm thick. The outer surface of the rays (the lower surface, after expansion) and unopened specimens have a rough texture. In several Geastrum species, dirt and debris adhere to the underside; this is not the case in G. triplex. The inner fleshy layers (upper surface) of these rays are near \"wood brown\" in color when dried, and have a layer of surface tissue that cracks into patches. There is a great deal of variation, however, to the extent in which the upper surface tissue of the rays crack: this tissue layer may also remain closely attached as a sheet over the unsegmented part of the outer wall with the part adhering to the rays variously cracked and sometimes finally peeling off in places.\n\nIn G. triplex, the bases of the rays usually break around the perimeter of the endoperidium to form a saucerlike platform or receptacle in which the endoperidium rests. However, not all specimens form this receptacle, leading to possible confusion with other Geastrum species. Curtis Gates Lloyd claimed that in tropical regions, with an abundance of high temperatures and humidity, the fungus expands rapidly, which is more conducive to the fleshy layer breaking away to form a receptacle; in more temperate areas this effect would not be as pronounced and \"usually does not occur at all\".\n\nThe endoperidium is 1 to 3 cm in diameter by 0.9 to 2 cm high, sessile, and a dull grayish brown. The peristome is made of radially arranged fibrils that clump together at the apex in groups of unequal length to form an opening that appears jagged or torn. The circular area bordering the peristome is a paler color.",
+  "lookalikes": [],
+  "observable_traits": {
+    "habitat": {
+      "substrate": [
+        "dead_wood",
+        "soil"
+      ]
+    },
+    "cap": {
+      "shape": [
+        "convex"
+      ],
+      "color_hex": [],
+      "size_range_cm": [
+        0,
+        0
+      ]
+    },
+    "hymenium": {
+      "type": "none"
+    },
+    "stalk": {
+      "present": true,
+      "ring": false,
+      "volva": false
+    },
+    "flesh": {
+      "color_hex": [],
+      "color_change": "none"
+    },
+    "spore_print": {
+      "color_hex": []
+    },
+    "smell": "none",
+    "bruising": {
+      "bruises": false
+    }
+  },
+  "safety_warnings": []
+}

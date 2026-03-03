@@ -1,0 +1,58 @@
+{
+  "id": "birch_polypore",
+  "common_name": "Birch Polypore",
+  "scientific_name": "Fomitopsis betulina",
+  "key_features": [
+    "The fruit bodies (basidiocarps) are pale, with a smooth greyish-brown top surface, while the creamy white underside has hundreds of pores that contain the spores.",
+    "The fruit body has a rubbery texture, becoming corky with age.",
+    "Wood decayed by the fungus, and cultures of its mycelium, often smell distinctly of green apples.",
+    "The spores are cylindrical to ellipsoidal in shape, and measure 3–6 by 1.5–2 μm.",
+    "Fomitopsis betulina has a bipolar mating system where monokaryons or germinating spores can only mate and form a fertile dikaryon with an individual that possesses a different mating-type factor."
+  ],
+  "other_features": [],
+  "where": "Unknown",
+  "edibility": "caution",
+  "season": "Unknown",
+  "region": [
+    "pacific_northwest"
+  ],
+  "notes": "The fruit bodies (basidiocarps) are pale, with a smooth greyish-brown top surface, while the creamy white underside has hundreds of pores that contain the spores. The fruit body has a rubbery texture, becoming corky with age. Wood decayed by the fungus, and cultures of its mycelium, often smell distinctly of green apples. The spores are cylindrical to ellipsoidal in shape, and measure 3–6 by 1.5–2 μm.\n\nFomitopsis betulina has a bipolar mating system where monokaryons or germinating spores can only mate and form a fertile dikaryon with an individual that possesses a different mating-type factor. There are at least 33 different mating-type factors within the British population of this fungus. These factors are all variants or alleles of a single gene, as opposed to the tetrapolar mating system of some other basidiomycete species, which involves two genes.",
+  "lookalikes": [],
+  "observable_traits": {
+    "habitat": {
+      "substrate": [
+        "dead_wood"
+      ]
+    },
+    "cap": {
+      "shape": [
+        "convex"
+      ],
+      "color_hex": [],
+      "size_range_cm": [
+        0,
+        0
+      ]
+    },
+    "hymenium": {
+      "type": "pores"
+    },
+    "stalk": {
+      "present": true,
+      "ring": false,
+      "volva": false
+    },
+    "flesh": {
+      "color_hex": [],
+      "color_change": "none"
+    },
+    "spore_print": {
+      "color_hex": []
+    },
+    "smell": "none",
+    "bruising": {
+      "bruises": false
+    }
+  },
+  "safety_warnings": []
+}

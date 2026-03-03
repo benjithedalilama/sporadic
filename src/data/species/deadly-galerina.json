@@ -1,0 +1,66 @@
+{
+  "id": "deadly_galerina",
+  "common_name": "Deadly Galerina",
+  "scientific_name": "Galerina marginata",
+  "key_features": [
+    "The cap ranges from 1 to 6 cm in diameter.",
+    "It starts convex, sometimes broadly conical, and has edges (margins) that are curved in against the gills.",
+    "As the cap grows and expands, it becomes broadly convex and then flattened, sometimes developing a central elevation, or umbo, which may project prominently from the cap surface.",
+    "Based on the collective descriptions of the five taxa now considered to be G.",
+    "marginata, the texture of the surface shows significant variation."
+  ],
+  "other_features": [],
+  "where": "Galerina marginata is a saprobic fungus, obtaining nutrients by breaking down organic matter. It is known to have most of the major classes of secreted enzymes that dissolve plant cell wall polysaccharides, and has been used as a model saprobe in recent studies of ectomycorrhizal fungi. Because of its variety of enzymes capable of breaking down wood and other lignocellulosic materials, the Department of Energy Joint Genome Institute (JGI) is currently sequencing its genome. The fungus is typically reported to grow on or near the wood of conifers, although it has been observed to grow on hardwoods as well. Fruit bodies may grow solitarily, but more typically in groups or small clusters, and appear in the summer to autumn. Sometimes, they may grow on buried wood and thus appear to be growing on soil.\n\nGalerina marginata is widely distributed throughout the Northern Hemisphere, found in North America, Europe, Japan, Iran, continental Asia, and the Caucasus. In North America, it has been collected as far north as the boreal forest of Canada and subarctic and arctic habitats in Labrador, and south to Jalisco, Mexico. It is also found in Australia, and in Antarctica.",
+  "edibility": "deadly",
+  "season": "Unknown",
+  "region": [
+    "northern_california",
+    "pacific_northwest"
+  ],
+  "notes": "The cap ranges from 1 to 6 cm in diameter. It starts convex, sometimes broadly conical, and has edges (margins) that are curved in against the gills. As the cap grows and expands, it becomes broadly convex and then flattened, sometimes developing a central elevation, or umbo, which may project prominently from the cap surface.\n\nBased on the collective descriptions of the five taxa now considered to be G. marginata, the texture of the surface shows significant variation. Smith and Singer give the following descriptions of surface texture: from \"viscid\" (G. autumnalis), to \"shining and viscid to lubricous when moist\" (G. oregonensis), to \"shining, lubricous to subviscid (particles of dirt adhere to surface) or merely moist, with a fatty appearance although not distinctly viscid\", to \"moist but not viscid\" (G. marginata). The cap surface remains smooth and changes colors with humidity (hygrophanous), pale to dark ochraceous tawny over the disc and yellow-ochraceous on the margin (at least when young), but fading to dull tan or darker when dry. When moist, the cap is somewhat transparent so that the outlines of the gills may be seen as striations. The flesh is pale brownish ochraceous to nearly white, thin and pliant, with an odor and taste varying from very slightly to strongly like flour (farinaceous).\n\n\n\nThe gills are typically narrow and crowded together, with a broadly adnate to nearly decurrent attachment to the stem and convex edges. They are a pallid brown when young, becoming tawny at maturity. Some short gills, called lamellulae, do not extend entirely from the cap edge to the stem, and are intercalated among the longer gills. The stem ranges from 2 to 8 cm long, 3–9 mm thick at the apex, and stays equal in width throughout or is slightly enlarged downward. Initially solid, it becomes hollow from the bottom up as it matures. The membranous ring is located on the upper half of the stem near the cap, but may be sloughed off and missing in older specimens. Its color is initially whitish or light brown, but usually appears a darker rusty-brown in mature specimens that have dropped spores on it. Above the level of the ring, the stem surface has a very fine whitish powder and is paler than the cap; below the ring it is brown down to the reddish-brown to bistre base. The lower portion of the stem has a thin coating of pallid fibrils which eventually disappear and do not leave any scales. The spore print is rusty-brown.",
+  "lookalikes": [],
+  "observable_traits": {
+    "habitat": {
+      "substrate": [
+        "dead_wood"
+      ]
+    },
+    "cap": {
+      "shape": [
+        "convex"
+      ],
+      "color_hex": [],
+      "size_range_cm": [
+        0,
+        0
+      ]
+    },
+    "hymenium": {
+      "type": "gills",
+      "gill_attachment": "attached"
+    },
+    "stalk": {
+      "present": true,
+      "ring": true,
+      "volva": false
+    },
+    "flesh": {
+      "color_hex": [],
+      "color_change": "none"
+    },
+    "spore_print": {
+      "color_hex": []
+    },
+    "smell": "none",
+    "bruising": {
+      "bruises": false
+    }
+  },
+  "safety_warnings": [
+    "DEADLY: Contains amatoxins identical to those in Death Cap and Destroying Angel",
+    "Small size makes it easy to overlook or confuse with edible species",
+    "Often grows alongside edible species on the same log",
+    "Can be confused with Honey Mushrooms, Kuehneromyces, or Psilocybe species",
+    "Even a few caps can cause fatal liver failure"
+  ]
+}

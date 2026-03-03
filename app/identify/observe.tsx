@@ -5,8 +5,9 @@ import { SafeAreaView } from 'react-native-safe-area-context';
 import Animated, {
   useSharedValue,
   useAnimatedStyle,
-  withSpring,
+  withTiming,
   runOnJS,
+  Easing,
 } from 'react-native-reanimated';
 import { Gesture, GestureDetector } from 'react-native-gesture-handler';
 import * as Haptics from 'expo-haptics';
@@ -19,9 +20,9 @@ import { colors, spacing, borderRadius, shadows } from '@/src/constants/theme';
 import { typography } from '@/src/constants/typography';
 import type { QuestionOption } from '@/src/types/question';
 
-const SPRING_CONFIG = {
-  damping: 25,
-  stiffness: 400,
+const TIMING_CONFIG = {
+  duration: 200,
+  easing: Easing.out(Easing.cubic),
 };
 
 const SWIPE_THRESHOLD = 80;
@@ -60,8 +61,8 @@ export default function ObserveScreen() {
     const enterFrom = direction.current === 'forward' ? screenWidth : -screenWidth;
     translateX.value = enterFrom;
     cardOpacity.value = 0;
-    translateX.value = withSpring(0, SPRING_CONFIG);
-    cardOpacity.value = withSpring(1, SPRING_CONFIG);
+    translateX.value = withTiming(0, TIMING_CONFIG);
+    cardOpacity.value = withTiming(1, TIMING_CONFIG);
   }, [currentQuestionIndex]);
 
   // Cleanup auto-advance timer
@@ -77,8 +78,8 @@ export default function ObserveScreen() {
     (dir: 'forward' | 'backward') => {
       direction.current = dir;
       const exitTo = dir === 'forward' ? -screenWidth : screenWidth;
-      translateX.value = withSpring(exitTo, SPRING_CONFIG);
-      cardOpacity.value = withSpring(0, { ...SPRING_CONFIG, stiffness: 500 });
+      translateX.value = withTiming(exitTo, TIMING_CONFIG);
+      cardOpacity.value = withTiming(0, { duration: 150, easing: Easing.out(Easing.cubic) });
 
       setTimeout(() => {
         if (dir === 'forward') {
@@ -151,8 +152,8 @@ export default function ObserveScreen() {
         // Swipe left on last question goes to matches
         runOnJS(animateAndNavigate)('forward');
       } else {
-        translateX.value = withSpring(0, SPRING_CONFIG);
-        cardOpacity.value = withSpring(1, SPRING_CONFIG);
+        translateX.value = withTiming(0, TIMING_CONFIG);
+        cardOpacity.value = withTiming(1, TIMING_CONFIG);
       }
     });
 

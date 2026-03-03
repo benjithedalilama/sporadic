@@ -1,0 +1,67 @@
+{
+  "id": "orange_peel",
+  "common_name": "Orange Peel Fungus",
+  "scientific_name": "Aleuria aurantia",
+  "key_features": [
+    "Aleuria aurantia closely resembles Otidea onotica and Sowerbyella rhenana and can be distinguished by them macroscopically and microscopically."
+  ],
+  "other_features": [
+    "Aleuria aurantia is known as the orange peel fungus and is a cup fungi.",
+    "This bright orange fungus has a brittle fruiting body consisting of several folds that look like several small cups, hence the name.",
+    "aurantia is small, growing up to 4\".The underside is felt-looking and white.",
+    "aurantia is stalk-less and often grows in clusters as on dead wood."
+  ],
+  "where": "A. aurantia extracts nutrients from dead organic matter and therefore can be found on dead trees or in the nutrient-rich soil. Occasionally, it is found on roadsides and in gardens due to the clay in the earth. It sometimes fruits abundantly along paths or other areas where the soil becomes compacted.",
+  "edibility": "caution",
+  "season": "A. aurantia is found throughout North America and a few other countries. It is very common, especially from summer to fall.",
+  "region": [
+    "northern_california",
+    "pacific_northwest"
+  ],
+  "notes": "Photographs of Aleuria aurantia and Otidea onotica are courtesy of Michael Kuo and photograph of Sowerbyella rhenana is courtesy of Hiroshi Takahashi. Kayla Simonson 12/12/08 UW- La Crosse Mycology",
+  "lookalikes": [
+    {
+      "species_id": "otidea_onotica",
+      "common_name": "",
+      "danger_level": "safe",
+      "distinguishing_features": []
+    }
+  ],
+  "observable_traits": {
+    "habitat": {
+      "substrate": [
+        "soil"
+      ]
+    },
+    "cap": {
+      "shape": [
+        "convex"
+      ],
+      "color_hex": [],
+      "size_range_cm": [
+        0,
+        0
+      ]
+    },
+    "hymenium": {
+      "type": "smooth"
+    },
+    "stalk": {
+      "present": true,
+      "ring": false,
+      "volva": false
+    },
+    "flesh": {
+      "color_hex": [],
+      "color_change": "none"
+    },
+    "spore_print": {
+      "color_hex": []
+    },
+    "smell": "none",
+    "bruising": {
+      "bruises": false
+    }
+  },
+  "safety_warnings": []
+}

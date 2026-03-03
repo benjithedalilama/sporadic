@@ -1,0 +1,71 @@
+{
+  "id": "golden_trumpets",
+  "common_name": "Golden Trumpets",
+  "scientific_name": "Xeromphalina campanella",
+  "key_features": [
+    "Xeromphalina kauffmanii occurs on the wood of broadleaf trees."
+  ],
+  "other_features": [
+    "[Description is for X.",
+    "campanella] Cap: 5-25 mm across;",
+    "convex, becoming broadly convex with a central depression and an arched margin;",
+    "widely lined on the margin when wet;"
+  ],
+  "where": "Saprobic on the dead wood of conifers; typically in dense clusters on stumps and logs, but occasionally alone or gregariously",
+  "edibility": "toxic",
+  "season": "widely distributed",
+  "region": [
+    "northern_california",
+    "pacific_northwest"
+  ],
+  "notes": "Current Name: Xeromphalina campanella (Batsch) Maire, Icones selectae Fungorum, 6 Texte general 6: 236 Synonymy: Agaricus campanella Batsch, Elench. fung. (Halle): 73 Agaricus fragilis Schaeff., Fung. Bavar. Palat. 3: tab. 230 Micromphale fragile Gray, Nat. Arr. Brit. Pl. (London) 1: 623 Omphalia campanella (Batsch) P. Kumm., Führ. Pilzk. (Zwickau): 107 Omphalia campanella var. papillata Sacc., Syll. fung. (Abellini) 5: 327 Omphalina campanella (Batsch) Quél., Enchir. fung. (Paris): 45 Omphalopsis campanella (Batsch) O.K. Mill., Mycologia 60: 162",
+  "lookalikes": [
+    {
+      "species_id": "xeromphalina_kauffmanii",
+      "common_name": "",
+      "danger_level": "safe",
+      "distinguishing_features": []
+    }
+  ],
+  "observable_traits": {
+    "habitat": {
+      "substrate": [
+        "dead_wood"
+      ]
+    },
+    "cap": {
+      "shape": [
+        "convex"
+      ],
+      "color_hex": [],
+      "size_range_cm": [
+        1,
+        5
+      ]
+    },
+    "hymenium": {
+      "type": "gills"
+    },
+    "stalk": {
+      "present": true,
+      "ring": false,
+      "volva": false
+    },
+    "flesh": {
+      "color_hex": [],
+      "color_change": "none"
+    },
+    "spore_print": {
+      "color_hex": []
+    },
+    "smell": "none",
+    "bruising": {
+      "bruises": false
+    }
+  },
+  "safety_warnings": [
+    "Exercise extreme caution. This species is classified as toxic.",
+    "Do not consume without expert identification.",
+    "If ingestion is suspected, seek immediate medical attention."
+  ]
+}

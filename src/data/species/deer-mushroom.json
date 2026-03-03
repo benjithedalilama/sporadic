@@ -1,0 +1,55 @@
+{
+  "id": "deer_mushroom",
+  "common_name": "Deer Mushroom",
+  "scientific_name": "Pluteus cervinus",
+  "key_features": [
+    "The gills are initially white, but soon show a distinctive pinkish sheen, caused by the ripening spores."
+  ],
+  "other_features": [],
+  "where": "Deciduous stumps",
+  "edibility": "caution",
+  "season": "Unknown",
+  "region": [
+    "northern_california",
+    "pacific_northwest"
+  ],
+  "notes": "The cap typically grows up to 12 cm in diameter. Initially it is bell-shaped and often wrinkled when young. Later it expands to a convex shape. The cap can be deer-brown, but varies from light ochre-brown to dark brown, with a variable admixture of grey or black. The centre of the cap may be darker. The cap surface is smooth and matt to silky-reflective. The cap skin shows dark radial fibres when seen through a lens, indicating that the microscopic cuticle structure is filamentous. The gills are initially white, but soon show a distinctive pinkish sheen, caused by the ripening spores.\n\nThe stipe is 5–12 cm long and 0.5–2 cm in diameter, usually thicker at the base. It is white and covered with brown vertical fibrils. The flesh is soft and white. The fruit body has a mild to earthy radish smell and a mild taste at first, which may become slightly bitter.\n\nThe spores are elliptical, smooth and measure approximately 7.0–8.0 × 5.0–5.5 μm. The hyphae lack clamp connections. The cystidia are thick-walled with apical projections. The spore print is pinkish brown.",
+  "lookalikes": [],
+  "observable_traits": {
+    "habitat": {
+      "substrate": [
+        "dead_wood"
+      ]
+    },
+    "cap": {
+      "shape": [
+        "convex"
+      ],
+      "color_hex": [],
+      "size_range_cm": [
+        0,
+        0
+      ]
+    },
+    "hymenium": {
+      "type": "gills"
+    },
+    "stalk": {
+      "present": true,
+      "ring": false,
+      "volva": false
+    },
+    "flesh": {
+      "color_hex": [],
+      "color_change": "none"
+    },
+    "spore_print": {
+      "color_hex": []
+    },
+    "smell": "none",
+    "bruising": {
+      "bruises": false
+    }
+  },
+  "safety_warnings": []
+}

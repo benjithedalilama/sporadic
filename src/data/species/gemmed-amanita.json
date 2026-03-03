@@ -1,0 +1,61 @@
+{
+  "id": "gemmed_amanita",
+  "common_name": "Gemmed Amanita",
+  "scientific_name": "Amanita gemmata",
+  "key_features": [
+    "There is no distinctive odour."
+  ],
+  "other_features": [],
+  "where": "The fungus favours sandy and slightly acidic soils, and is often found in association with Norway Spruce (Picea abies). The mushroom grows either singly, scattered, or in groups in coniferousand mixed forests, especially along paths and roads.\n\n\n\nThe species is distributed in areas of Asia and Europe. It is widely distributed (as a species cluster) in North America, where it has been found as far south as Ixtlán de Juárez, Mexico. The species has been reported from the Dominican Republic. In South America, it is known from Chile and Colombia. In Asia, the mushroom has been collected from Iran and China.\n\nAmanita gemmata is a mycorrhizal fungus, meaning it forms a mutually beneficial relationship with the roots of compatible host plants. Through the association, the plant provides the fungus with a carbon source, and the fungus provides the plant with several benefits such as nutrients and protection from pathogens. Largent and collaborators (1980) document mycorrhizal associations of A. gemmata with Manzanita (Arctostaphylos spp.) and Pinus contorta (lodgepole pine), and Nieto and Carbone with Pinus pinaster (maritime pine) in Spain.",
+  "edibility": "toxic",
+  "season": "Unknown",
+  "region": [
+    "northern_california",
+    "pacific_northwest"
+  ],
+  "notes": "Common name: Jewelled Amanita",
+  "lookalikes": [],
+  "observable_traits": {
+    "habitat": {
+      "substrate": [
+        "soil"
+      ]
+    },
+    "cap": {
+      "shape": [
+        "convex"
+      ],
+      "color_hex": [],
+      "size_range_cm": [
+        0,
+        0
+      ]
+    },
+    "hymenium": {
+      "type": "gills",
+      "gill_attachment": "free"
+    },
+    "stalk": {
+      "present": true,
+      "ring": true,
+      "volva": true
+    },
+    "flesh": {
+      "color_hex": [],
+      "color_change": "none"
+    },
+    "spore_print": {
+      "color_hex": []
+    },
+    "smell": "none",
+    "bruising": {
+      "bruises": false
+    }
+  },
+  "safety_warnings": [
+    "TOXIC: Contains ibotenic acid and muscimol",
+    "Causes gastrointestinal and neurological symptoms",
+    "Can be confused with edible Amanita species",
+    "The pale yellowish cap with white warts can resemble Amanita calyptroderma"
+  ]
+}

@@ -1,0 +1,886 @@
+{
+  "_comment": "Tracks auto-generated vs manually-edited fields per species. locked_fields are never overwritten by pipeline runs.",
+  "species": {
+    "chanterelle": {
+      "locked_fields": [
+        "key_features",
+        "safety_warnings",
+        "other_features",
+        "notes",
+        "lookalikes",
+        "id",
+        "common_name",
+        "scientific_name",
+        "where",
+        "edibility",
+        "season",
+        "region",
+        "observable_traits"
+      ],
+      "last_auto_run": "2026-03-03T01:44:59.857Z",
+      "manual_review": true
+    },
+    "oyster": {
+      "locked_fields": [
+        "key_features",
+        "safety_warnings",
+        "other_features",
+        "notes",
+        "lookalikes",
+        "id",
+        "common_name",
+        "scientific_name",
+        "where",
+        "edibility",
+        "season",
+        "region",
+        "observable_traits"
+      ],
+      "last_auto_run": "2026-03-03T01:41:30.004Z",
+      "manual_review": true
+    },
+    "death_cap": {
+      "locked_fields": [
+        "key_features",
+        "safety_warnings",
+        "other_features",
+        "notes",
+        "lookalikes",
+        "id",
+        "common_name",
+        "scientific_name",
+        "where",
+        "edibility",
+        "season",
+        "region",
+        "observable_traits"
+      ],
+      "last_auto_run": "2026-03-03T01:41:31.101Z",
+      "manual_review": true
+    },
+    "fly_agaric": {
+      "locked_fields": [
+        "key_features",
+        "safety_warnings",
+        "other_features",
+        "notes",
+        "lookalikes",
+        "id",
+        "common_name",
+        "scientific_name",
+        "where",
+        "edibility",
+        "season",
+        "region",
+        "observable_traits"
+      ],
+      "last_auto_run": "2026-03-03T01:41:31.884Z",
+      "manual_review": true
+    },
+    "king_bolete": {
+      "locked_fields": [],
+      "last_auto_run": "2026-03-03T01:41:33.186Z",
+      "manual_review": true
+    },
+    "chicken_of_the_woods": {
+      "locked_fields": [],
+      "last_auto_run": "2026-03-03T01:41:34.037Z",
+      "manual_review": true
+    },
+    "lions_mane": {
+      "locked_fields": [],
+      "last_auto_run": "2026-03-03T01:41:35.044Z",
+      "manual_review": true
+    },
+    "matsutake": {
+      "locked_fields": [],
+      "last_auto_run": "2026-03-03T01:41:36.015Z",
+      "manual_review": true
+    },
+    "morel": {
+      "locked_fields": [],
+      "last_auto_run": "2026-03-03T01:41:37.047Z",
+      "manual_review": true
+    },
+    "destroying_angel": {
+      "locked_fields": [],
+      "last_auto_run": "2026-03-03T01:41:39.570Z",
+      "manual_review": true
+    },
+    "shaggy_mane": {
+      "locked_fields": [],
+      "last_auto_run": "2026-03-03T01:41:39.690Z",
+      "manual_review": true
+    },
+    "turkey_tail": {
+      "locked_fields": [],
+      "last_auto_run": "2026-03-03T01:41:41.848Z",
+      "manual_review": true
+    },
+    "hedgehog_mushroom": {
+      "locked_fields": [],
+      "last_auto_run": "2026-03-03T01:41:42.038Z",
+      "manual_review": true
+    },
+    "black_trumpet": {
+      "locked_fields": [],
+      "last_auto_run": "2026-03-03T01:41:42.991Z",
+      "manual_review": true
+    },
+    "candy_cap": {
+      "locked_fields": [],
+      "last_auto_run": "2026-03-03T01:41:44.038Z",
+      "manual_review": true
+    },
+    "sulfur_tuft": {
+      "locked_fields": [],
+      "last_auto_run": "2026-03-03T01:41:46.178Z",
+      "manual_review": false
+    },
+    "honey_mushroom": {
+      "locked_fields": [],
+      "last_auto_run": "2026-03-03T01:41:46.362Z",
+      "manual_review": true
+    },
+    "jack_o_lantern": {
+      "locked_fields": [],
+      "last_auto_run": "2026-03-03T01:41:47.325Z",
+      "manual_review": true
+    },
+    "amanita_velosa": {
+      "locked_fields": [],
+      "last_auto_run": "2026-03-03T01:41:48.332Z",
+      "manual_review": true
+    },
+    "blewit": {
+      "locked_fields": [],
+      "last_auto_run": "2026-03-03T01:41:49.395Z",
+      "manual_review": false
+    },
+    "fairy_ring": {
+      "locked_fields": [],
+      "last_auto_run": "2026-03-03T01:41:51.211Z",
+      "manual_review": true
+    },
+    "giant_puffball": {
+      "locked_fields": [],
+      "last_auto_run": "2026-03-03T01:41:51.373Z",
+      "manual_review": true
+    },
+    "red_belted_conk": {
+      "locked_fields": [],
+      "last_auto_run": "2026-03-03T01:41:52.361Z",
+      "manual_review": true
+    },
+    "reishi": {
+      "locked_fields": [],
+      "last_auto_run": "2026-03-03T01:41:54.247Z",
+      "manual_review": true
+    },
+    "cauliflower_mushroom": {
+      "locked_fields": [],
+      "last_auto_run": "2026-03-03T01:41:54.449Z",
+      "manual_review": true
+    },
+    "lobster_mushroom": {
+      "locked_fields": [],
+      "last_auto_run": "2026-03-03T01:41:56.394Z",
+      "manual_review": true
+    },
+    "death_angel": {
+      "locked_fields": [],
+      "last_auto_run": "2026-03-03T01:41:56.583Z",
+      "manual_review": true
+    },
+    "panther_cap": {
+      "locked_fields": [],
+      "last_auto_run": "2026-03-03T01:41:59.046Z",
+      "manual_review": true
+    },
+    "gemmed_amanita": {
+      "locked_fields": [],
+      "last_auto_run": "2026-03-03T01:41:59.242Z",
+      "manual_review": true
+    },
+    "deadly_galerina": {
+      "locked_fields": [],
+      "last_auto_run": "2026-03-03T01:42:00.230Z",
+      "manual_review": true
+    },
+    "shaggy_parasol": {
+      "locked_fields": [],
+      "last_auto_run": "2026-03-03T01:42:01.196Z",
+      "manual_review": true
+    },
+    "green_spored_parasol": {
+      "locked_fields": [],
+      "last_auto_run": "2026-03-03T01:42:02.196Z",
+      "manual_review": true
+    },
+    "admirable_bolete": {
+      "locked_fields": [],
+      "last_auto_run": "2026-03-03T01:42:03.221Z",
+      "manual_review": true
+    },
+    "butter_bolete": {
+      "locked_fields": [],
+      "last_auto_run": "2026-03-03T01:42:05.093Z",
+      "manual_review": true
+    },
+    "slippery_jack": {
+      "locked_fields": [],
+      "last_auto_run": "2026-03-03T01:42:05.329Z",
+      "manual_review": true
+    },
+    "satans_bolete": {
+      "locked_fields": [],
+      "last_auto_run": "2026-03-03T01:42:06.264Z",
+      "manual_review": true
+    },
+    "witchs_hat": {
+      "locked_fields": [],
+      "last_auto_run": "2026-03-03T01:42:07.282Z",
+      "manual_review": false
+    },
+    "violet_webcap": {
+      "locked_fields": [],
+      "last_auto_run": "2026-03-03T01:42:08.354Z",
+      "manual_review": false
+    },
+    "deadly_webcap": {
+      "locked_fields": [],
+      "last_auto_run": "2026-03-03T01:42:09.263Z",
+      "manual_review": true
+    },
+    "chanterelle_white": {
+      "locked_fields": [],
+      "last_auto_run": "2026-03-03T01:42:10.287Z",
+      "manual_review": true
+    },
+    "pig_ear": {
+      "locked_fields": [],
+      "last_auto_run": "2026-03-03T01:42:11.385Z",
+      "manual_review": true
+    },
+    "inky_cap": {
+      "locked_fields": [],
+      "last_auto_run": "2026-03-03T01:42:12.347Z",
+      "manual_review": false
+    },
+    "mica_cap": {
+      "locked_fields": [],
+      "last_auto_run": "2026-03-03T01:42:13.358Z",
+      "manual_review": false
+    },
+    "meadow_mushroom": {
+      "locked_fields": [],
+      "last_auto_run": "2026-03-03T01:42:14.323Z",
+      "manual_review": true
+    },
+    "horse_mushroom": {
+      "locked_fields": [],
+      "last_auto_run": "2026-03-03T01:42:15.315Z",
+      "manual_review": true
+    },
+    "prince_mushroom": {
+      "locked_fields": [],
+      "last_auto_run": "2026-03-03T01:42:16.272Z",
+      "manual_review": true
+    },
+    "yellow_stainer": {
+      "locked_fields": [],
+      "last_auto_run": "2026-03-03T01:42:17.305Z",
+      "manual_review": true
+    },
+    "shiitake_wild": {
+      "locked_fields": [],
+      "last_auto_run": "2026-03-03T01:42:18.355Z",
+      "manual_review": true
+    },
+    "enoki_wild": {
+      "locked_fields": [],
+      "last_auto_run": "2026-03-03T01:42:19.324Z",
+      "manual_review": true
+    },
+    "maitake": {
+      "locked_fields": [],
+      "last_auto_run": "2026-03-03T01:42:21.471Z",
+      "manual_review": true
+    },
+    "chaga": {
+      "locked_fields": [],
+      "last_auto_run": "2026-03-03T01:42:21.615Z",
+      "manual_review": true
+    },
+    "artists_conk": {
+      "locked_fields": [],
+      "last_auto_run": "2026-03-03T01:42:22.669Z",
+      "manual_review": true
+    },
+    "dyers_polypore": {
+      "locked_fields": [],
+      "last_auto_run": "2026-03-03T01:42:23.604Z",
+      "manual_review": true
+    },
+    "tinder_conk": {
+      "locked_fields": [],
+      "last_auto_run": "2026-03-03T01:42:24.666Z",
+      "manual_review": true
+    },
+    "bay_bolete": {
+      "locked_fields": [],
+      "last_auto_run": "2026-03-03T01:42:25.734Z",
+      "manual_review": true
+    },
+    "amanita_muscaria_var_guessowii": {
+      "locked_fields": [],
+      "last_auto_run": "2026-03-03T01:42:26.621Z",
+      "manual_review": true
+    },
+    "liberty_cap": {
+      "locked_fields": [],
+      "last_auto_run": "2026-03-03T01:42:27.758Z",
+      "manual_review": true
+    },
+    "waxy_cap": {
+      "locked_fields": [],
+      "last_auto_run": "2026-03-03T01:42:29.718Z",
+      "manual_review": false
+    },
+    "parasol_mushroom": {
+      "locked_fields": [],
+      "last_auto_run": "2026-03-03T01:42:29.831Z",
+      "manual_review": true
+    },
+    "milky_cap_indigo": {
+      "locked_fields": [],
+      "last_auto_run": "2026-03-03T01:42:30.887Z",
+      "manual_review": true
+    },
+    "saffron_milk_cap": {
+      "locked_fields": [],
+      "last_auto_run": "2026-03-03T01:42:32.875Z",
+      "manual_review": true
+    },
+    "short_stalked_russula": {
+      "locked_fields": [],
+      "last_auto_run": "2026-03-03T01:42:33.046Z",
+      "manual_review": false
+    },
+    "shrimp_russula": {
+      "locked_fields": [],
+      "last_auto_run": "2026-03-03T01:42:35.116Z",
+      "manual_review": true
+    },
+    "emetic_russula": {
+      "locked_fields": [],
+      "last_auto_run": "2026-03-03T01:42:35.308Z",
+      "manual_review": false
+    },
+    "fly_agaric_var_formosa": {
+      "locked_fields": [],
+      "last_auto_run": "2026-03-03T01:42:36.882Z",
+      "manual_review": true
+    },
+    "deer_mushroom": {
+      "locked_fields": [],
+      "last_auto_run": "2026-03-03T01:42:37.266Z",
+      "manual_review": false
+    },
+    "angel_wings": {
+      "locked_fields": [],
+      "last_auto_run": "2026-03-03T01:42:39.072Z",
+      "manual_review": true
+    },
+    "false_chanterelle": {
+      "locked_fields": [],
+      "last_auto_run": "2026-03-03T01:42:41.007Z",
+      "manual_review": false
+    },
+    "velvet_shank": {
+      "locked_fields": [],
+      "last_auto_run": "2026-03-03T01:42:41.009Z",
+      "manual_review": true
+    },
+    "paddy_straw": {
+      "locked_fields": [],
+      "last_auto_run": "2026-03-03T01:42:42.143Z",
+      "manual_review": true
+    },
+    "oyster_phoenix": {
+      "locked_fields": [],
+      "last_auto_run": "2026-03-03T01:42:44.441Z",
+      "manual_review": false
+    },
+    "red_hot_milk_cap": {
+      "locked_fields": [],
+      "last_auto_run": "2026-03-03T01:42:44.588Z",
+      "manual_review": false
+    },
+    "winter_chanterelle": {
+      "locked_fields": [],
+      "last_auto_run": "2026-03-03T01:42:45.579Z",
+      "manual_review": true
+    },
+    "coral_mushroom": {
+      "locked_fields": [],
+      "last_auto_run": "2026-03-03T01:42:46.677Z",
+      "manual_review": true
+    },
+    "witchs_butter": {
+      "locked_fields": [],
+      "last_auto_run": "2026-03-03T01:42:47.630Z",
+      "manual_review": true
+    },
+    "wood_ear": {
+      "locked_fields": [],
+      "last_auto_run": "2026-03-03T01:42:48.679Z",
+      "manual_review": true
+    },
+    "earthstar": {
+      "locked_fields": [],
+      "last_auto_run": "2026-03-03T01:42:49.663Z",
+      "manual_review": true
+    },
+    "stinkhorn": {
+      "locked_fields": [],
+      "last_auto_run": "2026-03-03T01:42:50.690Z",
+      "manual_review": true
+    },
+    "common_puffball": {
+      "locked_fields": [],
+      "last_auto_run": "2026-03-03T01:42:51.718Z",
+      "manual_review": true
+    },
+    "pear_shaped_puffball": {
+      "locked_fields": [],
+      "last_auto_run": "2026-03-03T01:42:53.547Z",
+      "manual_review": true
+    },
+    "amanita_smithiana": {
+      "locked_fields": [],
+      "last_auto_run": "2026-03-03T01:42:53.686Z",
+      "manual_review": true
+    },
+    "western_cauliflower": {
+      "locked_fields": [],
+      "last_auto_run": "2026-03-03T01:42:54.568Z",
+      "manual_review": true
+    },
+    "train_wrecker": {
+      "locked_fields": [],
+      "last_auto_run": "2026-03-03T01:42:55.703Z",
+      "manual_review": false
+    },
+    "woolly_chanterelle": {
+      "locked_fields": [],
+      "last_auto_run": "2026-03-03T01:42:56.750Z",
+      "manual_review": true
+    },
+    "golden_coral": {
+      "locked_fields": [],
+      "last_auto_run": "2026-03-03T01:42:57.709Z",
+      "manual_review": true
+    },
+    "orange_peel": {
+      "locked_fields": [],
+      "last_auto_run": "2026-03-03T01:42:58.721Z",
+      "manual_review": true
+    },
+    "false_morel": {
+      "locked_fields": [],
+      "last_auto_run": "2026-03-03T01:42:59.843Z",
+      "manual_review": true
+    },
+    "brain_mushroom": {
+      "locked_fields": [],
+      "last_auto_run": "2026-03-03T01:43:00.786Z",
+      "manual_review": true
+    },
+    "scaly_chanterelle": {
+      "locked_fields": [],
+      "last_auto_run": "2026-03-03T01:43:01.606Z",
+      "manual_review": true
+    },
+    "bears_head": {
+      "locked_fields": [],
+      "last_auto_run": "2026-03-03T01:43:02.723Z",
+      "manual_review": true
+    },
+    "coral_tooth": {
+      "locked_fields": [],
+      "last_auto_run": "2026-03-03T01:43:03.715Z",
+      "manual_review": true
+    },
+    "white_matsutake": {
+      "locked_fields": [],
+      "last_auto_run": "2026-03-03T01:43:05.716Z",
+      "manual_review": false
+    },
+    "zellers_bolete": {
+      "locked_fields": [],
+      "last_auto_run": "2026-03-03T01:43:05.895Z",
+      "manual_review": true
+    },
+    "spring_king": {
+      "locked_fields": [],
+      "last_auto_run": "2026-03-03T01:43:06.864Z",
+      "manual_review": true
+    },
+    "old_man_of_the_woods": {
+      "locked_fields": [],
+      "last_auto_run": "2026-03-03T01:43:07.886Z",
+      "manual_review": true
+    },
+    "birch_bolete": {
+      "locked_fields": [],
+      "last_auto_run": "2026-03-03T01:43:08.865Z",
+      "manual_review": true
+    },
+    "aspen_bolete": {
+      "locked_fields": [],
+      "last_auto_run": "2026-03-03T01:43:09.883Z",
+      "manual_review": true
+    },
+    "painted_bolete": {
+      "locked_fields": [],
+      "last_auto_run": "2026-03-03T01:43:10.995Z",
+      "manual_review": true
+    },
+    "woolly_pine_spike": {
+      "locked_fields": [],
+      "last_auto_run": "2026-03-03T01:43:12.870Z",
+      "manual_review": false
+    },
+    "parrot_waxy_cap": {
+      "locked_fields": [],
+      "last_auto_run": "2026-03-03T01:43:14.182Z",
+      "manual_review": false
+    },
+    "scarlet_waxy_cap": {
+      "locked_fields": [],
+      "last_auto_run": "2026-03-03T01:43:14.343Z",
+      "manual_review": false
+    },
+    "fragrant_funnel": {
+      "locked_fields": [],
+      "last_auto_run": "2026-03-03T01:43:16.550Z",
+      "manual_review": false
+    },
+    "ivory_funnel": {
+      "locked_fields": [],
+      "last_auto_run": "2026-03-03T01:43:17.916Z",
+      "manual_review": true
+    },
+    "sweat_producing_clitocybe": {
+      "locked_fields": [],
+      "last_auto_run": "2026-03-03T01:43:19.129Z",
+      "manual_review": false
+    },
+    "amethyst_deceiver": {
+      "locked_fields": [],
+      "last_auto_run": "2026-03-03T01:43:19.255Z",
+      "manual_review": false
+    },
+    "common_laccaria": {
+      "locked_fields": [],
+      "last_auto_run": "2026-03-03T01:43:20.278Z",
+      "manual_review": false
+    },
+    "oyster_king": {
+      "locked_fields": [],
+      "last_auto_run": "2026-03-03T01:43:22.097Z",
+      "manual_review": false
+    },
+    "nameko": {
+      "locked_fields": [],
+      "last_auto_run": "2026-03-03T01:43:22.283Z",
+      "manual_review": true
+    },
+    "russeted_collybia": {
+      "locked_fields": [],
+      "last_auto_run": "2026-03-03T01:43:23.269Z",
+      "manual_review": false
+    },
+    "cauliflower_coral": {
+      "locked_fields": [],
+      "last_auto_run": "2026-03-03T01:43:24.147Z",
+      "manual_review": true
+    },
+    "crested_coral": {
+      "locked_fields": [],
+      "last_auto_run": "2026-03-03T01:43:25.279Z",
+      "manual_review": true
+    },
+    "dead_mans_fingers": {
+      "locked_fields": [],
+      "last_auto_run": "2026-03-03T01:43:26.286Z",
+      "manual_review": true
+    },
+    "carbon_antlers": {
+      "locked_fields": [],
+      "last_auto_run": "2026-03-03T01:43:27.268Z",
+      "manual_review": true
+    },
+    "yellow_morel": {
+      "locked_fields": [],
+      "last_auto_run": "2026-03-03T01:43:28.324Z",
+      "manual_review": true
+    },
+    "half_free_morel": {
+      "locked_fields": [],
+      "last_auto_run": "2026-03-03T01:43:29.283Z",
+      "manual_review": true
+    },
+    "hen_of_the_woods": {
+      "locked_fields": [],
+      "last_auto_run": "2026-03-03T01:43:30.154Z",
+      "manual_review": true
+    },
+    "berkley_polypore": {
+      "locked_fields": [],
+      "last_auto_run": "2026-03-03T01:43:32.203Z",
+      "manual_review": true
+    },
+    "umbrella_polypore": {
+      "locked_fields": [],
+      "last_auto_run": "2026-03-03T01:43:33.674Z",
+      "manual_review": false
+    },
+    "birch_polypore": {
+      "locked_fields": [],
+      "last_auto_run": "2026-03-03T01:43:33.862Z",
+      "manual_review": true
+    },
+    "cinnabar_chanterelle": {
+      "locked_fields": [],
+      "last_auto_run": "2026-03-03T01:43:34.800Z",
+      "manual_review": true
+    },
+    "golden_trumpets": {
+      "locked_fields": [],
+      "last_auto_run": "2026-03-03T01:43:35.811Z",
+      "manual_review": false
+    },
+    "penny_bun": {
+      "locked_fields": [],
+      "last_auto_run": "2026-03-03T01:43:36.722Z",
+      "manual_review": true
+    },
+    "coccora": {
+      "locked_fields": [],
+      "last_auto_run": "2026-03-03T01:43:37.840Z",
+      "manual_review": true
+    },
+    "western_giant_puffball": {
+      "locked_fields": [],
+      "last_auto_run": "2026-03-03T01:43:38.825Z",
+      "manual_review": true
+    },
+    "cloud_ear": {
+      "locked_fields": [],
+      "last_auto_run": "2026-03-03T01:43:41.247Z",
+      "manual_review": true
+    },
+    "split_gill": {
+      "locked_fields": [],
+      "last_auto_run": "2026-03-03T01:43:41.384Z",
+      "manual_review": false
+    },
+    "golden_spindles": {
+      "locked_fields": [],
+      "last_auto_run": "2026-03-03T01:43:43.619Z",
+      "manual_review": true
+    },
+    "elfin_saddle": {
+      "locked_fields": [],
+      "last_auto_run": "2026-03-03T01:43:43.769Z",
+      "manual_review": true
+    },
+    "black_elfin_saddle": {
+      "locked_fields": [],
+      "last_auto_run": "2026-03-03T01:43:45.760Z",
+      "manual_review": true
+    },
+    "western_amethyst_laccaria": {
+      "locked_fields": [],
+      "last_auto_run": "2026-03-03T01:43:46.852Z",
+      "manual_review": false
+    },
+    "bleeding_tooth": {
+      "locked_fields": [],
+      "last_auto_run": "2026-03-03T01:43:47.066Z",
+      "manual_review": true
+    },
+    "hawks_wing": {
+      "locked_fields": [],
+      "last_auto_run": "2026-03-03T01:43:49.097Z",
+      "manual_review": true
+    },
+    "toothed_jelly": {
+      "locked_fields": [],
+      "last_auto_run": "2026-03-03T01:43:49.227Z",
+      "manual_review": true
+    },
+    "conifer_tuft": {
+      "locked_fields": [],
+      "last_auto_run": "2026-03-03T01:43:50.214Z",
+      "manual_review": false
+    },
+    "brick_cap": {
+      "locked_fields": [],
+      "last_auto_run": "2026-03-03T01:43:51.251Z",
+      "manual_review": false
+    },
+    "gem_studded_puffball": {
+      "locked_fields": [],
+      "last_auto_run": "2026-03-03T01:43:52.134Z",
+      "manual_review": true
+    },
+    "pestle_puffball": {
+      "locked_fields": [],
+      "last_auto_run": "2026-03-03T01:43:53.255Z",
+      "manual_review": true
+    },
+    "brown_roll_rim": {
+      "locked_fields": [],
+      "last_auto_run": "2026-03-03T01:43:54.359Z",
+      "manual_review": true
+    },
+    "jack_o_lantern_eastern": {
+      "locked_fields": [],
+      "last_auto_run": "2026-03-03T01:43:55.226Z",
+      "manual_review": false
+    },
+    "earthball": {
+      "locked_fields": [],
+      "last_auto_run": "2026-03-03T01:43:56.251Z",
+      "manual_review": true
+    },
+    "dung_roundhead": {
+      "locked_fields": [],
+      "last_auto_run": "2026-03-03T01:43:57.268Z",
+      "manual_review": true
+    },
+    "shaggy_scalycap": {
+      "locked_fields": [],
+      "last_auto_run": "2026-03-03T01:43:58.324Z",
+      "manual_review": false
+    },
+    "white_saddle": {
+      "locked_fields": [],
+      "last_auto_run": "2026-03-03T01:44:00.291Z",
+      "manual_review": true
+    },
+    "ochre_spreading_tooth": {
+      "locked_fields": [],
+      "last_auto_run": "2026-03-03T01:44:00.418Z",
+      "manual_review": true
+    },
+    "gassy_webcap": {
+      "locked_fields": [],
+      "last_auto_run": "2026-03-03T01:44:02.938Z",
+      "manual_review": false
+    },
+    "purple_fairy_club": {
+      "locked_fields": [],
+      "last_auto_run": "2026-03-03T01:44:04.094Z",
+      "manual_review": true
+    },
+    "conifer_coral": {
+      "locked_fields": [],
+      "last_auto_run": "2026-03-03T01:44:04.207Z",
+      "manual_review": true
+    },
+    "purple_coral": {
+      "locked_fields": [],
+      "last_auto_run": "2026-03-03T01:44:06.097Z",
+      "manual_review": true
+    },
+    "golden_scruffy_collybia": {
+      "locked_fields": [],
+      "last_auto_run": "2026-03-03T01:44:06.240Z",
+      "manual_review": false
+    },
+    "western_painted_suillus": {
+      "locked_fields": [],
+      "last_auto_run": "2026-03-03T01:44:08.283Z",
+      "manual_review": true
+    },
+    "short_stemmed_slippery_jack": {
+      "locked_fields": [],
+      "last_auto_run": "2026-03-03T01:44:08.600Z",
+      "manual_review": true
+    },
+    "woolly_gomphus": {
+      "locked_fields": [],
+      "last_auto_run": "2026-03-03T01:44:09.472Z",
+      "manual_review": true
+    },
+    "fried_chicken_mushroom": {
+      "locked_fields": [],
+      "last_auto_run": "2026-03-03T01:44:10.430Z",
+      "manual_review": false
+    },
+    "yellowfoot": {
+      "locked_fields": [],
+      "last_auto_run": "2026-03-03T01:44:11.293Z",
+      "manual_review": true
+    },
+    "rosy_gomphidius": {
+      "locked_fields": [],
+      "last_auto_run": "2026-03-03T01:44:13.504Z",
+      "manual_review": false
+    },
+    "chicken_fat_suillus": {
+      "locked_fields": [],
+      "last_auto_run": "2026-03-03T01:44:14.752Z",
+      "manual_review": true
+    },
+    "delicious_milky_cap": {
+      "locked_fields": [],
+      "last_auto_run": "2026-03-03T01:44:14.759Z",
+      "manual_review": true
+    },
+    "slimy_spike": {
+      "locked_fields": [],
+      "last_auto_run": "2026-03-03T01:44:17.017Z",
+      "manual_review": false
+    },
+    "stropharia_wine_cap": {
+      "locked_fields": [],
+      "last_auto_run": "2026-03-03T01:44:18.433Z",
+      "manual_review": true
+    },
+    "horn_of_plenty": {
+      "locked_fields": [],
+      "last_auto_run": "2026-03-03T01:44:18.437Z",
+      "manual_review": true
+    },
+    "porcini": {
+      "locked_fields": [],
+      "last_auto_run": "2026-03-03T01:44:19.449Z",
+      "manual_review": true
+    },
+    "man_on_horseback": {
+      "locked_fields": [],
+      "last_auto_run": "2026-03-03T01:44:20.588Z",
+      "manual_review": false
+    },
+    "green_cracking_russula": {
+      "locked_fields": [],
+      "last_auto_run": "2026-03-03T01:44:21.643Z",
+      "manual_review": false
+    },
+    "oak_loving_collybia": {
+      "locked_fields": [],
+      "last_auto_run": "2026-03-03T01:44:22.444Z",
+      "manual_review": false
+    },
+    "velvet_pax": {
+      "locked_fields": [],
+      "last_auto_run": "2026-03-03T01:44:24.914Z",
+      "manual_review": false
+    }
+  }
+}

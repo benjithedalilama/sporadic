@@ -1,0 +1,65 @@
+{
+  "id": "death_angel",
+  "common_name": "Eastern Destroying Angel",
+  "scientific_name": "Amanita bisporigera",
+  "key_features": [
+    "The cap is 3-13 cm wide and, depending on its age, ranges in shape from egg-shaped to convex to somewhat flattened.",
+    "The cap surface is smooth and white, sometimes with a pale tan- or cream-colored tint in the center.",
+    "The surface is either dry or, when the environment is moist, slightly sticky.",
+    "The flesh is thin and white, and does not change color when bruised.",
+    "The margin of the cap, which is rolled inwards in young specimens, does not have striations (grooves), and lacks volval remnants."
+  ],
+  "other_features": [],
+  "where": "Like most other Amanita species, A. bisporigera is thought to form mycorrhizal relationships with trees. This is a mutually beneficial relationship where the hyphae of the fungus grow around the roots of trees, enabling the fungus to receive moisture, protection and nutritive byproducts of the tree, and giving the tree greater access to soil nutrients. Fruit bodies of A. bisporigera are found on the ground growing either solitarily, scattered, or in groups in mixed coniferous and deciduous forests; they tend to appear during summer and early fall. The fruit bodies are commonly found near oak, but have been reported in birch-aspen areas in the west. It is most commonly found in eastern North America, and rare in western North America. It is widely distributed in Canada, and its range extends south to Mexico. The species has also been found in Colombia, where it may have been introduced from trees exported for use in pine plantations.",
+  "edibility": "deadly",
+  "season": "Unknown",
+  "region": [
+    "pacific_northwest"
+  ],
+  "notes": "The cap is 3-13 cm wide and, depending on its age, ranges in shape from egg-shaped to convex to somewhat flattened. The cap surface is smooth and white, sometimes with a pale tan- or cream-colored tint in the center. The surface is either dry or, when the environment is moist, slightly sticky. The flesh is thin and white, and does not change color when bruised. The margin of the cap, which is rolled inwards in young specimens, does not have striations (grooves), and lacks volval remnants. The gills, also white, are crowded closely together. They are either free from attachment to the stipe or just barely reach it. The lamellulae (short gills that do not extend all the way to the stipe) are numerous, and gradually narrow.\n\nThe white stipe is 6 – by 0.7 – thick, solid (i.e., not hollow), and tapers slightly upward. The surface, in young specimens especially, is frequently floccose (covered with tufts of soft hair), fibrillose (covered with small slender fibers), or squamulose (covered with small scales); there may be fine grooves along its length. The bulb at the base of the stipe is spherical or nearly so. The delicate ring on the upper part of the stipe is a remnant of the partial veil that extends from the cap margin to the stalk and covers the gills during development. It is white, thin, membranous, and hangs like a skirt. When young, the mushrooms are enveloped in a membrane called the universal veil, which stretches from the top of the cap to the bottom of the stipe, imparting an oval, egg-like appearance. In mature fruit bodies, the veil's remnants form a membrane around the base, the volva, like an eggshell-shaped cup. On occasion, however, the volva remains underground or gets torn up during development. It is white, sometimes lobed, and may become pressed closely to the stipe. The volva is up to 3.8 cm in height (measured from the base of the bulb), and is about 2 mm thick midway between the top and the base attachment. The mushroom's odor has been described as \"pleasant to somewhat nauseous\", becoming more cloying as the fruit body ages. The cap flesh turns yellow when a solution of potassium hydroxide (KOH, 5–10%) is applied (a common chemical test used in mushroom identification). This characteristic chemical reaction is shared with A. ocreata and A. virosa, although some authors have expressed doubt about the identity of North American A. virosa, suggesting those collections may represent four-spored A. bisporigera. Tulloss suggests that reports of A. bisporigera that do not turn yellow with KOH were actually based on white forms of A. phalloides. Findings from the Chiricahua Mountains of Arizona and in central Mexico, although \"nearly identical\" to A. bisporigera, do not stain yellow with KOH; their taxonomic status has not been investigated in detail.",
+  "lookalikes": [],
+  "observable_traits": {
+    "habitat": {
+      "substrate": [
+        "soil"
+      ]
+    },
+    "cap": {
+      "shape": [
+        "convex"
+      ],
+      "color_hex": [],
+      "size_range_cm": [
+        0,
+        0
+      ]
+    },
+    "hymenium": {
+      "type": "gills",
+      "gill_attachment": "free"
+    },
+    "stalk": {
+      "present": true,
+      "ring": true,
+      "volva": true
+    },
+    "flesh": {
+      "color_hex": [],
+      "color_change": "none"
+    },
+    "spore_print": {
+      "color_hex": []
+    },
+    "smell": "none",
+    "bruising": {
+      "bruises": false
+    }
+  },
+  "safety_warnings": [
+    "DEADLY: Contains amatoxins — even a small amount can be fatal",
+    "Symptoms delayed 6-12 hours after ingestion",
+    "Causes irreversible liver and kidney failure",
+    "No antidote — seek emergency medical care immediately if ingestion is suspected",
+    "Closely resembles edible button mushrooms and meadow mushrooms when young"
+  ]
+}

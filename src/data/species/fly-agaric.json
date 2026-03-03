@@ -1,0 +1,100 @@
+{
+  "id": "fly_agaric",
+  "common_name": "Fly Agaric",
+  "scientific_name": "Amanita muscaria",
+  "key_features": [
+    "Bright red cap covered with white to yellowish warts (remnants of universal veil)",
+    "White gills, free from the stalk",
+    "Prominent white ring (skirt) on the upper stalk",
+    "Bulbous base with concentric rings of white volva remnants",
+    "Cap 8-20 cm wide, convex becoming flat with age"
+  ],
+  "other_features": [
+    "The classic 'toadstool' mushroom of fairy tales and folklore",
+    "Contains ibotenic acid and muscimol -- toxic psychoactive compounds",
+    "White warts on cap can wash off in rain, leaving a plain red-orange cap",
+    "Mycorrhizal, commonly found under pines, spruces, birches, and oaks"
+  ],
+  "where": "Mycorrhizal with conifers and hardwoods, especially pines, spruces, birches, and oaks. Found in forests, woodland edges, and grassy areas near host trees. Often grows in small groups or fairy rings.",
+  "edibility": "toxic",
+  "season": "Late summer through fall (August-November). Occasionally in winter months in coastal California.",
+  "region": [
+    "northern_california",
+    "pacific_northwest"
+  ],
+  "notes": "The most recognizable mushroom in the world. Contains ibotenic acid and muscimol rather than the deadly amatoxins found in other Amanita species. Poisoning is rarely fatal with modern medical treatment but causes significant gastrointestinal and neurological symptoms. Cap color can fade from bright red to orange after rain washes away pigment. White warts may also wash off, making rain-washed specimens harder to identify.",
+  "lookalikes": [
+    {
+      "species_id": "fly_agaric_var_formosa",
+      "common_name": "Yellow-orange Fly Agaric",
+      "danger_level": "caution",
+      "distinguishing_features": [
+        "Yellow to orange cap instead of red",
+        "Otherwise very similar in structure and toxicity"
+      ]
+    },
+    {
+      "species_id": "caesar_mushroom",
+      "common_name": "Caesar's Mushroom",
+      "danger_level": "safe",
+      "distinguishing_features": [
+        "Orange cap without white warts",
+        "Yellow gills and stalk (not white)",
+        "Prominent sac-like volva at base"
+      ]
+    }
+  ],
+  "observable_traits": {
+    "habitat": {
+      "substrate": [
+        "soil"
+      ]
+    },
+    "cap": {
+      "shape": [
+        "convex",
+        "flat"
+      ],
+      "color_hex": [
+        "#CC0000",
+        "#E03020",
+        "#D44000"
+      ],
+      "size_range_cm": [
+        8,
+        20
+      ]
+    },
+    "hymenium": {
+      "type": "gills",
+      "gill_attachment": "free"
+    },
+    "stalk": {
+      "present": true,
+      "ring": true,
+      "volva": true
+    },
+    "flesh": {
+      "color_hex": [
+        "#FFFFFF"
+      ],
+      "color_change": "none"
+    },
+    "spore_print": {
+      "color_hex": [
+        "#FFFFFF",
+        "#FAF8F5"
+      ]
+    },
+    "smell": "none",
+    "bruising": {
+      "bruises": false
+    }
+  },
+  "safety_warnings": [
+    "TOXIC: Contains ibotenic acid and muscimol -- causes nausea, vomiting, confusion, and delirium",
+    "Do not consume under any circumstances -- poisoning requires medical attention",
+    "Rain-washed specimens may lose white warts and appear as a plain red-orange cap, making identification harder",
+    "Unlike deadly Amanita species (Death Cap, Destroying Angel), Fly Agaric does not contain amatoxins -- fatalities are rare but poisoning is serious"
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "id": "honey_mushroom",
+  "common_name": "Honey Mushroom",
+  "scientific_name": "Armillaria mellea",
+  "key_features": [
+    "The basidiocarp of each has a smooth cap 3 to 15 cm in diameter, convex at first but becoming flattened with age often with a central raised umbo, later becoming somewhat dish-shaped.",
+    "The margins of the cap are often arched at maturity and the surface is sticky when wet.",
+    "Though typically honey-coloured, this fungus is rather variable in appearance and sometimes has a few dark, hairy scales near the centre somewhat radially arranged.",
+    "The gills are white at first, sometimes becoming pinkish-yellow or discoloured with age, broad and fairly distant, attached to the stipe at right angles or are slightly decurrent.",
+    "The flesh of the cap is whitish and has a sweetish odour and flavour with a tinge of bitterness."
+  ],
+  "other_features": [],
+  "where": "Armillaria mellea is widespread in northern temperate zones. It has been found throughout North America, and in Europe and northern Asia. It has been introduced to South Africa. It grows parasitically on a large number of broadleaf trees. It fruits in dense clusters at the base of trunks or stumps.\n\nArmillaria mellea prefers moist soil and lower soil temperatures but it can also withstand extreme temperatures, such as forest fires, due to the protection of the soil. It is found in many kinds of landscapes, including gardens, parks, vineyards, tree production areas, and natural landscapes.\n\nArmillaria mellea typically is symbiotic with hardwood trees and conifers, including orchards, planted forests, vineyards, and a few herbaceous plants. It infects new hosts through rhizomorphs and basidiospores. It is rare for basidiospores to be successful in infecting new hosts and often colonize woody debris instead, but rhizomorphs, however, can grow up to ten feet long in order to find a new host.\n\nThere are few signs, and they are often difficult to observe. The most prominent sign is honey-coloured mushrooms at the base of the infected plant. Additional signs include white, fan-shaped mycelia and black rhizomorphs with diameters between 1/32 and 1/8 in. These usually are not as noticeable because they occur beneath the bark and in the soil, respectively. The symptoms are much more numerous, including slower growth, dieback of branches, yellowing foliage, rotted wood at base and/or roots, external cankers, cracking bark, bleeding stem, leaf wilting, defoliation, and rapid death. Leaf wilting, defoliation, and dieback occur after the destruction of the cambium.\n\nIt is one of the most common causes of death in trees and shrubs in both natural and cultivated habitats, and cause steady and substantial losses.",
+  "edibility": "edible",
+  "season": "Unknown",
+  "region": [
+    "northern_california",
+    "pacific_northwest"
+  ],
+  "notes": "The basidiocarp of each has a smooth cap 3 to 15 cm in diameter, convex at first but becoming flattened with age often with a central raised umbo, later becoming somewhat dish-shaped. The margins of the cap are often arched at maturity and the surface is sticky when wet. Though typically honey-coloured, this fungus is rather variable in appearance and sometimes has a few dark, hairy scales near the centre somewhat radially arranged. The gills are white at first, sometimes becoming pinkish-yellow or discoloured with age, broad and fairly distant, attached to the stipe at right angles or are slightly decurrent. The flesh of the cap is whitish and has a sweetish odour and flavour with a tinge of bitterness.\n\nThe stipe is 5-20 cm long and 0.5-3.5 cm in diameter. It is fibrillose and of a firm spongy consistency at first but later becomes hollow. It is cylindrical and tapers to a point at its base where it is fused to the stipes of other mushrooms in the clump. It is whitish at the upper end and brownish-yellow below, often with a very dark-coloured base. There is a broad persistent skin-like ring attached to the upper part of the stipe. This has a velvety margin and yellowish fluff underneath and extends outwards as a white partial veil protecting the gills when young.\n\nUnder the microscope, the spores are approximately elliptical, 6–9 by 5–7 μm, inamyloid with prominent apiculi (short, pointed projections) at the base. The spore print is white. The basidia (spore-producing structures) lack basal clamps.\n\nThe main part of the fungus is underground where a mat of mycelial threads may extend for great distances. They are bundled together in rhizomorphs that are black in this species. The fungal body is not bioluminescent but its mycelia are luminous when in active growth.",
+  "lookalikes": [],
+  "observable_traits": {
+    "habitat": {
+      "substrate": [
+        "dead_wood",
+        "living_wood"
+      ]
+    },
+    "cap": {
+      "shape": [
+        "convex"
+      ],
+      "color_hex": [],
+      "size_range_cm": [
+        0,
+        0
+      ]
+    },
+    "hymenium": {
+      "type": "gills",
+      "gill_attachment": "attached"
+    },
+    "stalk": {
+      "present": true,
+      "ring": true,
+      "volva": false
+    },
+    "flesh": {
+      "color_hex": [],
+      "color_change": "none"
+    },
+    "spore_print": {
+      "color_hex": []
+    },
+    "smell": "none",
+    "bruising": {
+      "bruises": false
+    }
+  },
+  "safety_warnings": []
+}

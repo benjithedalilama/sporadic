@@ -1,0 +1,56 @@
+{
+  "id": "bleeding_tooth",
+  "common_name": "Bleeding Tooth",
+  "scientific_name": "Hydnellum peckii",
+  "key_features": [
+    "Hydnellum peckii is a stipitate hydnoid fungus, meaning that it has a cap atop a stipe (stem), and a form resembling a Hydnum—characterized by a teeth-like hymenium, rather than gills or pores on the underside of the cap."
+  ],
+  "other_features": [],
+  "where": "Hydnellum peckii is a mycorrhizal fungus, and as such establishes a mutualistic relationship with the roots of certain trees (referred to as \"hosts\"), in which the fungus exchanges minerals and amino acids extracted from the soil for fixed carbon from the host. The subterranean hyphae of the fungus grow a sheath of tissue around the rootlets of a broad range of tree species, in an intimate association that is especially beneficial to the host (termed ectomycorrhizal), as the fungus produces enzymes that mineralize organic compounds and facilitate the transfer of nutrients to the tree.\n\nIt forms ectomycorrhizal associations primarily with conifer species such as Picea abies and Pinus sylvestris, exchanging soil nutrients for photosynthetically derived carbon from its host trees. Field studies suggest that it prefers acidic, moss-covered soils and can act as a bioindicator of undisturbed old-growth forest ecosystems. .The ectomycorrhizal structures of H. peckii are among a few in the Bankeraceae that have been studied in detail. They are characterized by a plectenchymatous mantle—a layer of tissue made of hyphae tightly arranged in a parallel orientation, or palisade, and which rarely branch or overlap each other. These hyphae, along with adhering mineral soil particles, are embedded in a gelatinous matrix. The hyphae of the ectomycorrhizae can become chlamydospores, an adaptation that helps the fungus tolerate unfavorable conditions. Chlamydospores of H. peckii have a peculiar structure—markedly distinct from those of other Bankeraceae—with thick, smooth inner walls and an outer wall that is split radially into warts. The most striking characteristic of the ectomycorrhizae as a whole is the way the black outer layers of older sections are shed, giving a \"carbonized appearance\". The majority of the underground biomass of the fungus is concentrated near the surface, most likely as \"mycelial mats\"—dense clusters of ectomycorrhizae and mycelium. The mycelium is also known to extend far beyond the site of the fruit bodies, as far as 337 cm away.\n\nMolecular techniques have been developed to help with conservation efforts of stipitate hydnoid fungi, including H. peckii. While the distribution of the fungus has traditionally been determined by counting the fruit bodies, this method has a major drawback in that fruit bodies are not produced consistently every year, and the absence of fruit bodies is not an indication of the absence of its mycelium in the soil. More modern techniques using the polymerase chain reaction to assess the presence of the fungal DNA in the soil have helped alleviate the issues in monitoring the presence and distribution of fungi mycelia.\n\nThe fruit bodies of Hydnellum peckii are found growing solitary, scattered, or clustered together on the ground under conifers, often among mosses and pine needle litter. H. peckii is a \"late-stage\" fungus that, in boreal forests dominated by jack pine, typically begins associating with more mature hosts once the canopy has closed. A preference for mountainous or subalpine ecosystems has been noted.\n\nThe fungus has a wide distribution in North America, and is particularly common in the Pacific Northwest; its range extends north to Alaska and east to North Carolina. In the Puget Sound area of the U.S. state of Washington, it is found in association with Douglas-fir, fir, and hemlock. Along the Oregon Coast it has been collected under lodgepole pine. In addition to North America, the mushroom is widespread in Europe, and its presence has been documented in Italy, Germany, and Scotland. The species is common in the latter location, but becoming increasingly rare in several European countries, such as Norway, The Netherlands, and the Czech Republic. Increased pollution in central Europe has been suggested as one possible factor in the mushroom's decline there. Reports from Iran in 2008 and Korea in 2010 were the first outside Europe and North America.",
+  "edibility": "toxic",
+  "season": "Unknown",
+  "region": [
+    "northern_california",
+    "pacific_northwest"
+  ],
+  "notes": "As in all mushroom-producing fungi, the fruit bodies (sporocarps) are the reproductive structures that are produced from fungal mycelium when the appropriate environmental conditions of temperature, humidity and nutrient availability are met. Hydnellum peckii is a stipitate hydnoid fungus, meaning that it has a cap atop a stipe (stem), and a form resembling a Hydnum—characterized by a teeth-like hymenium, rather than gills or pores on the underside of the cap. Fruit bodies growing closely together often appear to fuse together (this is called \"confluence\"). They can reach a height of up to 10.5 cm. Fresh fruit bodies exude a striking, thick red fluid when they are moist, present even in young specimens, which are lumplike in appearance.\n\n\n\nThe cap's surface is convex to flattened, more or less uneven and sometimes slightly depressed in the center. It is usually densely covered with \"hairs\" that give it a texture similar to felt or velvet; these hairs are sloughed off in age, leaving the caps of mature specimens smooth. Its shape varies from somewhat round to irregular, 4 to 10 cm, or even as much as 20 cm wide as a result of confluence. The cap is initially whitish, but later turns slightly brownish, with irregular dark-brown to nearly black blotches where it is bruised. In maturity, the surface is fibrous and tough, scaly and jagged, grayish brown in the upper part of the cap, and somewhat woody. The flesh is a pale pinkish brown. The spore print is brown.\n\nThe spines are slender, cylindrical and tapering (terete), less than 5 mm long, and become shorter closer to the cap edge. They are crowded together, with typically between three and five teeth per square millimeter. Pinkish white initially, they age to a grayish brown. The stem is thick, very short, and often deformed. It becomes bulbous where it penetrates the ground, and may root into the soil for several centimeters. Although it may reach up to 5 cm in total length, and is 1 to 3 cm wide, only about 0.1 to 1 cm appear above ground. The upper part is covered with the same teeth found on the underside of the cap, whereas the lower part is hairy and often encases debris from the forest floor. The odor of the fruit body has been described as \"mild to disagreeable\", or, as Banker suggested in his original description, similar to hickory nuts.",
+  "lookalikes": [],
+  "observable_traits": {
+    "habitat": {
+      "substrate": [
+        "soil",
+        "moss"
+      ]
+    },
+    "cap": {
+      "shape": [
+        "convex"
+      ],
+      "color_hex": [],
+      "size_range_cm": [
+        0,
+        0
+      ]
+    },
+    "hymenium": {
+      "type": "teeth"
+    },
+    "stalk": {
+      "present": true,
+      "ring": false,
+      "volva": false
+    },
+    "flesh": {
+      "color_hex": [],
+      "color_change": "none"
+    },
+    "spore_print": {
+      "color_hex": []
+    },
+    "smell": "none",
+    "bruising": {
+      "bruises": false
+    }
+  },
+  "safety_warnings": []
+}

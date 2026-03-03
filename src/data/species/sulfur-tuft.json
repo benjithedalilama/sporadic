@@ -1,0 +1,58 @@
+{
+  "id": "sulfur_tuft",
+  "common_name": "Sulfur Tuft",
+  "scientific_name": "Hypholoma fasciculare",
+  "key_features": [
+    "The crowded gills are initially yellow but darken to a distinctive green colour as the blackish spores develop on the yellow flesh."
+  ],
+  "other_features": [],
+  "where": "Hypholoma fasciculare grows prolifically on the dead wood of both deciduous and coniferous trees. It is more commonly found on decaying deciduous wood due to the lower lignin content of this wood relative to coniferous wood. Hypholoma fasciculare is widespread and abundant in northern Europe and North America. It has been recorded from Iran, and also eastern Anatolia in Turkey. It can appear anytime from spring to autumn.",
+  "edibility": "caution",
+  "season": "Unknown",
+  "region": [
+    "northern_california",
+    "pacific_northwest"
+  ],
+  "notes": "The hemispherical cap ranges from 2-8 cm in diameter. It is smooth and sulphur yellow with an orange-brown centre and whitish margin. The crowded gills are initially yellow but darken to a distinctive green colour as the blackish spores develop on the yellow flesh. It has a purple-brown spore print. The stipe is 3-12 cm tall and 3–10 mm wide, light yellow, orange-brown below, often with an indistinct ring zone coloured dark by the spores. The taste is very bitter.",
+  "lookalikes": [],
+  "observable_traits": {
+    "habitat": {
+      "substrate": [
+        "dead_wood"
+      ]
+    },
+    "cap": {
+      "shape": [
+        "convex"
+      ],
+      "color_hex": [],
+      "size_range_cm": [
+        0,
+        0
+      ]
+    },
+    "hymenium": {
+      "type": "gills"
+    },
+    "stalk": {
+      "present": true,
+      "ring": false,
+      "volva": false
+    },
+    "flesh": {
+      "color_hex": [],
+      "color_change": "none"
+    },
+    "spore_print": {
+      "color_hex": []
+    },
+    "smell": "none",
+    "bruising": {
+      "bruises": false
+    }
+  },
+  "safety_warnings": [
+    "The toxicity of sulfur tuft mushrooms has been attributed, at least partially, to the toxic steroids fasciculol E and fasciculol F (in mice, with LD50(i.p.) values of 50 mg/kg and 168 mg/kg, respectively).",
+    "The autopsy of one fatality revealed fulminant hepatitis reminiscent of amatoxin poisoning, along with involvement of kidneys and myocardium."
+  ]
+}

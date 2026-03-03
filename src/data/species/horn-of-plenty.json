@@ -1,0 +1,65 @@
+{
+  "id": "horn_of_plenty",
+  "common_name": "Horn of Plenty",
+  "scientific_name": "Craterellus cornucopioides",
+  "key_features": [
+    "fallax when they are recognized as separate species.",
+    "clamp connections absent.\" \"[A] relatively distinctive mushroom not easily confused with any other, except perhaps the blue chanterelle, Polyozellus multiplex.",
+    "Pilz, Norvell, Danell & Molina, Key to Pacific Northwest CHANTERELLES, Chanterelle-Like Mushrooms, and Look-Alikes fn8.",
+    "Wood & Stevens, The Fungi of California (a MykoWeb Page) 108 296 1 Coprinus comatus is a well-known and relatively easily recognized mushroom with gills that \"deliquesce\" or turn into a black \"ink\" with age.",
+    "In this case, the yellowish color of the cap is an important factor, along with the small size of the mushroom."
+  ],
+  "other_features": [
+    "Mushroom up to 6 cm across, trumpet to funnel shaped, thin, tough, hollow;",
+    "caps sometimes yellow, brown, or gray, but typically very dark brown to black, inner top surface slightly feltlike and outer surface smooth;",
+    "hymenium slightly wrinkled (not ridged), ash-gray, brownish, salmon or rose-tinged, rarely yellow;",
+    "stem gray, brown, or black;"
+  ],
+  "where": "This fungus is found in woods in Europe, East Asia, North America, and Australia. In the American Pacific Northwest, it grows from November to March. It mainly grows under beech, oak or other broad-leaved trees, especially in moss in moist spots on heavy calcareous soil. In Europe it is generally common, but seems to be rare in some countries such as the Netherlands. It appears from June to November, and in the United Kingdom, from August to November. In Australia, they grow in rainforest gullies, often associated with Northofagus spp., appearing from January to May.\n\nBecause the mushroom tends to be blackish, it easily blends in with leaf litter on the forest floor. Some who hunt the species say it is like looking for black holes in the ground. It grows in groups.",
+  "edibility": "choice",
+  "season": "Unknown",
+  "region": [
+    "northern_california",
+    "pacific_northwest"
+  ],
+  "notes": "The fruiting body is shaped like a funnel expanded at the top, the stalk seamless with the cap, which is 0.5-8 cm wide. They grow up to about 10 cm in height, exceptionally 15 cm. The upper and inner surface is black or dark gray, and rarely yellow. The lower and outer fertile surface is a much lighter shade of gray. The fertile surface is more or less smooth but may have decurrent wrinkles. It may have a dusting of spores, which are buff in deposit.\n\nThe size of the elliptical spores is in the range of 8–11 μm × 5–7 μm. The basidia are two-spored.",
+  "lookalikes": [],
+  "observable_traits": {
+    "habitat": {
+      "substrate": [
+        "soil",
+        "leaf_litter"
+      ]
+    },
+    "cap": {
+      "shape": [
+        "convex"
+      ],
+      "color_hex": [],
+      "size_range_cm": [
+        5,
+        14
+      ]
+    },
+    "hymenium": {
+      "type": "ridges"
+    },
+    "stalk": {
+      "present": true,
+      "ring": false,
+      "volva": false
+    },
+    "flesh": {
+      "color_hex": [],
+      "color_change": "none"
+    },
+    "spore_print": {
+      "color_hex": []
+    },
+    "smell": "none",
+    "bruising": {
+      "bruises": false
+    }
+  },
+  "safety_warnings": []
+}

@@ -1,0 +1,58 @@
+{
+  "id": "golden_spindles",
+  "common_name": "Golden Spindles",
+  "scientific_name": "Clavulinopsis fusiformis",
+  "key_features": [
+    "The fruit bodies are cylindrical, bright yellow, growing up to 11 cm tall in fasciculate (densely crowded) clusters of unbranched 'fingers' under 1 cm thick.",
+    "Microscopically, the hyphae are hyaline, up to 12 μm in diameter, with clamp connections.",
+    "The basidiospores are hyaline, smooth, globose to subglobose, 4.5 to 7.5 μm, with a large apiculus."
+  ],
+  "other_features": [],
+  "where": "The species was initially described from England and is common throughout Europe. Its distribution outside Europe is uncertain because of confusion with similar, closely related species in the complex. Clavulinopsis fusiformis sensu lato has been reported from North America, Central and South America, and Asia, including Iran, China, Nepal, and Japan.\n\nThe species typically occurs in large, dense clusters on the ground and is presumed to be saprotrophic. In Europe it generally occurs in agriculturally unimproved, short-sward grassland (pastures and lawns). Such waxcap grasslands are a declining and threatened habitat, but C. fusiformis is one of the commoner species and is not currently considered of conservation concern. Elsewhere, C. fusiformis sensu lato occurs in woodland. In China it is one of the dominant macrofungal species found in Fargesia spathacea-dominated community forest at an elevation of 2600-3500 m.",
+  "edibility": "caution",
+  "season": "Unknown",
+  "region": [
+    "northern_california",
+    "pacific_northwest"
+  ],
+  "notes": "The fruit bodies are cylindrical, bright yellow, growing up to 11 cm tall in fasciculate (densely crowded) clusters of unbranched 'fingers' under 1 cm thick. Microscopically, the hyphae are hyaline, up to 12 μm in diameter, with clamp connections. The basidiospores are hyaline, smooth, globose to subglobose, 4.5 to 7.5 μm, with a large apiculus.",
+  "lookalikes": [],
+  "observable_traits": {
+    "habitat": {
+      "substrate": [
+        "soil",
+        "grass"
+      ]
+    },
+    "cap": {
+      "shape": [
+        "convex"
+      ],
+      "color_hex": [],
+      "size_range_cm": [
+        0,
+        0
+      ]
+    },
+    "hymenium": {
+      "type": "none"
+    },
+    "stalk": {
+      "present": true,
+      "ring": false,
+      "volva": false
+    },
+    "flesh": {
+      "color_hex": [],
+      "color_change": "none"
+    },
+    "spore_print": {
+      "color_hex": []
+    },
+    "smell": "none",
+    "bruising": {
+      "bruises": false
+    }
+  },
+  "safety_warnings": []
+}

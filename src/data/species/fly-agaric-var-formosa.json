@@ -1,0 +1,60 @@
+{
+  "id": "fly_agaric_var_formosa",
+  "common_name": "Yellow-orange Fly Agaric",
+  "scientific_name": "Amanita muscaria var. formosa",
+  "key_features": [
+    "Yellow-orange Fly Agaric (Amanita muscaria var. formosa)"
+  ],
+  "other_features": [],
+  "where": "Unknown",
+  "edibility": "toxic",
+  "season": "Unknown",
+  "region": [
+    "northern_california"
+  ],
+  "notes": "",
+  "lookalikes": [],
+  "observable_traits": {
+    "habitat": {
+      "substrate": [
+        "soil"
+      ]
+    },
+    "cap": {
+      "shape": [
+        "convex"
+      ],
+      "color_hex": [],
+      "size_range_cm": [
+        0,
+        0
+      ]
+    },
+    "hymenium": {
+      "type": "gills",
+      "gill_attachment": "free"
+    },
+    "stalk": {
+      "present": true,
+      "ring": true,
+      "volva": true
+    },
+    "flesh": {
+      "color_hex": [],
+      "color_change": "none"
+    },
+    "spore_print": {
+      "color_hex": []
+    },
+    "smell": "none",
+    "bruising": {
+      "bruises": false
+    }
+  },
+  "safety_warnings": [
+    "TOXIC: Contains ibotenic acid and muscimol",
+    "Yellow-orange cap color can cause confusion with edible species",
+    "Causes nausea, vomiting, confusion, and delirium",
+    "Do not consume — poisoning requires medical attention"
+  ]
+}

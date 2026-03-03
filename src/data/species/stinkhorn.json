@@ -1,0 +1,59 @@
+{
+  "id": "stinkhorn",
+  "common_name": "Common Stinkhorn",
+  "scientific_name": "Phallus impudicus",
+  "key_features": [
+    "Sometimes called the witch's egg, the immature stinkhorn is whitish or pinkish, egg-shaped, and typically 4 to 6 cm by 3 to 5 cm.",
+    "On the outside is a thick whitish volva, also known as the peridium, covering the olive-colored gelatinous gleba.",
+    "It is the latter that contains the spores and later stinks and attracts the flies;",
+    "within this layer is a green layer which will become the 'head' of the expanded fruit body;",
+    "and inside this is a white structure called the receptaculum (the stalk when expanded), that is hard, but has an airy structure like a sponge."
+  ],
+  "other_features": [],
+  "where": "The common stinkhorn can be found throughout much of Europe and North America, and it has also been collected in Asia (including China, Taiwan, and India), Costa Rica, Iceland, Tanzania, and southeast Australia. In North America, it is most common west of the Mississippi River; Ravenel's stinkhorn (Phallus ravenelii) is more common to the east. The fungus is associated with rotting wood, and as such it is most commonly encountered in deciduous woods where it fruits from summer to late autumn, though it may also be found in conifer woods or even grassy areas such as parks and gardens. It may also form mycorrhizal associations with certain trees.\n\nUnlike many mushrooms which spread their spores through the air, stinkhorns produce a sticky spore mass on their tip which has a sharp, sickly-sweet odor of carrion to attract flies and other insects. Odorous chemicals in the gleba include methanethiol, hydrogen sulfide, linalool, trans-ocimene, phenylacetaldehyde, dimethyl sulfide, and dimethyl trisulfide. The latter compound has been found to be emitted from fungating cancerous wounds. The mature fruiting bodies can be smelled from a considerable distance in the woods, and at close quarters most people find the cloying stink extremely repulsive. The flies land in the gleba and in doing so collect the spore mass on their legs and carry it to other locations.\n\nAn Austrian study demonstrated that blow-flies (species Calliphora vicina, Lucilia caesar, Lucilia ampullacea and Dryomyza anilis) also feed on the slime, and soon after leaving the fruit body, they deposit liquid feces that contain a dense suspension of spores. The study also showed that beetles (Oeceoptoma thoracica and Meligethes viridescens) are attracted to the fungus, but seem to have less of a role in spore dispersal as they tend to feed on the hyphal tissue of the fruiting body.\n\nThere is also a possible ecological association between the P. impudicus and badger (Meles meles) setts. Fruiting bodies are commonly clustered in a zone 24 to 39 m from the entrances; the setts typically harbor a regularly-available supply of badger cadavers. The mortality rate of cubs is high and death is more likely to occur within the sett. The fruiting of large numbers of stinkhorns attracts a high population of blow-flies (Calliphora and Lucilla breed on carrion); this ensures the rapid elimination of badger carcasses, removing a potential source of disease to the badger colony. The laxative effect of the gleba reduces the distance from the fruiting body to where the spores are deposited, ensuring the continued production of high densities of stinkhorns.",
+  "edibility": "caution",
+  "season": "Unknown",
+  "region": [
+    "northern_california",
+    "pacific_northwest"
+  ],
+  "notes": "Sometimes called the witch's egg, the immature stinkhorn is whitish or pinkish, egg-shaped, and typically 4 to 6 cm by 3 to 5 cm. On the outside is a thick whitish volva, also known as the peridium, covering the olive-colored gelatinous gleba. It is the latter that contains the spores and later stinks and attracts the flies; within this layer is a green layer which will become the 'head' of the expanded fruit body; and inside this is a white structure called the receptaculum (the stalk when expanded), that is hard, but has an airy structure like a sponge. The eggs become fully grown stinkhorns very rapidly, over a day or two.\n\nThe mature stinkhorn is 10 to 30 cm tall and 4 to 5 cm in diameter, topped with a conical cap 2 to 4 cm high that is covered with the greenish-brown slimy gleba. In older fungi the slime is eventually removed, exposing a bare yellowish pitted and ridged (reticulate) surface. This has a passing resemblance to the common morel (Morchella esculenta), for which it is sometimes mistaken. The rate of growth of Phallus impudicus has been measured at 10–15 cm per hour. The growing fruit body is able to exert up to 1.33 kPa of pressure—a force sufficient to push up through asphalt. The spores have an elliptical to oblong shape, with dimensions of 3–5 to 1.5–2.5 μm.",
+  "lookalikes": [],
+  "observable_traits": {
+    "habitat": {
+      "substrate": [
+        "dead_wood"
+      ]
+    },
+    "cap": {
+      "shape": [
+        "convex"
+      ],
+      "color_hex": [],
+      "size_range_cm": [
+        0,
+        0
+      ]
+    },
+    "hymenium": {
+      "type": "none"
+    },
+    "stalk": {
+      "present": true,
+      "ring": false,
+      "volva": false
+    },
+    "flesh": {
+      "color_hex": [],
+      "color_change": "none"
+    },
+    "spore_print": {
+      "color_hex": []
+    },
+    "smell": "none",
+    "bruising": {
+      "bruises": false
+    }
+  },
+  "safety_warnings": []
+}

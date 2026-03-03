@@ -1,0 +1,58 @@
+{
+  "id": "chicken_fat_suillus",
+  "common_name": "Chicken Fat Mushroom",
+  "scientific_name": "Suillus americanus",
+  "key_features": [
+    "The cap is typically between 3 – in diameter, broadly convex with a small umbo to flat with age.",
+    "The margin is curved inwards in young specimens, and may have remnants of a yellowish, cottony veil hanging from it.",
+    "The cap surface is colored bright yellow with red or brownish streaks and hairy patches.",
+    "When the fruit body is young and moist, the surface is slimy;",
+    "as the cap matures and dries out, it becomes sticky or tacky."
+  ],
+  "other_features": [],
+  "where": "Suillus americanus fruits on the ground, singly or in clusters, throughout northeastern North America north into Canada, typically in late summer and autumn. Its North American distribution extends south to Guerrero, Mexico. It has also been reported from Guangdong, China, an occurrence once treated as disjunct, although broader sampling of ITS DNA sequences has since suggested a much wider Northern Hemisphere distribution than older records alone implied. Fruit bodies may appear in relatively dry weather when other mushrooms are scarce.\n\nIn South Korea, voucher specimens collected between 1988 and 2013 and held in several national collections were confirmed as S. americanus using ITS sequences. Specimens previously reported or filed under other names (including S. sibiricus, S. tomentosus, and S. subluteus) were re-identified, leading the authors to conclude that Korean records of those taxa could not be verified from the available material. In a global compilation of ITS sequences, S. americanus was represented from both North America and a broad Eurasian range extending from Eastern Europe through Pakistan and India to Russia and Japan, and was interpreted as the most naturally widespread species in the genus.\n\nIn southeastern Europe, the species has been recorded from high-altitude forests of Macedonian pine (Pinus peuce) in Montenegro. In a DNA metabarcoding survey of fungi inhabiting P. peuce rootlets and rhizosphere soil, S. americanus (treated in that study as conspecific with S. sibiricus) was repeatedly detected and was among the more frequently recovered ectomycorrhizal taxa in rootlet samples; the same study also reported the species as listed as protected in several Balkan countries, including North Macedonia, Bulgaria, and Montenegro. Additional Balkan field records from Montenegro (including Prokletije National Park) have mainly come from montane to subalpine conifer forests with P. peuce at about 1,400–1,900 m elevation, with fruiting reported from early summer into late autumn. In Bulgaria, a three-year survey of macrofungi in P. peuce forests and plantations combined morphology with nrITS barcoding and included sequenced Bulgarian collections deposited in GenBank.\n\nSuillus americanus is a mycorrhizal species: it forms an ectomycorrhizal sheath around pine roots and a Hartig net between the outer root cells, exchanging soil-derived nutrients for carbohydrates produced by the host. It is best known in North America from association with eastern white pine (Pinus strobus). South Korean collections were likewise linked with P. strobus, with fruiting reported from late summer into autumn.\n\nGreenhouse bioassays suggest that host identity strongly constrains the earliest stage of symbiosis in Suillus americanus. In spore-inoculation trials, the fungus readily formed ectomycorrhizas on eastern white pine (Pinus strobus), colonizing roughly one-third of examined root tips, but it failed to form ectomycorrhizas on tamarack (Larix laricina) or northern red oak (Quercus rubra). When seedlings were co-planted, S. americanus still colonized Pinus consistently and only occasionally formed ectomycorrhizas on Larix (interpreted as mycelial spread from nearby colonized pine roots), while oak roots remained uncolonized. The authors interpreted this pattern as strong host specificity during spore germination, with limited capacity for secondary associations via established mycelial networks.\n\nIn a controlled seedling bioassay using eastern white pine (Pinus strobus), Suillus americanus colonized seedlings readily from spores and tended to dominate in competition with other white pine-associated Suillus species. When seedlings were inoculated with spores of S. americanus alone or in paired combinations with S. subaureus or S. spraguei, the authors found a consistent competitive ranking (S. americanus > S. subaureus > S. spraguei) and interpreted the outcome largely as a timing effect, with earlier and more consistent colonization favoring S. americanus. In single-species treatments, seedling dry biomass did not differ significantly among the three fungi, but some two-species inoculations reduced biomass relative to single-fungus treatments, consistent with the idea that competition among ectomycorrhizal fungi can influence host performance as well as which fungi dominate colonized root tips.\n\nField observations from Macedonian pine stands in Bulgaria suggest that tree age may influence how often S. americanus fruits. Although it occurred in only some monitored plots, it was frequently observed fruiting beneath seedlings of Pinus peuce outside plot boundaries; the authors suggested this pattern is consistent with suilloid fungi being important during pine establishment and regeneration.",
+  "edibility": "caution",
+  "season": "Unknown",
+  "region": [
+    "pacific_northwest"
+  ],
+  "notes": "The cap is typically between 3 – in diameter, broadly convex with a small umbo to flat with age. The margin is curved inwards in young specimens, and may have remnants of a yellowish, cottony veil hanging from it. The cap surface is colored bright yellow with red or brownish streaks and hairy patches. When the fruit body is young and moist, the surface is slimy; as the cap matures and dries out, it becomes sticky or tacky.\n\nThe tubes which comprise the pore layer on the underside of the cap are 0.4 to 0.6 cm deep, and have an adnate (attached broadly to the stipe) to decurrent (running down the length of the stipe) attachment to the stipe. They are yellow, and stain reddish-brown when bruised. The yellow pores are large (1–2 mm diameter) and angular, and tend to become darker as they age. The pores are slightly wider than long, so that there are about 9–10 pores per cm measured radially, but 12 to 13 per cm when measured tangentially, about halfway to the edge. As is the case with all boletes, spores form on the inner surfaces of the tubes and sift through their openings to be borne away on the air currents outside.\n\nThe stipe is 3-9 cm by 0.4-1 cm, roughly equal in width throughout, often crooked, and becomes hollow with age. The color of the stipe surface is lemon yellow, and it is covered with glandular dots that bruise if handled. The partial veil is not attached to the stipe, and usually does not leave a ring on the stipe. A whitish mycelium present at the base of the stipe helps anchor the fruit body in the substrate. The flesh is mustard yellow, and stains pinkish-brown when cut or bruised.",
+  "lookalikes": [],
+  "observable_traits": {
+    "habitat": {
+      "substrate": [
+        "soil"
+      ]
+    },
+    "cap": {
+      "shape": [
+        "convex"
+      ],
+      "color_hex": [],
+      "size_range_cm": [
+        0,
+        0
+      ]
+    },
+    "hymenium": {
+      "type": "pores"
+    },
+    "stalk": {
+      "present": true,
+      "ring": false,
+      "volva": false
+    },
+    "flesh": {
+      "color_hex": [],
+      "color_change": "none"
+    },
+    "spore_print": {
+      "color_hex": []
+    },
+    "smell": "none",
+    "bruising": {
+      "bruises": false
+    }
+  },
+  "safety_warnings": []
+}

@@ -1,0 +1,65 @@
+{
+  "id": "panther_cap",
+  "common_name": "Panther Cap",
+  "scientific_name": "Amanita pantherina",
+  "key_features": [
+    "The cap is 5–18 cm wide, hemispheric at first, then convex to plano-convex, deep brown to hazel-brown to pale ochraceous brown, densely distributed warts that are pure white to sordid cream, minutely verruculose, floccose, easily removable.",
+    "Viscid when wet, with a short striate margin.",
+    "The flesh is white, unchanging when injured.",
+    "The gills are adnexed to free, close to crowded, white becoming greyish, truncate.",
+    "The spores are white in deposit, smooth, broadly ellipsoid to ellipsoid to elongate, inamyloid, infrequently globose."
+  ],
+  "other_features": [],
+  "where": "The panther cap is an uncommon mushroom, found in both deciduous, especially beech and, less frequently, coniferous woodland and rarely meadows throughout Europe, western Asia in late summer and autumn. It has also been recorded from South Africa, where it is thought to have been accidentally introduced with trees imported from Europe and Asia.\n\nIt is an ectomycorrhizal fungus, living in root symbiosis with a tree, deriving photosynthesised nutrients from it and providing soil nutrients in return.",
+  "edibility": "toxic",
+  "season": "Unknown",
+  "region": [
+    "northern_california",
+    "pacific_northwest"
+  ],
+  "notes": "The cap is 5–18 cm wide, hemispheric at first, then convex to plano-convex, deep brown to hazel-brown to pale ochraceous brown, densely distributed warts that are pure white to sordid cream, minutely verruculose, floccose, easily removable. Viscid when wet, with a short striate margin. The flesh is white, unchanging when injured.\n\nThe gills are adnexed to free, close to crowded, white becoming greyish, truncate.\n\nThe spores are white in deposit, smooth, broadly ellipsoid to ellipsoid to elongate, inamyloid, infrequently globose. 8–14 x 6–10 μm.\n\nThe stipe is 5–15 cm long × .6–3 cm wide, subcylindric, somewhat narrowing upward, white, becoming slightly tannish in age, stuffed then hollow, finely floccose becoming smooth above the ring, and with small appressed squamules or creamy floccose material below. The volva is white, becoming grey with age, forming one or sometimes two narrow hoop-like rings just above the bulbous base. The flesh is white, unchanging when injured.\n\nThe odour is unpleasant or like raw potatoes.",
+  "lookalikes": [],
+  "observable_traits": {
+    "habitat": {
+      "substrate": [
+        "soil"
+      ]
+    },
+    "cap": {
+      "shape": [
+        "convex"
+      ],
+      "color_hex": [],
+      "size_range_cm": [
+        0,
+        0
+      ]
+    },
+    "hymenium": {
+      "type": "gills",
+      "gill_attachment": "free"
+    },
+    "stalk": {
+      "present": true,
+      "ring": true,
+      "volva": true
+    },
+    "flesh": {
+      "color_hex": [],
+      "color_change": "none"
+    },
+    "spore_print": {
+      "color_hex": []
+    },
+    "smell": "none",
+    "bruising": {
+      "bruises": false
+    }
+  },
+  "safety_warnings": [
+    "TOXIC: Contains ibotenic acid and muscimol — more potent than Fly Agaric",
+    "Causes severe gastrointestinal and neurological symptoms",
+    "Can be confused with the edible Blusher (Amanita rubescens)",
+    "Distinguished from Blusher by lack of reddening when cut"
+  ]
+}
