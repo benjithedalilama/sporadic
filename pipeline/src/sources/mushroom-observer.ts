@@ -86,7 +86,7 @@ export async function downloadMOCsvs(): Promise<void> {
       async () => {
         const response = await fetch(url, {
           headers: {
-            'User-Agent': 'MushyPipeline/1.0 (https://github.com/mushy-app; data pipeline)',
+            'User-Agent': 'SporadicPipeline/1.0 (https://github.com/mushy-app; data pipeline)',
           },
         });
 

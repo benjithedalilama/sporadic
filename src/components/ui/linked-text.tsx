@@ -22,7 +22,7 @@ export function LinkedText({ text, style }: LinkedTextProps) {
             <Text
               key={i}
               onPress={() => router.push(`/species/${segment.speciesId}`)}
-              style={{ color: colors.forest[600], textDecorationLine: 'underline' }}
+              style={{ color: colors.indigo[600], textDecorationLine: 'underline' }}
             >
               {segment.content}
             </Text>

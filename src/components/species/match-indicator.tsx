@@ -17,7 +17,7 @@ const TIMING_CONFIG = {
 };
 
 function getBarColor(score: number): string {
-  if (score >= 0.7) return colors.forest[500];
+  if (score >= 0.7) return colors.indigo[500];
   if (score >= 0.4) return colors.amber[500];
   return colors.gray[400];
 }

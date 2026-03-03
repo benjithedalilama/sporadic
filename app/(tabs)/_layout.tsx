@@ -7,17 +7,17 @@ export default function TabLayout() {
   return (
     <Tabs
       screenOptions={{
-        tabBarActiveTintColor: colors.forest[600],
+        tabBarActiveTintColor: colors.indigo[600],
         tabBarInactiveTintColor: colors.gray[400],
         tabBarStyle: {
-          backgroundColor: colors.cream[50],
-          borderTopColor: colors.cream[300],
+          backgroundColor: colors.slate[50],
+          borderTopColor: colors.slate[300],
         },
         headerStyle: {
-          backgroundColor: colors.cream[50],
+          backgroundColor: colors.slate[50],
         },
         headerTitleStyle: {
-          color: colors.forest[900],
+          color: colors.indigo[900],
           fontWeight: '600',
         },
         headerShadowVisible: false,

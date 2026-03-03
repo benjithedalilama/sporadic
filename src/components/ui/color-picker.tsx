@@ -35,7 +35,7 @@ export function ColorPicker({ swatches, selectedHex, onSelect }: ColorPickerProp
                 <View
                   style={[
                     styles.ring,
-                    isSelected && { borderColor: colors.forest[500] },
+                    isSelected && { borderColor: colors.indigo[500] },
                   ]}
                 >
                   <View
@@ -115,10 +115,10 @@ const styles = StyleSheet.create({
   },
   toggleText: {
     ...typography.captionMedium,
-    color: colors.forest[600],
+    color: colors.indigo[600],
   },
   chevron: {
     fontSize: 10,
-    color: colors.forest[600],
+    color: colors.indigo[600],
   },
 });

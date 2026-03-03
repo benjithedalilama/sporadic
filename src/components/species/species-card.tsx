@@ -70,7 +70,7 @@ const styles = StyleSheet.create({
   },
   commonName: {
     ...typography.heading2,
-    color: colors.forest[900],
+    color: colors.indigo[900],
   },
   scientificName: {
     ...typography.scientific,

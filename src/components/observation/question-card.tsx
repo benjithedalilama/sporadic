@@ -129,14 +129,14 @@ const styles = StyleSheet.create({
   },
   prompt: {
     ...typography.questionPrompt,
-    color: colors.forest[900],
+    color: colors.indigo[900],
     flex: 1,
   },
   helpButton: {
     width: 32,
     height: 32,
     borderRadius: 16,
-    backgroundColor: colors.cream[200],
+    backgroundColor: colors.slate[200],
     alignItems: 'center',
     justifyContent: 'center',
     marginTop: 4,

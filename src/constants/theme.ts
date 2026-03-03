@@ -1,44 +1,44 @@
 export const colors = {
-  // Primary - Forest Greens
-  forest: {
-    900: '#1B3A2D',
-    800: '#234B3A',
-    700: '#2D5E49',
-    600: '#377158',
-    500: '#438D6E',
-    400: '#5CA888',
-    300: '#82C0A2',
-    200: '#B0D9C5',
-    100: '#DFF0E8',
-    50: '#F2F9F5',
+  // Primary - Deep Blue/Indigo
+  indigo: {
+    900: '#1a1b3a',
+    800: '#252754',
+    700: '#31356e',
+    600: '#4347a0',
+    500: '#5558c8',
+    400: '#7577d4',
+    300: '#9b9de0',
+    200: '#c2c3ec',
+    100: '#e0e1f5',
+    50: '#f0f0fa',
   },
 
-  // Warm Creams
-  cream: {
-    900: '#5C4F3A',
-    800: '#7A6B50',
-    700: '#9A8B6E',
-    600: '#B5A78E',
-    500: '#D1C5AD',
-    400: '#E2D9C5',
-    300: '#EDE6D7',
-    200: '#F5F0E5',
-    100: '#FAF7F0',
-    50: '#FDFCF8',
+  // Cool Slate
+  slate: {
+    900: '#1e293b',
+    800: '#334155',
+    700: '#475569',
+    600: '#64748b',
+    500: '#94a3b8',
+    400: '#cbd5e1',
+    300: '#e2e8f0',
+    200: '#eef2f7',
+    100: '#f5f7fa',
+    50: '#f8fafc',
   },
 
-  // Muted Browns (Earth tones)
-  earth: {
-    900: '#3D2E1E',
-    800: '#5A4530',
-    700: '#785C42',
-    600: '#967456',
-    500: '#AD8E70',
-    400: '#C4A88C',
-    300: '#D6C0A8',
-    200: '#E8D8C6',
-    100: '#F3ECE2',
-    50: '#FAF6F1',
+  // Cool Stone
+  stone: {
+    900: '#292524',
+    800: '#44403c',
+    700: '#57534e',
+    600: '#78716c',
+    500: '#a8a29e',
+    400: '#d6d3d1',
+    300: '#e7e5e3',
+    200: '#f0eeec',
+    100: '#f7f6f5',
+    50: '#fafaf9',
   },
 
   // Amber (Warnings, caution)
@@ -130,8 +130,8 @@ export const shadows = {
 } as const;
 
 export const edibility = {
-  choice: colors.forest[600],
-  edible: colors.forest[400],
+  choice: colors.indigo[600],
+  edible: colors.indigo[400],
   caution: colors.amber[500],
   toxic: colors.danger[500],
   deadly: colors.danger[800],

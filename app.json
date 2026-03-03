@@ -1,16 +1,16 @@
 {
   "expo": {
-    "name": "Mushy",
-    "slug": "mushy",
+    "name": "Sporadic",
+    "slug": "sporadic",
     "version": "1.0.0",
     "orientation": "portrait",
     "icon": "./assets/images/icon.png",
-    "scheme": "mushy",
+    "scheme": "sporadic",
     "userInterfaceStyle": "light",
     "splash": {
       "image": "./assets/images/splash-icon.png",
       "resizeMode": "contain",
-      "backgroundColor": "#FDFCF8"
+      "backgroundColor": "#f8fafc"
     },
     "ios": {
       "supportsTablet": true

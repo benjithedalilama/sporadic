@@ -2,7 +2,7 @@
 /**
  * cli.ts
  *
- * CLI entry point for the Mushy species data pipeline.
+ * CLI entry point for the Sporadic species data pipeline.
  * Uses commander for argument parsing.
  *
  * Commands:
@@ -372,7 +372,7 @@ function lockCommand(options: { species?: string; fields?: string }): void {
 const program = new Command();
 
 program
-  .name('mushy-pipeline')
+  .name('sporadic-pipeline')
   .description('Data pipeline for fetching and transforming mushroom species data')
   .version('1.0.0')
   .option('--verbose', 'Enable debug logging', false);

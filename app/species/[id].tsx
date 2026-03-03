@@ -9,7 +9,7 @@ import { getSpeciesById } from '@/src/data/species';
 import type { DangerLevel } from '@/src/types/species';
 
 const DANGER_COLORS: Record<DangerLevel, string> = {
-  safe: colors.forest[600],
+  safe: colors.indigo[600],
   caution: colors.amber[500],
   toxic: colors.danger[500],
   deadly: colors.danger[800],
@@ -140,7 +140,7 @@ export default function SpeciesDetailScreen() {
 const styles = StyleSheet.create({
   container: {
     flex: 1,
-    backgroundColor: colors.cream[50],
+    backgroundColor: colors.slate[50],
   },
   content: {
     padding: spacing.xl,
@@ -150,7 +150,7 @@ const styles = StyleSheet.create({
     flex: 1,
     justifyContent: 'center',
     alignItems: 'center',
-    backgroundColor: colors.cream[50],
+    backgroundColor: colors.slate[50],
   },
   notFoundText: {
     ...typography.heading2,
@@ -162,7 +162,7 @@ const styles = StyleSheet.create({
   },
   commonName: {
     ...typography.heading1,
-    color: colors.forest[900],
+    color: colors.indigo[900],
   },
   scientificName: {
     ...typography.scientific,
@@ -174,7 +174,7 @@ const styles = StyleSheet.create({
   },
   sectionTitle: {
     ...typography.heading2,
-    color: colors.forest[900],
+    color: colors.indigo[900],
     marginBottom: spacing.md,
   },
   bodyText: {
@@ -188,7 +188,7 @@ const styles = StyleSheet.create({
   },
   bullet: {
     ...typography.body,
-    color: colors.forest[600],
+    color: colors.indigo[600],
     lineHeight: 24,
   },
   bulletText: {
@@ -203,7 +203,7 @@ const styles = StyleSheet.create({
   },
   infoCard: {
     flex: 1,
-    backgroundColor: colors.cream[100],
+    backgroundColor: colors.slate[100],
     borderRadius: borderRadius.md,
     padding: spacing.lg,
   },
@@ -214,7 +214,7 @@ const styles = StyleSheet.create({
   },
   infoValue: {
     ...typography.bodyMedium,
-    color: colors.forest[900],
+    color: colors.indigo[900],
   },
   lookalikeCard: {
     marginBottom: spacing.md,
@@ -227,7 +227,7 @@ const styles = StyleSheet.create({
   },
   lookalikeName: {
     ...typography.heading3,
-    color: colors.forest[900],
+    color: colors.indigo[900],
     flex: 1,
   },
   dangerBadge: {
@@ -244,7 +244,7 @@ const styles = StyleSheet.create({
   },
   viewDetailsText: {
     ...typography.caption,
-    color: colors.forest[600],
+    color: colors.indigo[600],
     marginTop: spacing.sm,
   },
   warningCard: {

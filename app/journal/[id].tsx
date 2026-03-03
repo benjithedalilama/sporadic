@@ -249,7 +249,7 @@ export default function JournalDetailScreen() {
 const styles = StyleSheet.create({
   container: {
     flex: 1,
-    backgroundColor: colors.cream[50],
+    backgroundColor: colors.slate[50],
   },
   centered: {
     flex: 1,
@@ -280,7 +280,7 @@ const styles = StyleSheet.create({
   },
   commonName: {
     ...typography.heading1,
-    color: colors.forest[900],
+    color: colors.indigo[900],
   },
   scientificName: {
     ...typography.scientific,
@@ -308,7 +308,7 @@ const styles = StyleSheet.create({
   },
   coordText: {
     ...typography.bodyMedium,
-    color: colors.forest[900],
+    color: colors.indigo[900],
     fontFamily: 'SpaceMono',
   },
   altText: {
@@ -325,20 +325,20 @@ const styles = StyleSheet.create({
   },
   infoValue: {
     ...typography.bodyMedium,
-    color: colors.forest[900],
+    color: colors.indigo[900],
   },
   section: {
     marginTop: spacing.xl,
   },
   sectionTitle: {
     ...typography.heading2,
-    color: colors.forest[900],
+    color: colors.indigo[900],
     marginBottom: spacing.md,
   },
   observationRow: {
     paddingVertical: spacing.md,
     borderBottomWidth: 1,
-    borderBottomColor: colors.cream[200],
+    borderBottomColor: colors.slate[200],
   },
   questionLabel: {
     ...typography.captionMedium,
@@ -347,7 +347,7 @@ const styles = StyleSheet.create({
   },
   answerText: {
     ...typography.body,
-    color: colors.forest[900],
+    color: colors.indigo[900],
     textTransform: 'capitalize',
   },
   skippedText: {
@@ -373,11 +373,11 @@ const styles = StyleSheet.create({
     fontFamily: 'SpaceMono',
   },
   feedbackCard: {
-    backgroundColor: colors.cream[100],
+    backgroundColor: colors.slate[100],
   },
   feedbackText: {
     ...typography.body,
-    color: colors.forest[900],
+    color: colors.indigo[900],
     lineHeight: 26,
   },
   notesText: {

@@ -58,11 +58,11 @@ const styles = StyleSheet.create({
     width: '0%',
   },
   fillCompleted: {
-    backgroundColor: colors.forest[400],
+    backgroundColor: colors.indigo[400],
     width: '100%',
   },
   fillCurrent: {
-    backgroundColor: colors.forest[500],
+    backgroundColor: colors.indigo[500],
     width: '50%',
   },
 });

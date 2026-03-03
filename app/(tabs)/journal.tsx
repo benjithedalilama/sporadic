@@ -78,7 +78,7 @@ export default function JournalScreen() {
   if (loading) {
     return (
       <View style={styles.loadingContainer}>
-        <ActivityIndicator size="large" color={colors.forest[600]} />
+        <ActivityIndicator size="large" color={colors.indigo[600]} />
       </View>
     );
   }
@@ -108,13 +108,13 @@ export default function JournalScreen() {
 const styles = StyleSheet.create({
   container: {
     flex: 1,
-    backgroundColor: colors.cream[50],
+    backgroundColor: colors.slate[50],
   },
   loadingContainer: {
     flex: 1,
     justifyContent: 'center',
     alignItems: 'center',
-    backgroundColor: colors.cream[50],
+    backgroundColor: colors.slate[50],
   },
   list: {
     padding: spacing.lg,
@@ -136,7 +136,7 @@ const styles = StyleSheet.create({
   },
   speciesName: {
     ...typography.heading3,
-    color: colors.forest[900],
+    color: colors.indigo[900],
   },
   scientificName: {
     ...typography.scientific,
@@ -150,7 +150,7 @@ const styles = StyleSheet.create({
   },
   locationHint: {
     ...typography.caption,
-    color: colors.forest[600],
+    color: colors.indigo[600],
     marginTop: spacing.xs,
   },
   emptyContainer: {
@@ -159,7 +159,7 @@ const styles = StyleSheet.create({
   },
   emptyTitle: {
     ...typography.heading2,
-    color: colors.forest[900],
+    color: colors.indigo[900],
   },
   emptySubtitle: {
     ...typography.body,

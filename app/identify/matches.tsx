@@ -85,7 +85,7 @@ export default function MatchesScreen() {
 const styles = StyleSheet.create({
   container: {
     flex: 1,
-    backgroundColor: colors.cream[50],
+    backgroundColor: colors.slate[50],
   },
   list: {
     paddingHorizontal: spacing.xl,
@@ -97,7 +97,7 @@ const styles = StyleSheet.create({
   },
   title: {
     ...typography.heading1,
-    color: colors.forest[900],
+    color: colors.indigo[900],
   },
   subtitle: {
     ...typography.body,
@@ -127,7 +127,7 @@ const styles = StyleSheet.create({
     paddingTop: spacing.md,
   },
   saveButton: {
-    backgroundColor: colors.forest[600],
+    backgroundColor: colors.indigo[600],
     borderRadius: borderRadius.lg,
     paddingVertical: spacing.lg,
     alignItems: 'center',

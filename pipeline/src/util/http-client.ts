@@ -26,7 +26,7 @@ export async function fetchWithRetry(
 ): Promise<string> {
   const {
     headers = {},
-    userAgent = 'MushyPipeline/1.0',
+    userAgent = 'SporadicPipeline/1.0',
     retries = 3,
     cacheNamespace,
     cacheTtlMs,

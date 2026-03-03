@@ -1,8 +1,8 @@
 import AsyncStorage from '@react-native-async-storage/async-storage';
 import { JournalEntry } from '@/src/types/journal';
 
-const JOURNAL_KEY = 'mushy_journal';
-const API_KEY_STORE = 'mushy_api_key';
+const JOURNAL_KEY = 'sporadic_journal';
+const API_KEY_STORE = 'sporadic_api_key';
 
 export async function getJournalEntries(): Promise<JournalEntry[]> {
   const raw = await AsyncStorage.getItem(JOURNAL_KEY);

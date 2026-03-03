@@ -62,14 +62,14 @@ export default function LearnScreen() {
 const styles = StyleSheet.create({
   container: {
     flex: 1,
-    backgroundColor: colors.cream[50],
+    backgroundColor: colors.slate[50],
   },
   list: {
     padding: spacing.lg,
   },
   header: {
     ...typography.heading1,
-    color: colors.forest[900],
+    color: colors.indigo[900],
     marginBottom: spacing.xl,
   },
   card: {
@@ -87,7 +87,7 @@ const styles = StyleSheet.create({
   },
   commonName: {
     ...typography.heading3,
-    color: colors.forest[900],
+    color: colors.indigo[900],
   },
   scientificName: {
     ...typography.scientific,

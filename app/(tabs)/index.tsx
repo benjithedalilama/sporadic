@@ -45,7 +45,7 @@ export default function IdentifyScreen() {
 const styles = StyleSheet.create({
   container: {
     flex: 1,
-    backgroundColor: colors.cream[50],
+    backgroundColor: colors.slate[50],
   },
   content: {
     flex: 1,
@@ -58,7 +58,7 @@ const styles = StyleSheet.create({
   },
   greeting: {
     ...typography.heading1,
-    color: colors.forest[900],
+    color: colors.indigo[900],
     textAlign: 'center',
     marginBottom: spacing.sm,
   },
@@ -68,7 +68,7 @@ const styles = StyleSheet.create({
     textAlign: 'center',
   },
   button: {
-    backgroundColor: colors.forest[600],
+    backgroundColor: colors.indigo[600],
     paddingVertical: spacing.lg,
     paddingHorizontal: spacing.xl,
     borderRadius: borderRadius.lg,

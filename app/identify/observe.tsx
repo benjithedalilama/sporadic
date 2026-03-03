@@ -271,7 +271,7 @@ export default function ObserveScreen() {
 const styles = StyleSheet.create({
   container: {
     flex: 1,
-    backgroundColor: colors.cream[50],
+    backgroundColor: colors.slate[50],
   },
   progressWrapper: {
     paddingHorizontal: spacing.xl,
@@ -308,21 +308,21 @@ const styles = StyleSheet.create({
   },
   navButton: {
     flex: 1,
-    backgroundColor: colors.cream[200],
+    backgroundColor: colors.slate[200],
     borderRadius: borderRadius.lg,
     paddingVertical: spacing.lg,
     alignItems: 'center',
     ...shadows.sm,
   },
   navButtonPrimary: {
-    backgroundColor: colors.forest[600],
+    backgroundColor: colors.indigo[600],
   },
   navButtonPlaceholder: {
     flex: 1,
   },
   navButtonText: {
     ...typography.bodyMedium,
-    color: colors.forest[900],
+    color: colors.indigo[900],
   },
   navButtonPrimaryText: {
     ...typography.bodyMedium,

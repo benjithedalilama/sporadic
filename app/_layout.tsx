@@ -15,15 +15,15 @@ export const unstable_settings = {
 
 SplashScreen.preventAutoHideAsync();
 
-const mushyTheme = {
+const appTheme = {
   ...DefaultTheme,
   colors: {
     ...DefaultTheme.colors,
-    background: colors.cream[50],
-    text: colors.forest[900],
-    primary: colors.forest[600],
+    background: colors.slate[50],
+    text: colors.indigo[900],
+    primary: colors.indigo[600],
     card: colors.white,
-    border: colors.cream[300],
+    border: colors.slate[300],
   },
 };
 
@@ -48,7 +48,7 @@ export default function RootLayout() {
 
   return (
     <GestureHandlerRootView style={{ flex: 1 }}>
-      <ThemeProvider value={mushyTheme}>
+      <ThemeProvider value={appTheme}>
         <Stack>
           <Stack.Screen name="(tabs)" options={{ headerShown: false }} />
           <Stack.Screen
@@ -58,8 +58,8 @@ export default function RootLayout() {
           <Stack.Screen
             name="species/[id]"
             options={{
-              headerStyle: { backgroundColor: colors.cream[50] },
-              headerTintColor: colors.forest[900],
+              headerStyle: { backgroundColor: colors.slate[50] },
+              headerTintColor: colors.indigo[900],
               headerTitle: '',
               headerBackTitle: 'Back',
             }}
@@ -67,8 +67,8 @@ export default function RootLayout() {
           <Stack.Screen
             name="journal/[id]"
             options={{
-              headerStyle: { backgroundColor: colors.cream[50] },
-              headerTintColor: colors.forest[900],
+              headerStyle: { backgroundColor: colors.slate[50] },
+              headerTintColor: colors.indigo[900],
               headerTitle: 'Observation',
               headerBackTitle: 'Journal',
             }}

@@ -90,7 +90,7 @@ const typingStyles = StyleSheet.create({
     width: 10,
     height: 10,
     borderRadius: 5,
-    backgroundColor: colors.forest[400],
+    backgroundColor: colors.indigo[400],
   },
 });
 
@@ -248,7 +248,7 @@ export default function ReviewScreen() {
 const styles = StyleSheet.create({
   container: {
     flex: 1,
-    backgroundColor: colors.cream[50],
+    backgroundColor: colors.slate[50],
   },
   scroll: {
     flex: 1,
@@ -306,7 +306,7 @@ const styles = StyleSheet.create({
   },
   commonName: {
     ...typography.heading1,
-    color: colors.forest[900],
+    color: colors.indigo[900],
   },
   scientificName: {
     ...typography.scientific,
@@ -317,14 +317,14 @@ const styles = StyleSheet.create({
   },
   matchScore: {
     ...typography.captionMedium,
-    color: colors.forest[600],
+    color: colors.indigo[600],
   },
   featuresSection: {
     gap: spacing.sm,
   },
   featuresTitle: {
     ...typography.heading3,
-    color: colors.forest[800],
+    color: colors.indigo[800],
   },
   featureRow: {
     flexDirection: 'row',
@@ -333,7 +333,7 @@ const styles = StyleSheet.create({
   },
   featureBullet: {
     ...typography.body,
-    color: colors.forest[400],
+    color: colors.indigo[400],
   },
   featureText: {
     ...typography.body,
@@ -353,14 +353,14 @@ const styles = StyleSheet.create({
   },
   feedbackTitle: {
     ...typography.heading2,
-    color: colors.forest[900],
+    color: colors.indigo[900],
   },
   offlineLabel: {
     ...typography.caption,
     color: colors.gray[400],
   },
   feedbackBubble: {
-    backgroundColor: colors.cream[100],
+    backgroundColor: colors.slate[100],
     borderRadius: borderRadius.lg,
     padding: spacing.xl,
     ...shadows.sm,
@@ -396,7 +396,7 @@ const styles = StyleSheet.create({
   },
   saveButton: {
     width: '100%',
-    backgroundColor: colors.forest[600],
+    backgroundColor: colors.indigo[600],
     borderRadius: borderRadius.lg,
     paddingVertical: spacing.lg,
     alignItems: 'center',
@@ -411,6 +411,6 @@ const styles = StyleSheet.create({
   },
   newButtonText: {
     ...typography.bodyMedium,
-    color: colors.forest[600],
+    color: colors.indigo[600],
   },
 });

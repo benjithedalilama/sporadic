@@ -23,11 +23,11 @@ const styles = StyleSheet.create({
     alignItems: 'center',
     justifyContent: 'center',
     padding: spacing.xl,
-    backgroundColor: colors.cream[50],
+    backgroundColor: colors.slate[50],
   },
   title: {
     ...typography.heading2,
-    color: colors.forest[900],
+    color: colors.indigo[900],
   },
   link: {
     marginTop: spacing.lg,
@@ -35,6 +35,6 @@ const styles = StyleSheet.create({
   },
   linkText: {
     ...typography.body,
-    color: colors.forest[600],
+    color: colors.indigo[600],
   },
 });

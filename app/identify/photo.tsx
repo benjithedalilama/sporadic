@@ -133,7 +133,7 @@ export default function PhotoScreen() {
 const styles = StyleSheet.create({
   container: {
     flex: 1,
-    backgroundColor: colors.cream[50],
+    backgroundColor: colors.slate[50],
   },
   content: {
     flex: 1,
@@ -146,7 +146,7 @@ const styles = StyleSheet.create({
   },
   primaryButton: {
     width: '100%',
-    backgroundColor: colors.forest[600],
+    backgroundColor: colors.indigo[600],
     borderRadius: borderRadius.lg,
     paddingVertical: spacing.xl,
     alignItems: 'center',
@@ -158,7 +158,7 @@ const styles = StyleSheet.create({
   },
   secondaryButton: {
     width: '100%',
-    backgroundColor: colors.cream[200],
+    backgroundColor: colors.slate[200],
     borderRadius: borderRadius.lg,
     paddingVertical: spacing.xl,
     alignItems: 'center',
@@ -166,7 +166,7 @@ const styles = StyleSheet.create({
   },
   secondaryButtonText: {
     ...typography.heading3,
-    color: colors.forest[900],
+    color: colors.indigo[900],
   },
   hint: {
     ...typography.caption,
@@ -191,7 +191,7 @@ const styles = StyleSheet.create({
   },
   retakeText: {
     ...typography.bodyMedium,
-    color: colors.forest[600],
+    color: colors.indigo[600],
   },
   footer: {
     paddingHorizontal: spacing['3xl'],
@@ -201,7 +201,7 @@ const styles = StyleSheet.create({
   },
   continueButton: {
     width: '100%',
-    backgroundColor: colors.forest[600],
+    backgroundColor: colors.indigo[600],
     borderRadius: borderRadius.lg,
     paddingVertical: spacing.xl,
     alignItems: 'center',

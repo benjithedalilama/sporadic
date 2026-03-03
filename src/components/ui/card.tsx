@@ -30,7 +30,7 @@ export function Card({ children, variant = 'default', onPress, style }: CardProp
 
 const styles = StyleSheet.create({
   base: {
-    backgroundColor: colors.cream[50],
+    backgroundColor: colors.slate[50],
     borderRadius: borderRadius.lg,
     padding: spacing.lg,
     ...shadows.md,

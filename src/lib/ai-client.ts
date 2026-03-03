@@ -1,7 +1,7 @@
 import Anthropic from '@anthropic-ai/sdk';
 import * as SecureStore from 'expo-secure-store';
 
-const API_KEY_STORE = 'mushy_anthropic_api_key';
+const API_KEY_STORE = 'sporadic_anthropic_api_key';
 
 let clientInstance: Anthropic | null = null;
 

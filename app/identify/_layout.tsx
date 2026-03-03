@@ -5,11 +5,11 @@ export default function IdentifyLayout() {
   return (
     <Stack
       screenOptions={{
-        headerStyle: { backgroundColor: colors.cream[50] },
-        headerTintColor: colors.forest[900],
+        headerStyle: { backgroundColor: colors.slate[50] },
+        headerTintColor: colors.indigo[900],
         headerBackTitle: 'Back',
         headerShadowVisible: false,
-        contentStyle: { backgroundColor: colors.cream[50] },
+        contentStyle: { backgroundColor: colors.slate[50] },
       }}
     >
       <Stack.Screen

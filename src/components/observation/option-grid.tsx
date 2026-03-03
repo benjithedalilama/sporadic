@@ -54,10 +54,10 @@ const styles = StyleSheet.create({
     flexBasis: '47%',
     flexGrow: 1,
     minHeight: 56,
-    backgroundColor: colors.cream[100],
+    backgroundColor: colors.slate[100],
     borderRadius: borderRadius.md,
     borderWidth: 2,
-    borderColor: colors.cream[300],
+    borderColor: colors.slate[300],
     padding: spacing.lg,
     alignItems: 'center',
     justifyContent: 'center',
@@ -65,8 +65,8 @@ const styles = StyleSheet.create({
     gap: spacing.sm,
   },
   optionSelected: {
-    borderColor: colors.forest[500],
-    backgroundColor: colors.forest[50],
+    borderColor: colors.indigo[500],
+    backgroundColor: colors.indigo[50],
   },
   label: {
     ...typography.bodyMedium,
@@ -75,7 +75,7 @@ const styles = StyleSheet.create({
     textAlign: 'center',
   },
   labelSelected: {
-    color: colors.forest[800],
+    color: colors.indigo[800],
   },
   check: {
     width: 22,
@@ -87,8 +87,8 @@ const styles = StyleSheet.create({
     justifyContent: 'center',
   },
   checkSelected: {
-    backgroundColor: colors.forest[500],
-    borderColor: colors.forest[500],
+    backgroundColor: colors.indigo[500],
+    borderColor: colors.indigo[500],
   },
   checkMark: {
     color: colors.white,
