@@ -101,10 +101,11 @@ export default function ObserveScreen() {
       if (!currentQuestion) return;
       answerQuestion(currentQuestion.id, value);
 
-      // Auto-advance for single_select and boolean after brief delay
+      // Auto-advance for single-answer questions after brief delay
       if (
         currentQuestion.input_type === 'single_select' ||
-        currentQuestion.input_type === 'boolean'
+        currentQuestion.input_type === 'boolean' ||
+        currentQuestion.input_type === 'range_slider'
       ) {
         if (autoAdvanceTimer.current) {
           clearTimeout(autoAdvanceTimer.current);
