@@ -14,7 +14,7 @@
     "commander": "^12.1.0",
     "p-queue": "^8.0.1",
     "p-retry": "^6.2.0",
-    "papaparse": "^5.4.1",
+    "papaparse": "^5.7.1",
     "wtf_wikipedia": "^10.3.2",
     "zod": "^3.23.8"
   },
